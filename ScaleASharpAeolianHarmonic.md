@@ -25,10 +25,10 @@ A#
 | Root | Name | Illustration |
 |------|------|--------------|
 | A# | [A#M](ChordASharpMajor) | ![A#M](ChordASharpMajor.png) |
-| B## | [C#o](ChordCSharpDiminished) | ![C#o](ChordCSharpDiminished.png) |
-| C## | [Dm](ChordDNaturalMinor) | ![Dm](ChordDNaturalMinor.png) |
-| D## | [Eo](ChordENaturalDiminished) | ![Eo](ChordENaturalDiminished.png) |
-| E# | [F+](ChordFNaturalAugmented) | ![F+](ChordFNaturalAugmented.png) |
-| F## | [Gm](ChordGNaturalMinor) | ![Gm](ChordGNaturalMinor.png) |
-| G## | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajor.png) |
+| B## | [B##o](ChordBDoubleSharpDiminished) | ![B##o](ChordBDoubleSharpDiminished.png) |
+| C## | [C##m](ChordCDoubleSharpMinor) | ![C##m](ChordCDoubleSharpMinor.png) |
+| D## | [D##o](ChordDDoubleSharpDiminished) | ![D##o](ChordDDoubleSharpDiminished.png) |
+| E# | [E#+](ChordESharpAugmented) | ![E#+](ChordESharpAugmented.png) |
+| F## | [F##m](ChordFDoubleSharpMinor) | ![F##m](ChordFDoubleSharpMinor.png) |
+| G## | [G##M](ChordGDoubleSharpMajor) | ![G##M](ChordGDoubleSharpMajor.png) |
 | A# | [A#M](ChordASharpMajor) | ![A#M](ChordASharpMajor.png) |

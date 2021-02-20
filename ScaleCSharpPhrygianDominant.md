@@ -26,7 +26,7 @@ C#
 |------|------|--------------|
 | C# | [C#M](ChordCSharpMajor) | ![C#M](ChordCSharpMajor.png) |
 | D | [DM](ChordDNaturalMajor) | ![DM](ChordDNaturalMajor.png) |
-| E# | [Fo](ChordFNaturalDiminished) | ![Fo](ChordFNaturalDiminished.png) |
+| E# | [E#o](ChordESharpDiminished) | ![E#o](ChordESharpDiminished.png) |
 | F# | [F#m](ChordFSharpMinor) | ![F#m](ChordFSharpMinor.png) |
 | G# | [G#o](ChordGSharpDiminished) | ![G#o](ChordGSharpDiminished.png) |
 | A | [A+](ChordANaturalAugmented) | ![A+](ChordANaturalAugmented.png) |

@@ -26,9 +26,9 @@ Gb
 |------|------|--------------|
 | Gb | [Gbm](ChordGFlatMinor) | ![Gbm](ChordGFlatMinor.png) |
 | Ab | [Abo](ChordAFlatDiminished) | ![Abo](ChordAFlatDiminished.png) |
-| Bbb | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajor.png) |
-| Cb | [Bm](ChordBNaturalMinor) | ![Bm](ChordBNaturalMinor.png) |
+| Bbb | [BbbM](ChordBDoubleFlatMajor) | ![BbbM](ChordBDoubleFlatMajor.png) |
+| Cb | [Cbm](ChordCFlatMinor) | ![Cbm](ChordCFlatMinor.png) |
 | Db | [Dbm](ChordDFlatMinor) | ![Dbm](ChordDFlatMinor.png) |
-| Ebb | [DM](ChordDNaturalMajor) | ![DM](ChordDNaturalMajor.png) |
-| Fb | [EM](ChordENaturalMajor) | ![EM](ChordENaturalMajor.png) |
+| Ebb | [EbbM](ChordEDoubleFlatMajor) | ![EbbM](ChordEDoubleFlatMajor.png) |
+| Fb | [FbM](ChordFFlatMajor) | ![FbM](ChordFFlatMajor.png) |
 | Gb | [Gbm](ChordGFlatMinor) | ![Gbm](ChordGFlatMinor.png) |

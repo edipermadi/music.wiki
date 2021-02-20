@@ -25,10 +25,10 @@ Db
 | Root | Name | Illustration |
 |------|------|--------------|
 | Db | [Dbo](ChordDFlatDiminished) | ![Dbo](ChordDFlatDiminished.png) |
-| Ebb | [DM](ChordDNaturalMajor) | ![DM](ChordDNaturalMajor.png) |
-| Fb | [Eo](ChordENaturalDiminished) | ![Eo](ChordENaturalDiminished.png) |
+| Ebb | [EbbM](ChordEDoubleFlatMajor) | ![EbbM](ChordEDoubleFlatMajor.png) |
+| Fb | [Fbo](ChordFFlatDiminished) | ![Fbo](ChordFFlatDiminished.png) |
 | Gb | [Gbm](ChordGFlatMinor) | ![Gbm](ChordGFlatMinor.png) |
-| Abb | [Gm](ChordGNaturalMinor) | ![Gm](ChordGNaturalMinor.png) |
-| Bbb | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajor.png) |
-| Cbb | [Bb+](ChordBFlatAugmented) | ![Bb+](ChordBFlatAugmented.png) |
+| Abb | [Abbm](ChordADoubleFlatMinor) | ![Abbm](ChordADoubleFlatMinor.png) |
+| Bbb | [BbbM](ChordBDoubleFlatMajor) | ![BbbM](ChordBDoubleFlatMajor.png) |
+| Cbb | [Cbb+](ChordCDoubleFlatAugmented) | ![Cbb+](ChordCDoubleFlatAugmented.png) |
 | Db | [Dbo](ChordDFlatDiminished) | ![Dbo](ChordDFlatDiminished.png) |

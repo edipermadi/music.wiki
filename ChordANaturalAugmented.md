@@ -17,4 +17,3 @@ A
 - E#
 ## Scales
 
-- [BDoubleFlatLocrianDoubleFlat7](ScaleBDoubleFlatLocrianDoubleFlat7)

@@ -30,5 +30,5 @@ F#
 | B | [BM](ChordBNaturalMajor) | ![BM](ChordBNaturalMajor.png) |
 | C# | [C#M](ChordCSharpMajor) | ![C#M](ChordCSharpMajor.png) |
 | D# | [D#o](ChordDSharpDiminished) | ![D#o](ChordDSharpDiminished.png) |
-| E# | [Fo](ChordFNaturalDiminished) | ![Fo](ChordFNaturalDiminished.png) |
+| E# | [E#o](ChordESharpDiminished) | ![E#o](ChordESharpDiminished.png) |
 | F# | [F#m](ChordFSharpMinor) | ![F#m](ChordFSharpMinor.png) |

@@ -29,6 +29,6 @@ G#
 | B | [B+](ChordBNaturalAugmented) | ![B+](ChordBNaturalAugmented.png) |
 | C# | [C#M](ChordCSharpMajor) | ![C#M](ChordCSharpMajor.png) |
 | D# | [D#M](ChordDSharpMajor) | ![D#M](ChordDSharpMajor.png) |
-| E# | [Fo](ChordFNaturalDiminished) | ![Fo](ChordFNaturalDiminished.png) |
-| F## | [Go](ChordGNaturalDiminished) | ![Go](ChordGNaturalDiminished.png) |
+| E# | [E#o](ChordESharpDiminished) | ![E#o](ChordESharpDiminished.png) |
+| F## | [F##o](ChordFDoubleSharpDiminished) | ![F##o](ChordFDoubleSharpDiminished.png) |
 | G# | [G#m](ChordGSharpMinor) | ![G#m](ChordGSharpMinor.png) |

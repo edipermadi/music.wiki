@@ -30,5 +30,5 @@ Db
 | G | [Go](ChordGNaturalDiminished) | ![Go](ChordGNaturalDiminished.png) |
 | Ab | [Abm](ChordAFlatMinor) | ![Abm](ChordAFlatMinor.png) |
 | Bb | [Bbm](ChordBFlatMinor) | ![Bbm](ChordBFlatMinor.png) |
-| Cb | [B+](ChordBNaturalAugmented) | ![B+](ChordBNaturalAugmented.png) |
+| Cb | [Cb+](ChordCFlatAugmented) | ![Cb+](ChordCFlatAugmented.png) |
 | Db | [DbM](ChordDFlatMajor) | ![DbM](ChordDFlatMajor.png) |

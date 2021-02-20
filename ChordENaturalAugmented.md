@@ -17,6 +17,3 @@ E
 - B#
 ## Scales
 
-- [FFlatUltralocrian](ScaleFFlatUltralocrian)
-- [FFlatSuperLocrian](ScaleFFlatSuperLocrian)
-- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4)

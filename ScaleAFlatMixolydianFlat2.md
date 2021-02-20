@@ -25,7 +25,7 @@ Ab
 | Root | Name | Illustration |
 |------|------|--------------|
 | Ab | [AbM](ChordAFlatMajor) | ![AbM](ChordAFlatMajor.png) |
-| Bbb | [A+](ChordANaturalAugmented) | ![A+](ChordANaturalAugmented.png) |
+| Bbb | [Bbb+](ChordBDoubleFlatAugmented) | ![Bbb+](ChordBDoubleFlatAugmented.png) |
 | C | [Co](ChordCNaturalDiminished) | ![Co](ChordCNaturalDiminished.png) |
 | Db | [DbM](ChordDFlatMajor) | ![DbM](ChordDFlatMajor.png) |
 | Eb | [Ebo](ChordEFlatDiminished) | ![Ebo](ChordEFlatDiminished.png) |

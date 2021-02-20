@@ -30,5 +30,5 @@ C
 | F | [Fm](ChordFNaturalMinor) | ![Fm](ChordFNaturalMinor.png) |
 | Gb | [Gbm](ChordGFlatMinor) | ![Gbm](ChordGFlatMinor.png) |
 | Ab | [AbM](ChordAFlatMajor) | ![AbM](ChordAFlatMajor.png) |
-| Bbb | [A+](ChordANaturalAugmented) | ![A+](ChordANaturalAugmented.png) |
+| Bbb | [Bbb+](ChordBDoubleFlatAugmented) | ![Bbb+](ChordBDoubleFlatAugmented.png) |
 | C | [Co](ChordCNaturalDiminished) | ![Co](ChordCNaturalDiminished.png) |

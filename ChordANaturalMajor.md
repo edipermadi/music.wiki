@@ -17,4 +17,3 @@ A
 - E
 ## Scales
 
-- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian)
