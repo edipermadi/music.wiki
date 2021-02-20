@@ -12,9 +12,11 @@ F
 
 ## Notes
 
-- F
-- A
-- C
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | F,A,C | ![FNaturalMajor](ChordFNaturalMajorRootPosition.png) |
+| FirstInversion | A,C,F | ![FNaturalMajor](ChordFNaturalMajorFirstInversion.png) |
+| SecondInversion | C,F,A | ![FNaturalMajor](ChordFNaturalMajorSecondInversion.png) |
 ## Scales
 
 - [FNaturalLocrianSharp6](ScaleFNaturalLocrianSharp6)

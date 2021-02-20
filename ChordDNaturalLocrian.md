@@ -12,8 +12,10 @@ D
 
 ## Notes
 
-- D
-- Eb
-- Ab
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | D,Eb,Ab | ![DNaturalLocrian](ChordDNaturalLocrianRootPosition.png) |
+| FirstInversion | Eb,Ab,D | ![DNaturalLocrian](ChordDNaturalLocrianFirstInversion.png) |
+| SecondInversion | Ab,D,Eb | ![DNaturalLocrian](ChordDNaturalLocrianSecondInversion.png) |
 ## Scales
 

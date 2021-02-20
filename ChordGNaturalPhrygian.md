@@ -12,8 +12,10 @@ G
 
 ## Notes
 
-- G
-- Ab
-- D
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | G,Ab,D | ![GNaturalPhrygian](ChordGNaturalPhrygianRootPosition.png) |
+| FirstInversion | Ab,D,G | ![GNaturalPhrygian](ChordGNaturalPhrygianFirstInversion.png) |
+| SecondInversion | D,G,Ab | ![GNaturalPhrygian](ChordGNaturalPhrygianSecondInversion.png) |
 ## Scales
 

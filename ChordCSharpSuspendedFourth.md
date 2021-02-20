@@ -12,8 +12,10 @@ C#
 
 ## Notes
 
-- C#
-- F#
-- G#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C#,F#,G# | ![CSharpSuspendedFourth](ChordCSharpSuspendedFourthRootPosition.png) |
+| FirstInversion | F#,G#,C# | ![CSharpSuspendedFourth](ChordCSharpSuspendedFourthFirstInversion.png) |
+| SecondInversion | G#,C#,F# | ![CSharpSuspendedFourth](ChordCSharpSuspendedFourthSecondInversion.png) |
 ## Scales
 

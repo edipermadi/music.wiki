@@ -12,8 +12,10 @@ E
 
 ## Notes
 
-- E
-- A
-- Bb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | E,A,Bb | ![ENaturalSuspendedFourthFlatFifth](ChordENaturalSuspendedFourthFlatFifthRootPosition.png) |
+| FirstInversion | A,Bb,E | ![ENaturalSuspendedFourthFlatFifth](ChordENaturalSuspendedFourthFlatFifthFirstInversion.png) |
+| SecondInversion | Bb,E,A | ![ENaturalSuspendedFourthFlatFifth](ChordENaturalSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 

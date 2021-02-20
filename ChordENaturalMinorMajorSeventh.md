@@ -12,9 +12,11 @@ E
 
 ## Notes
 
-- E
-- G
-- B
-- D#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | E,G,B,D# | ![ENaturalMinorMajorSeventh](ChordENaturalMinorMajorSeventhRootPosition.png) |
+| FirstInversion | G,B,D#,E | ![ENaturalMinorMajorSeventh](ChordENaturalMinorMajorSeventhFirstInversion.png) |
+| SecondInversion | B,D#,E,G | ![ENaturalMinorMajorSeventh](ChordENaturalMinorMajorSeventhSecondInversion.png) |
+| ThirdInversion | D#,E,G,B | ![ENaturalMinorMajorSeventh](ChordENaturalMinorMajorSeventhThirdInversion.png) |
 ## Scales
 

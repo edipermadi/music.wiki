@@ -12,9 +12,11 @@ F
 
 ## Notes
 
-- F
-- G
-- C
-- E
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | F,G,C,E | ![FNaturalMajorSeventhSuspendedSecond](ChordFNaturalMajorSeventhSuspendedSecondRootPosition.png) |
+| FirstInversion | G,C,E,F | ![FNaturalMajorSeventhSuspendedSecond](ChordFNaturalMajorSeventhSuspendedSecondFirstInversion.png) |
+| SecondInversion | C,E,F,G | ![FNaturalMajorSeventhSuspendedSecond](ChordFNaturalMajorSeventhSuspendedSecondSecondInversion.png) |
+| ThirdInversion | E,F,G,C | ![FNaturalMajorSeventhSuspendedSecond](ChordFNaturalMajorSeventhSuspendedSecondThirdInversion.png) |
 ## Scales
 

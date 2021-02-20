@@ -12,9 +12,11 @@ G
 
 ## Notes
 
-- G
-- B
-- D
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | G,B,D | ![GNaturalMajor](ChordGNaturalMajorRootPosition.png) |
+| FirstInversion | B,D,G | ![GNaturalMajor](ChordGNaturalMajorFirstInversion.png) |
+| SecondInversion | D,G,B | ![GNaturalMajor](ChordGNaturalMajorSecondInversion.png) |
 ## Scales
 
 - [GNaturalHarmonicMinor](ScaleGNaturalHarmonicMinor)

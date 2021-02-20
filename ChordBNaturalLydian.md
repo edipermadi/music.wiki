@@ -12,8 +12,10 @@ B
 
 ## Notes
 
-- B
-- E#
-- F#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | B,E#,F# | ![BNaturalLydian](ChordBNaturalLydianRootPosition.png) |
+| FirstInversion | E#,F#,B | ![BNaturalLydian](ChordBNaturalLydianFirstInversion.png) |
+| SecondInversion | F#,B,E# | ![BNaturalLydian](ChordBNaturalLydianSecondInversion.png) |
 ## Scales
 

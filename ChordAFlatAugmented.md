@@ -12,9 +12,11 @@ Ab
 
 ## Notes
 
-- Ab
-- C
-- E
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Ab,C,E | ![AFlatAugmented](ChordAFlatAugmentedRootPosition.png) |
+| FirstInversion | C,E,Ab | ![AFlatAugmented](ChordAFlatAugmentedFirstInversion.png) |
+| SecondInversion | E,Ab,C | ![AFlatAugmented](ChordAFlatAugmentedSecondInversion.png) |
 ## Scales
 
 - [AFlatPhrygianDominant](ScaleAFlatPhrygianDominant)

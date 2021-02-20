@@ -12,8 +12,10 @@ Ab
 
 ## Notes
 
-- Ab
-- Bbb
-- Ebb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Ab,Bbb,Ebb | ![AFlatLocrian](ChordAFlatLocrianRootPosition.png) |
+| FirstInversion | Bbb,Ebb,Ab | ![AFlatLocrian](ChordAFlatLocrianFirstInversion.png) |
+| SecondInversion | Ebb,Ab,Bbb | ![AFlatLocrian](ChordAFlatLocrianSecondInversion.png) |
 ## Scales
 

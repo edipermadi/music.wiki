@@ -12,9 +12,11 @@ Db
 
 ## Notes
 
-- Db
-- Gb
-- A
-- C
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Db,Gb,A,C | ![DFlatMajorSeventhSuspendedFourthSharpFifth](ChordDFlatMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
+| FirstInversion | Gb,A,C,Db | ![DFlatMajorSeventhSuspendedFourthSharpFifth](ChordDFlatMajorSeventhSuspendedFourthSharpFifthFirstInversion.png) |
+| SecondInversion | A,C,Db,Gb | ![DFlatMajorSeventhSuspendedFourthSharpFifth](ChordDFlatMajorSeventhSuspendedFourthSharpFifthSecondInversion.png) |
+| ThirdInversion | C,Db,Gb,A | ![DFlatMajorSeventhSuspendedFourthSharpFifth](ChordDFlatMajorSeventhSuspendedFourthSharpFifthThirdInversion.png) |
 ## Scales
 

@@ -12,8 +12,10 @@ Eb
 
 ## Notes
 
-- Eb
-- A
-- Bb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Eb,A,Bb | ![EFlatLydian](ChordEFlatLydianRootPosition.png) |
+| FirstInversion | A,Bb,Eb | ![EFlatLydian](ChordEFlatLydianFirstInversion.png) |
+| SecondInversion | Bb,Eb,A | ![EFlatLydian](ChordEFlatLydianSecondInversion.png) |
 ## Scales
 

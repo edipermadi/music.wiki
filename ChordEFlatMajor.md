@@ -12,9 +12,11 @@ Eb
 
 ## Notes
 
-- Eb
-- G
-- Bb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Eb,G,Bb | ![EFlatMajor](ChordEFlatMajorRootPosition.png) |
+| FirstInversion | G,Bb,Eb | ![EFlatMajor](ChordEFlatMajorFirstInversion.png) |
+| SecondInversion | Bb,Eb,G | ![EFlatMajor](ChordEFlatMajorSecondInversion.png) |
 ## Scales
 
 - [EFlatPhrygianFlat4](ScaleEFlatPhrygianFlat4)

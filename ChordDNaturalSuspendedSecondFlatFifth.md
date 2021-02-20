@@ -12,8 +12,10 @@ D
 
 ## Notes
 
-- D
-- E
-- Ab
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | D,E,Ab | ![DNaturalSuspendedSecondFlatFifth](ChordDNaturalSuspendedSecondFlatFifthRootPosition.png) |
+| FirstInversion | E,Ab,D | ![DNaturalSuspendedSecondFlatFifth](ChordDNaturalSuspendedSecondFlatFifthFirstInversion.png) |
+| SecondInversion | Ab,D,E | ![DNaturalSuspendedSecondFlatFifth](ChordDNaturalSuspendedSecondFlatFifthSecondInversion.png) |
 ## Scales
 

@@ -12,8 +12,10 @@ C#
 
 ## Notes
 
-- C#
-- F##
-- G#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C#,F##,G# | ![CSharpLydian](ChordCSharpLydianRootPosition.png) |
+| FirstInversion | F##,G#,C# | ![CSharpLydian](ChordCSharpLydianFirstInversion.png) |
+| SecondInversion | G#,C#,F## | ![CSharpLydian](ChordCSharpLydianSecondInversion.png) |
 ## Scales
 

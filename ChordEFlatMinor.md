@@ -12,9 +12,11 @@ Eb
 
 ## Notes
 
-- Eb
-- Gb
-- Bb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Eb,Gb,Bb | ![EFlatMinor](ChordEFlatMinorRootPosition.png) |
+| FirstInversion | Gb,Bb,Eb | ![EFlatMinor](ChordEFlatMinorFirstInversion.png) |
+| SecondInversion | Bb,Eb,Gb | ![EFlatMinor](ChordEFlatMinorSecondInversion.png) |
 ## Scales
 
 - [EFlatSuperLocrian](ScaleEFlatSuperLocrian)

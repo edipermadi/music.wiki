@@ -12,9 +12,11 @@ G
 
 ## Notes
 
-- G
-- Bb
-- D
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | G,Bb,D | ![GNaturalMinor](ChordGNaturalMinorRootPosition.png) |
+| FirstInversion | Bb,D,G | ![GNaturalMinor](ChordGNaturalMinorFirstInversion.png) |
+| SecondInversion | D,G,Bb | ![GNaturalMinor](ChordGNaturalMinorSecondInversion.png) |
 ## Scales
 
 - [GNaturalAeolian](ScaleGNaturalAeolian)

@@ -12,9 +12,11 @@ F
 
 ## Notes
 
-- F
-- Ab
-- C#
-- Eb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | F,Ab,C#,Eb | ![FNaturalMinorSeventhSharpFifth](ChordFNaturalMinorSeventhSharpFifthRootPosition.png) |
+| FirstInversion | Ab,C#,Eb,F | ![FNaturalMinorSeventhSharpFifth](ChordFNaturalMinorSeventhSharpFifthFirstInversion.png) |
+| SecondInversion | C#,Eb,F,Ab | ![FNaturalMinorSeventhSharpFifth](ChordFNaturalMinorSeventhSharpFifthSecondInversion.png) |
+| ThirdInversion | Eb,F,Ab,C# | ![FNaturalMinorSeventhSharpFifth](ChordFNaturalMinorSeventhSharpFifthThirdInversion.png) |
 ## Scales
 

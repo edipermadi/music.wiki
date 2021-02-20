@@ -12,8 +12,10 @@ C
 
 ## Notes
 
-- C
-- F
-- G
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,F,G | ![CNaturalSuspendedFourth](ChordCNaturalSuspendedFourthRootPosition.png) |
+| FirstInversion | F,G,C | ![CNaturalSuspendedFourth](ChordCNaturalSuspendedFourthFirstInversion.png) |
+| SecondInversion | G,C,F | ![CNaturalSuspendedFourth](ChordCNaturalSuspendedFourthSecondInversion.png) |
 ## Scales
 

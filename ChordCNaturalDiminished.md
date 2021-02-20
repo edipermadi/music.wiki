@@ -12,9 +12,11 @@ C
 
 ## Notes
 
-- C
-- Eb
-- Gb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,Eb,Gb | ![CNaturalDiminished](ChordCNaturalDiminishedRootPosition.png) |
+| FirstInversion | Eb,Gb,C | ![CNaturalDiminished](ChordCNaturalDiminishedFirstInversion.png) |
+| SecondInversion | Gb,C,Eb | ![CNaturalDiminished](ChordCNaturalDiminishedSecondInversion.png) |
 ## Scales
 
 - [CNaturalUltralocrian](ScaleCNaturalUltralocrian)

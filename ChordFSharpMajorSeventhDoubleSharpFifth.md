@@ -12,9 +12,11 @@ F#
 
 ## Notes
 
-- F#
-- A#
-- D#
-- E#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | F#,A#,D#,E# | ![FSharpMajorSeventhDoubleSharpFifth](ChordFSharpMajorSeventhDoubleSharpFifthRootPosition.png) |
+| FirstInversion | A#,D#,E#,F# | ![FSharpMajorSeventhDoubleSharpFifth](ChordFSharpMajorSeventhDoubleSharpFifthFirstInversion.png) |
+| SecondInversion | D#,E#,F#,A# | ![FSharpMajorSeventhDoubleSharpFifth](ChordFSharpMajorSeventhDoubleSharpFifthSecondInversion.png) |
+| ThirdInversion | E#,F#,A#,D# | ![FSharpMajorSeventhDoubleSharpFifth](ChordFSharpMajorSeventhDoubleSharpFifthThirdInversion.png) |
 ## Scales
 

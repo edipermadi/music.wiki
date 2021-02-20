@@ -12,9 +12,11 @@ A
 
 ## Notes
 
-- A
-- C
-- Eb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | A,C,Eb | ![ANaturalDiminished](ChordANaturalDiminishedRootPosition.png) |
+| FirstInversion | C,Eb,A | ![ANaturalDiminished](ChordANaturalDiminishedFirstInversion.png) |
+| SecondInversion | Eb,A,C | ![ANaturalDiminished](ChordANaturalDiminishedSecondInversion.png) |
 ## Scales
 
 - [ANaturalLocrianSharp6](ScaleANaturalLocrianSharp6)

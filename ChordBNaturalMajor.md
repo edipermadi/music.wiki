@@ -12,9 +12,11 @@ B
 
 ## Notes
 
-- B
-- D#
-- F#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | B,D#,F# | ![BNaturalMajor](ChordBNaturalMajorRootPosition.png) |
+| FirstInversion | D#,F#,B | ![BNaturalMajor](ChordBNaturalMajorFirstInversion.png) |
+| SecondInversion | F#,B,D# | ![BNaturalMajor](ChordBNaturalMajorSecondInversion.png) |
 ## Scales
 
 - [BNaturalAeolianHarmonic](ScaleBNaturalAeolianHarmonic)

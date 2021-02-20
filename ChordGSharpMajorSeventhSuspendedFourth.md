@@ -12,9 +12,11 @@ G#
 
 ## Notes
 
-- G#
-- C#
-- D#
-- F##
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | G#,C#,D#,F## | ![GSharpMajorSeventhSuspendedFourth](ChordGSharpMajorSeventhSuspendedFourthRootPosition.png) |
+| FirstInversion | C#,D#,F##,G# | ![GSharpMajorSeventhSuspendedFourth](ChordGSharpMajorSeventhSuspendedFourthFirstInversion.png) |
+| SecondInversion | D#,F##,G#,C# | ![GSharpMajorSeventhSuspendedFourth](ChordGSharpMajorSeventhSuspendedFourthSecondInversion.png) |
+| ThirdInversion | F##,G#,C#,D# | ![GSharpMajorSeventhSuspendedFourth](ChordGSharpMajorSeventhSuspendedFourthThirdInversion.png) |
 ## Scales
 

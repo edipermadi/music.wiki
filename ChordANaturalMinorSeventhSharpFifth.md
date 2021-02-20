@@ -12,9 +12,11 @@ A
 
 ## Notes
 
-- A
-- C
-- E#
-- G
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | A,C,E#,G | ![ANaturalMinorSeventhSharpFifth](ChordANaturalMinorSeventhSharpFifthRootPosition.png) |
+| FirstInversion | C,E#,G,A | ![ANaturalMinorSeventhSharpFifth](ChordANaturalMinorSeventhSharpFifthFirstInversion.png) |
+| SecondInversion | E#,G,A,C | ![ANaturalMinorSeventhSharpFifth](ChordANaturalMinorSeventhSharpFifthSecondInversion.png) |
+| ThirdInversion | G,A,C,E# | ![ANaturalMinorSeventhSharpFifth](ChordANaturalMinorSeventhSharpFifthThirdInversion.png) |
 ## Scales
 

@@ -12,9 +12,11 @@ C
 
 ## Notes
 
-- C
-- Eb
-- G
-- Bb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,Eb,G,Bb | ![CNaturalMinorSeventh](ChordCNaturalMinorSeventhRootPosition.png) |
+| FirstInversion | Eb,G,Bb,C | ![CNaturalMinorSeventh](ChordCNaturalMinorSeventhFirstInversion.png) |
+| SecondInversion | G,Bb,C,Eb | ![CNaturalMinorSeventh](ChordCNaturalMinorSeventhSecondInversion.png) |
+| ThirdInversion | Bb,C,Eb,G | ![CNaturalMinorSeventh](ChordCNaturalMinorSeventhThirdInversion.png) |
 ## Scales
 

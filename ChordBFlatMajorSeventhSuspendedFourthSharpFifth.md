@@ -12,9 +12,11 @@ Bb
 
 ## Notes
 
-- Bb
-- Eb
-- F#
-- A
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Bb,Eb,F#,A | ![BFlatMajorSeventhSuspendedFourthSharpFifth](ChordBFlatMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
+| FirstInversion | Eb,F#,A,Bb | ![BFlatMajorSeventhSuspendedFourthSharpFifth](ChordBFlatMajorSeventhSuspendedFourthSharpFifthFirstInversion.png) |
+| SecondInversion | F#,A,Bb,Eb | ![BFlatMajorSeventhSuspendedFourthSharpFifth](ChordBFlatMajorSeventhSuspendedFourthSharpFifthSecondInversion.png) |
+| ThirdInversion | A,Bb,Eb,F# | ![BFlatMajorSeventhSuspendedFourthSharpFifth](ChordBFlatMajorSeventhSuspendedFourthSharpFifthThirdInversion.png) |
 ## Scales
 

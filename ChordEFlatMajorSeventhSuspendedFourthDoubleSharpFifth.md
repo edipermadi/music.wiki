@@ -12,9 +12,11 @@ Eb
 
 ## Notes
 
-- Eb
-- Ab
-- C
-- D
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Eb,Ab,C,D | ![EFlatMajorSeventhSuspendedFourthDoubleSharpFifth](ChordEFlatMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
+| FirstInversion | Ab,C,D,Eb | ![EFlatMajorSeventhSuspendedFourthDoubleSharpFifth](ChordEFlatMajorSeventhSuspendedFourthDoubleSharpFifthFirstInversion.png) |
+| SecondInversion | C,D,Eb,Ab | ![EFlatMajorSeventhSuspendedFourthDoubleSharpFifth](ChordEFlatMajorSeventhSuspendedFourthDoubleSharpFifthSecondInversion.png) |
+| ThirdInversion | D,Eb,Ab,C | ![EFlatMajorSeventhSuspendedFourthDoubleSharpFifth](ChordEFlatMajorSeventhSuspendedFourthDoubleSharpFifthThirdInversion.png) |
 ## Scales
 

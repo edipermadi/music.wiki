@@ -12,9 +12,11 @@ Ab
 
 ## Notes
 
-- Ab
-- Cb
-- E
-- Gb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Ab,Cb,E,Gb | ![AFlatMinorSeventhSharpFifth](ChordAFlatMinorSeventhSharpFifthRootPosition.png) |
+| FirstInversion | Cb,E,Gb,Ab | ![AFlatMinorSeventhSharpFifth](ChordAFlatMinorSeventhSharpFifthFirstInversion.png) |
+| SecondInversion | E,Gb,Ab,Cb | ![AFlatMinorSeventhSharpFifth](ChordAFlatMinorSeventhSharpFifthSecondInversion.png) |
+| ThirdInversion | Gb,Ab,Cb,E | ![AFlatMinorSeventhSharpFifth](ChordAFlatMinorSeventhSharpFifthThirdInversion.png) |
 ## Scales
 

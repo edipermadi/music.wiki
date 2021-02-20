@@ -12,8 +12,10 @@ Db
 
 ## Notes
 
-- Db
-- Gb
-- Abb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Db,Gb,Abb | ![DFlatSuspendedFourthFlatFifth](ChordDFlatSuspendedFourthFlatFifthRootPosition.png) |
+| FirstInversion | Gb,Abb,Db | ![DFlatSuspendedFourthFlatFifth](ChordDFlatSuspendedFourthFlatFifthFirstInversion.png) |
+| SecondInversion | Abb,Db,Gb | ![DFlatSuspendedFourthFlatFifth](ChordDFlatSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 

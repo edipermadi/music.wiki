@@ -12,8 +12,10 @@ Eb
 
 ## Notes
 
-- Eb
-- Ab
-- Bbb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Eb,Ab,Bbb | ![EFlatSuspendedFourthFlatFifth](ChordEFlatSuspendedFourthFlatFifthRootPosition.png) |
+| FirstInversion | Ab,Bbb,Eb | ![EFlatSuspendedFourthFlatFifth](ChordEFlatSuspendedFourthFlatFifthFirstInversion.png) |
+| SecondInversion | Bbb,Eb,Ab | ![EFlatSuspendedFourthFlatFifth](ChordEFlatSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 

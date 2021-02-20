@@ -12,9 +12,11 @@ Db
 
 ## Notes
 
-- Db
-- F
-- A
-- C
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Db,F,A,C | ![DFlatAugmentedMajorSeventh](ChordDFlatAugmentedMajorSeventhRootPosition.png) |
+| FirstInversion | F,A,C,Db | ![DFlatAugmentedMajorSeventh](ChordDFlatAugmentedMajorSeventhFirstInversion.png) |
+| SecondInversion | A,C,Db,F | ![DFlatAugmentedMajorSeventh](ChordDFlatAugmentedMajorSeventhSecondInversion.png) |
+| ThirdInversion | C,Db,F,A | ![DFlatAugmentedMajorSeventh](ChordDFlatAugmentedMajorSeventhThirdInversion.png) |
 ## Scales
 

@@ -12,8 +12,10 @@ Bb
 
 ## Notes
 
-- Bb
-- E
-- F
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Bb,E,F | ![BFlatLydian](ChordBFlatLydianRootPosition.png) |
+| FirstInversion | E,F,Bb | ![BFlatLydian](ChordBFlatLydianFirstInversion.png) |
+| SecondInversion | F,Bb,E | ![BFlatLydian](ChordBFlatLydianSecondInversion.png) |
 ## Scales
 

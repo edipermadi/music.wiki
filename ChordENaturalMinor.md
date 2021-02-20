@@ -12,9 +12,11 @@ E
 
 ## Notes
 
-- E
-- G
-- B
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | E,G,B | ![ENaturalMinor](ChordENaturalMinorRootPosition.png) |
+| FirstInversion | G,B,E | ![ENaturalMinor](ChordENaturalMinorFirstInversion.png) |
+| SecondInversion | B,E,G | ![ENaturalMinor](ChordENaturalMinorSecondInversion.png) |
 ## Scales
 
 - [ENaturalHarmonicMajor](ScaleENaturalHarmonicMajor)

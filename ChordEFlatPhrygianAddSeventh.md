@@ -12,9 +12,11 @@ Eb
 
 ## Notes
 
-- Eb
-- Fb
-- Bb
-- D
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Eb,Fb,Bb,D | ![EFlatPhrygianAddSeventh](ChordEFlatPhrygianAddSeventhRootPosition.png) |
+| FirstInversion | Fb,Bb,D,Eb | ![EFlatPhrygianAddSeventh](ChordEFlatPhrygianAddSeventhFirstInversion.png) |
+| SecondInversion | Bb,D,Eb,Fb | ![EFlatPhrygianAddSeventh](ChordEFlatPhrygianAddSeventhSecondInversion.png) |
+| ThirdInversion | D,Eb,Fb,Bb | ![EFlatPhrygianAddSeventh](ChordEFlatPhrygianAddSeventhThirdInversion.png) |
 ## Scales
 

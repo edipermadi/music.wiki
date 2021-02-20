@@ -12,9 +12,11 @@ D
 
 ## Notes
 
-- D
-- G
-- A
-- C
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | D,G,A,C | ![DNaturalDominantSeventhSuspendedFourth](ChordDNaturalDominantSeventhSuspendedFourthRootPosition.png) |
+| FirstInversion | G,A,C,D | ![DNaturalDominantSeventhSuspendedFourth](ChordDNaturalDominantSeventhSuspendedFourthFirstInversion.png) |
+| SecondInversion | A,C,D,G | ![DNaturalDominantSeventhSuspendedFourth](ChordDNaturalDominantSeventhSuspendedFourthSecondInversion.png) |
+| ThirdInversion | C,D,G,A | ![DNaturalDominantSeventhSuspendedFourth](ChordDNaturalDominantSeventhSuspendedFourthThirdInversion.png) |
 ## Scales
 

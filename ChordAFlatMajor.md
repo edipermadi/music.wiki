@@ -12,9 +12,11 @@ Ab
 
 ## Notes
 
-- Ab
-- C
-- Eb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Ab,C,Eb | ![AFlatMajor](ChordAFlatMajorRootPosition.png) |
+| FirstInversion | C,Eb,Ab | ![AFlatMajor](ChordAFlatMajorFirstInversion.png) |
+| SecondInversion | Eb,Ab,C | ![AFlatMajor](ChordAFlatMajorSecondInversion.png) |
 ## Scales
 
 - [AFlatUltralocrian](ScaleAFlatUltralocrian)

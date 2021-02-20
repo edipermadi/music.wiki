@@ -12,9 +12,11 @@ F#
 
 ## Notes
 
-- F#
-- A
-- C
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | F#,A,C | ![FSharpDiminished](ChordFSharpDiminishedRootPosition.png) |
+| FirstInversion | A,C,F# | ![FSharpDiminished](ChordFSharpDiminishedFirstInversion.png) |
+| SecondInversion | C,F#,A | ![FSharpDiminished](ChordFSharpDiminishedSecondInversion.png) |
 ## Scales
 
 - [FSharpLydianDiminished](ScaleFSharpLydianDiminished)

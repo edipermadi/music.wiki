@@ -12,9 +12,11 @@ Bb
 
 ## Notes
 
-- Bb
-- Db
-- F
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Bb,Db,F | ![BFlatMinor](ChordBFlatMinorRootPosition.png) |
+| FirstInversion | Db,F,Bb | ![BFlatMinor](ChordBFlatMinorFirstInversion.png) |
+| SecondInversion | F,Bb,Db | ![BFlatMinor](ChordBFlatMinorSecondInversion.png) |
 ## Scales
 
 - [BFlatLocrian](ScaleBFlatLocrian)

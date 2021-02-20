@@ -12,8 +12,10 @@ F
 
 ## Notes
 
-- F
-- Bb
-- C#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | F,Bb,C# | ![FNaturalSuspendedFourthSharpFifth](ChordFNaturalSuspendedFourthSharpFifthRootPosition.png) |
+| FirstInversion | Bb,C#,F | ![FNaturalSuspendedFourthSharpFifth](ChordFNaturalSuspendedFourthSharpFifthFirstInversion.png) |
+| SecondInversion | C#,F,Bb | ![FNaturalSuspendedFourthSharpFifth](ChordFNaturalSuspendedFourthSharpFifthSecondInversion.png) |
 ## Scales
 

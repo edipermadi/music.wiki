@@ -12,8 +12,10 @@ Gb
 
 ## Notes
 
-- Gb
-- Bbb
-- Ebb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Gb,Bbb,Ebb | ![GFlatMinorSharpFifth](ChordGFlatMinorSharpFifthRootPosition.png) |
+| FirstInversion | Bbb,Ebb,Gb | ![GFlatMinorSharpFifth](ChordGFlatMinorSharpFifthFirstInversion.png) |
+| SecondInversion | Ebb,Gb,Bbb | ![GFlatMinorSharpFifth](ChordGFlatMinorSharpFifthSecondInversion.png) |
 ## Scales
 

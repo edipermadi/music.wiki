@@ -12,8 +12,10 @@ D#
 
 ## Notes
 
-- D#
-- G#
-- A##
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | D#,G#,A## | ![DSharpSuspendedFourthSharpFifth](ChordDSharpSuspendedFourthSharpFifthRootPosition.png) |
+| FirstInversion | G#,A##,D# | ![DSharpSuspendedFourthSharpFifth](ChordDSharpSuspendedFourthSharpFifthFirstInversion.png) |
+| SecondInversion | A##,D#,G# | ![DSharpSuspendedFourthSharpFifth](ChordDSharpSuspendedFourthSharpFifthSecondInversion.png) |
 ## Scales
 

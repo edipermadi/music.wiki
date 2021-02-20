@@ -12,8 +12,10 @@ C
 
 ## Notes
 
-- C
-- E
-- Gb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,E,Gb | ![CNaturalMajorFlatFifth](ChordCNaturalMajorFlatFifthRootPosition.png) |
+| FirstInversion | E,Gb,C | ![CNaturalMajorFlatFifth](ChordCNaturalMajorFlatFifthFirstInversion.png) |
+| SecondInversion | Gb,C,E | ![CNaturalMajorFlatFifth](ChordCNaturalMajorFlatFifthSecondInversion.png) |
 ## Scales
 

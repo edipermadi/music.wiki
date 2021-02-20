@@ -12,8 +12,10 @@ Ab
 
 ## Notes
 
-- Ab
-- Bb
-- Ebb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Ab,Bb,Ebb | ![AFlatSuspendedSecondFlatFifth](ChordAFlatSuspendedSecondFlatFifthRootPosition.png) |
+| FirstInversion | Bb,Ebb,Ab | ![AFlatSuspendedSecondFlatFifth](ChordAFlatSuspendedSecondFlatFifthFirstInversion.png) |
+| SecondInversion | Ebb,Ab,Bb | ![AFlatSuspendedSecondFlatFifth](ChordAFlatSuspendedSecondFlatFifthSecondInversion.png) |
 ## Scales
 

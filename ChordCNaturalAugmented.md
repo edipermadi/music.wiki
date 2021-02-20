@@ -12,9 +12,11 @@ C
 
 ## Notes
 
-- C
-- E
-- G#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,E,G# | ![CNaturalAugmented](ChordCNaturalAugmentedRootPosition.png) |
+| FirstInversion | E,G#,C | ![CNaturalAugmented](ChordCNaturalAugmentedFirstInversion.png) |
+| SecondInversion | G#,C,E | ![CNaturalAugmented](ChordCNaturalAugmentedSecondInversion.png) |
 ## Scales
 
 - [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented)

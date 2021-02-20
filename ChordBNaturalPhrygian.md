@@ -12,8 +12,10 @@ B
 
 ## Notes
 
-- B
-- C
-- F#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | B,C,F# | ![BNaturalPhrygian](ChordBNaturalPhrygianRootPosition.png) |
+| FirstInversion | C,F#,B | ![BNaturalPhrygian](ChordBNaturalPhrygianFirstInversion.png) |
+| SecondInversion | F#,B,C | ![BNaturalPhrygian](ChordBNaturalPhrygianSecondInversion.png) |
 ## Scales
 

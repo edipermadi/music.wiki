@@ -12,9 +12,11 @@ C
 
 ## Notes
 
-- C
-- E
-- G
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,E,G | ![CNaturalMajor](ChordCNaturalMajorRootPosition.png) |
+| FirstInversion | E,G,C | ![CNaturalMajor](ChordCNaturalMajorFirstInversion.png) |
+| SecondInversion | G,C,E | ![CNaturalMajor](ChordCNaturalMajorSecondInversion.png) |
 ## Scales
 
 - [CNaturalPhrygianDominant](ScaleCNaturalPhrygianDominant)

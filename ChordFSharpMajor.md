@@ -12,8 +12,10 @@ F#
 
 ## Notes
 
-- F#
-- A#
-- C#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | F#,A#,C# | ![FSharpMajor](ChordFSharpMajorRootPosition.png) |
+| FirstInversion | A#,C#,F# | ![FSharpMajor](ChordFSharpMajorFirstInversion.png) |
+| SecondInversion | C#,F#,A# | ![FSharpMajor](ChordFSharpMajorSecondInversion.png) |
 ## Scales
 

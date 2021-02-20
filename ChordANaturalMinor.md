@@ -12,9 +12,11 @@ A
 
 ## Notes
 
-- A
-- C
-- E
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | A,C,E | ![ANaturalMinor](ChordANaturalMinorRootPosition.png) |
+| FirstInversion | C,E,A | ![ANaturalMinor](ChordANaturalMinorFirstInversion.png) |
+| SecondInversion | E,A,C | ![ANaturalMinor](ChordANaturalMinorSecondInversion.png) |
 ## Scales
 
 - [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2)

@@ -12,9 +12,11 @@ Bb
 
 ## Notes
 
-- Bb
-- Db
-- F#
-- Ab
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Bb,Db,F#,Ab | ![BFlatMinorSeventhSharpFifth](ChordBFlatMinorSeventhSharpFifthRootPosition.png) |
+| FirstInversion | Db,F#,Ab,Bb | ![BFlatMinorSeventhSharpFifth](ChordBFlatMinorSeventhSharpFifthFirstInversion.png) |
+| SecondInversion | F#,Ab,Bb,Db | ![BFlatMinorSeventhSharpFifth](ChordBFlatMinorSeventhSharpFifthSecondInversion.png) |
+| ThirdInversion | Ab,Bb,Db,F# | ![BFlatMinorSeventhSharpFifth](ChordBFlatMinorSeventhSharpFifthThirdInversion.png) |
 ## Scales
 

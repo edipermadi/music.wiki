@@ -12,8 +12,10 @@ Bb
 
 ## Notes
 
-- Bb
-- Cb
-- F
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Bb,Cb,F | ![BFlatPhrygian](ChordBFlatPhrygianRootPosition.png) |
+| FirstInversion | Cb,F,Bb | ![BFlatPhrygian](ChordBFlatPhrygianFirstInversion.png) |
+| SecondInversion | F,Bb,Cb | ![BFlatPhrygian](ChordBFlatPhrygianSecondInversion.png) |
 ## Scales
 

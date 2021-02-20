@@ -12,8 +12,10 @@ G
 
 ## Notes
 
-- G
-- C#
-- D
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | G,C#,D | ![GNaturalLydian](ChordGNaturalLydianRootPosition.png) |
+| FirstInversion | C#,D,G | ![GNaturalLydian](ChordGNaturalLydianFirstInversion.png) |
+| SecondInversion | D,G,C# | ![GNaturalLydian](ChordGNaturalLydianSecondInversion.png) |
 ## Scales
 

@@ -12,8 +12,10 @@ Bb
 
 ## Notes
 
-- Bb
-- Eb
-- G
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Bb,Eb,G | ![BFlatSuspendedFourthDoubleSharpFifth](ChordBFlatSuspendedFourthDoubleSharpFifthRootPosition.png) |
+| FirstInversion | Eb,G,Bb | ![BFlatSuspendedFourthDoubleSharpFifth](ChordBFlatSuspendedFourthDoubleSharpFifthFirstInversion.png) |
+| SecondInversion | G,Bb,Eb | ![BFlatSuspendedFourthDoubleSharpFifth](ChordBFlatSuspendedFourthDoubleSharpFifthSecondInversion.png) |
 ## Scales
 

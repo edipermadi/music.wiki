@@ -12,9 +12,11 @@ Gb
 
 ## Notes
 
-- Gb
-- Bbb
-- Dbb
-- Fbb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Gb,Bbb,Dbb,Fbb | ![GFlatFullDiminishedSeventh](ChordGFlatFullDiminishedSeventhRootPosition.png) |
+| FirstInversion | Bbb,Dbb,Fbb,Gb | ![GFlatFullDiminishedSeventh](ChordGFlatFullDiminishedSeventhFirstInversion.png) |
+| SecondInversion | Dbb,Fbb,Gb,Bbb | ![GFlatFullDiminishedSeventh](ChordGFlatFullDiminishedSeventhSecondInversion.png) |
+| ThirdInversion | Fbb,Gb,Bbb,Dbb | ![GFlatFullDiminishedSeventh](ChordGFlatFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 

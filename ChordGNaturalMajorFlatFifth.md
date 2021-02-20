@@ -12,8 +12,10 @@ G
 
 ## Notes
 
-- G
-- B
-- Db
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | G,B,Db | ![GNaturalMajorFlatFifth](ChordGNaturalMajorFlatFifthRootPosition.png) |
+| FirstInversion | B,Db,G | ![GNaturalMajorFlatFifth](ChordGNaturalMajorFlatFifthFirstInversion.png) |
+| SecondInversion | Db,G,B | ![GNaturalMajorFlatFifth](ChordGNaturalMajorFlatFifthSecondInversion.png) |
 ## Scales
 

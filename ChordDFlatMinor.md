@@ -12,9 +12,11 @@ Db
 
 ## Notes
 
-- Db
-- Fb
-- Ab
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Db,Fb,Ab | ![DFlatMinor](ChordDFlatMinorRootPosition.png) |
+| FirstInversion | Fb,Ab,Db | ![DFlatMinor](ChordDFlatMinorFirstInversion.png) |
+| SecondInversion | Ab,Db,Fb | ![DFlatMinor](ChordDFlatMinorSecondInversion.png) |
 ## Scales
 
 - [DFlatUltralocrian](ScaleDFlatUltralocrian)

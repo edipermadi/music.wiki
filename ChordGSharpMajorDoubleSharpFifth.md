@@ -12,8 +12,10 @@ G#
 
 ## Notes
 
-- G#
-- B#
-- E#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | G#,B#,E# | ![GSharpMajorDoubleSharpFifth](ChordGSharpMajorDoubleSharpFifthRootPosition.png) |
+| FirstInversion | B#,E#,G# | ![GSharpMajorDoubleSharpFifth](ChordGSharpMajorDoubleSharpFifthFirstInversion.png) |
+| SecondInversion | E#,G#,B# | ![GSharpMajorDoubleSharpFifth](ChordGSharpMajorDoubleSharpFifthSecondInversion.png) |
 ## Scales
 

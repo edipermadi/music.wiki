@@ -12,8 +12,10 @@ C#
 
 ## Notes
 
-- C#
-- E
-- A
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C#,E,A | ![CSharpMinorSharpFifth](ChordCSharpMinorSharpFifthRootPosition.png) |
+| FirstInversion | E,A,C# | ![CSharpMinorSharpFifth](ChordCSharpMinorSharpFifthFirstInversion.png) |
+| SecondInversion | A,C#,E | ![CSharpMinorSharpFifth](ChordCSharpMinorSharpFifthSecondInversion.png) |
 ## Scales
 

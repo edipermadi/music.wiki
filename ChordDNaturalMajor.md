@@ -12,9 +12,11 @@ D
 
 ## Notes
 
-- D
-- F#
-- A
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | D,F#,A | ![DNaturalMajor](ChordDNaturalMajorRootPosition.png) |
+| FirstInversion | F#,A,D | ![DNaturalMajor](ChordDNaturalMajorFirstInversion.png) |
+| SecondInversion | A,D,F# | ![DNaturalMajor](ChordDNaturalMajorSecondInversion.png) |
 ## Scales
 
 - [DNaturalLydianDiminished](ScaleDNaturalLydianDiminished)

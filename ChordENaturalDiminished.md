@@ -12,9 +12,11 @@ E
 
 ## Notes
 
-- E
-- G
-- Bb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | E,G,Bb | ![ENaturalDiminished](ChordENaturalDiminishedRootPosition.png) |
+| FirstInversion | G,Bb,E | ![ENaturalDiminished](ChordENaturalDiminishedFirstInversion.png) |
+| SecondInversion | Bb,E,G | ![ENaturalDiminished](ChordENaturalDiminishedSecondInversion.png) |
 ## Scales
 
 - [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)

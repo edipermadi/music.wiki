@@ -12,9 +12,11 @@ C
 
 ## Notes
 
-- C
-- E
-- G#
-- B
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,E,G#,B | ![CNaturalAugmentedMajorSeventh](ChordCNaturalAugmentedMajorSeventhRootPosition.png) |
+| FirstInversion | E,G#,B,C | ![CNaturalAugmentedMajorSeventh](ChordCNaturalAugmentedMajorSeventhFirstInversion.png) |
+| SecondInversion | G#,B,C,E | ![CNaturalAugmentedMajorSeventh](ChordCNaturalAugmentedMajorSeventhSecondInversion.png) |
+| ThirdInversion | B,C,E,G# | ![CNaturalAugmentedMajorSeventh](ChordCNaturalAugmentedMajorSeventhThirdInversion.png) |
 ## Scales
 

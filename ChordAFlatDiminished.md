@@ -12,8 +12,10 @@ Ab
 
 ## Notes
 
-- Ab
-- Cb
-- Ebb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Ab,Cb,Ebb | ![AFlatDiminished](ChordAFlatDiminishedRootPosition.png) |
+| FirstInversion | Cb,Ebb,Ab | ![AFlatDiminished](ChordAFlatDiminishedFirstInversion.png) |
+| SecondInversion | Ebb,Ab,Cb | ![AFlatDiminished](ChordAFlatDiminishedSecondInversion.png) |
 ## Scales
 

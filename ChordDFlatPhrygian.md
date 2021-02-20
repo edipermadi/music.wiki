@@ -12,8 +12,10 @@ Db
 
 ## Notes
 
-- Db
-- Ebb
-- Ab
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Db,Ebb,Ab | ![DFlatPhrygian](ChordDFlatPhrygianRootPosition.png) |
+| FirstInversion | Ebb,Ab,Db | ![DFlatPhrygian](ChordDFlatPhrygianFirstInversion.png) |
+| SecondInversion | Ab,Db,Ebb | ![DFlatPhrygian](ChordDFlatPhrygianSecondInversion.png) |
 ## Scales
 

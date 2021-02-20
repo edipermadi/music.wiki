@@ -12,9 +12,11 @@ C#
 
 ## Notes
 
-- C#
-- E#
-- A#
-- B#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C#,E#,A#,B# | ![CSharpMajorSeventhDoubleSharpFifth](ChordCSharpMajorSeventhDoubleSharpFifthRootPosition.png) |
+| FirstInversion | E#,A#,B#,C# | ![CSharpMajorSeventhDoubleSharpFifth](ChordCSharpMajorSeventhDoubleSharpFifthFirstInversion.png) |
+| SecondInversion | A#,B#,C#,E# | ![CSharpMajorSeventhDoubleSharpFifth](ChordCSharpMajorSeventhDoubleSharpFifthSecondInversion.png) |
+| ThirdInversion | B#,C#,E#,A# | ![CSharpMajorSeventhDoubleSharpFifth](ChordCSharpMajorSeventhDoubleSharpFifthThirdInversion.png) |
 ## Scales
 

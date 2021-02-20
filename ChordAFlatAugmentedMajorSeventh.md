@@ -12,9 +12,11 @@ Ab
 
 ## Notes
 
-- Ab
-- C
-- E
-- G
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | Ab,C,E,G | ![AFlatAugmentedMajorSeventh](ChordAFlatAugmentedMajorSeventhRootPosition.png) |
+| FirstInversion | C,E,G,Ab | ![AFlatAugmentedMajorSeventh](ChordAFlatAugmentedMajorSeventhFirstInversion.png) |
+| SecondInversion | E,G,Ab,C | ![AFlatAugmentedMajorSeventh](ChordAFlatAugmentedMajorSeventhSecondInversion.png) |
+| ThirdInversion | G,Ab,C,E | ![AFlatAugmentedMajorSeventh](ChordAFlatAugmentedMajorSeventhThirdInversion.png) |
 ## Scales
 

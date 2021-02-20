@@ -12,9 +12,11 @@ B
 
 ## Notes
 
-- B
-- D
-- F
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | B,D,F | ![BNaturalDiminished](ChordBNaturalDiminishedRootPosition.png) |
+| FirstInversion | D,F,B | ![BNaturalDiminished](ChordBNaturalDiminishedFirstInversion.png) |
+| SecondInversion | F,B,D | ![BNaturalDiminished](ChordBNaturalDiminishedSecondInversion.png) |
 ## Scales
 
 - [BNaturalHarmonicMinor](ScaleBNaturalHarmonicMinor)

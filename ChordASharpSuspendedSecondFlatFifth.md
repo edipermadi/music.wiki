@@ -12,8 +12,10 @@ A#
 
 ## Notes
 
-- A#
-- B#
-- E
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | A#,B#,E | ![ASharpSuspendedSecondFlatFifth](ChordASharpSuspendedSecondFlatFifthRootPosition.png) |
+| FirstInversion | B#,E,A# | ![ASharpSuspendedSecondFlatFifth](ChordASharpSuspendedSecondFlatFifthFirstInversion.png) |
+| SecondInversion | E,A#,B# | ![ASharpSuspendedSecondFlatFifth](ChordASharpSuspendedSecondFlatFifthSecondInversion.png) |
 ## Scales
 

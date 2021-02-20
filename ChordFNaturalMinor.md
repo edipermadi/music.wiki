@@ -12,9 +12,11 @@ F
 
 ## Notes
 
-- F
-- Ab
-- C
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | F,Ab,C | ![FNaturalMinor](ChordFNaturalMinorRootPosition.png) |
+| FirstInversion | Ab,C,F | ![FNaturalMinor](ChordFNaturalMinorFirstInversion.png) |
+| SecondInversion | C,F,Ab | ![FNaturalMinor](ChordFNaturalMinorSecondInversion.png) |
 ## Scales
 
 - [FNaturalLocrianDoubleFlat7](ScaleFNaturalLocrianDoubleFlat7)

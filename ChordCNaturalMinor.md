@@ -12,9 +12,11 @@ C
 
 ## Notes
 
-- C
-- Eb
-- G
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,Eb,G | ![CNaturalMinor](ChordCNaturalMinorRootPosition.png) |
+| FirstInversion | Eb,G,C | ![CNaturalMinor](ChordCNaturalMinorFirstInversion.png) |
+| SecondInversion | G,C,Eb | ![CNaturalMinor](ChordCNaturalMinorSecondInversion.png) |
 ## Scales
 
 - [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4)

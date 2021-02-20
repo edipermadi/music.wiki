@@ -12,8 +12,10 @@ D#
 
 ## Notes
 
-- D#
-- E
-- A#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | D#,E,A# | ![DSharpPhrygian](ChordDSharpPhrygianRootPosition.png) |
+| FirstInversion | E,A#,D# | ![DSharpPhrygian](ChordDSharpPhrygianFirstInversion.png) |
+| SecondInversion | A#,D#,E | ![DSharpPhrygian](ChordDSharpPhrygianSecondInversion.png) |
 ## Scales
 

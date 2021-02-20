@@ -12,8 +12,10 @@ G#
 
 ## Notes
 
-- G#
-- A#
-- D#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | G#,A#,D# | ![GSharpSuspendedSecond](ChordGSharpSuspendedSecondRootPosition.png) |
+| FirstInversion | A#,D#,G# | ![GSharpSuspendedSecond](ChordGSharpSuspendedSecondFirstInversion.png) |
+| SecondInversion | D#,G#,A# | ![GSharpSuspendedSecond](ChordGSharpSuspendedSecondSecondInversion.png) |
 ## Scales
 

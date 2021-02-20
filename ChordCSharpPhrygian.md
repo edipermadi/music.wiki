@@ -12,8 +12,10 @@ C#
 
 ## Notes
 
-- C#
-- D
-- G#
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C#,D,G# | ![CSharpPhrygian](ChordCSharpPhrygianRootPosition.png) |
+| FirstInversion | D,G#,C# | ![CSharpPhrygian](ChordCSharpPhrygianFirstInversion.png) |
+| SecondInversion | G#,C#,D | ![CSharpPhrygian](ChordCSharpPhrygianSecondInversion.png) |
 ## Scales
 

@@ -12,9 +12,11 @@ B
 
 ## Notes
 
-- B
-- E
-- F#
-- A
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | B,E,F#,A | ![BNaturalDominantSeventhSuspendedFourth](ChordBNaturalDominantSeventhSuspendedFourthRootPosition.png) |
+| FirstInversion | E,F#,A,B | ![BNaturalDominantSeventhSuspendedFourth](ChordBNaturalDominantSeventhSuspendedFourthFirstInversion.png) |
+| SecondInversion | F#,A,B,E | ![BNaturalDominantSeventhSuspendedFourth](ChordBNaturalDominantSeventhSuspendedFourthSecondInversion.png) |
+| ThirdInversion | A,B,E,F# | ![BNaturalDominantSeventhSuspendedFourth](ChordBNaturalDominantSeventhSuspendedFourthThirdInversion.png) |
 ## Scales
 

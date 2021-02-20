@@ -12,9 +12,11 @@ C
 
 ## Notes
 
-- C
-- Eb
-- Gb
-- Bbb
+| Position | Notes | Illustration |
+|----------|------|--------------|
+| RootPosition | C,Eb,Gb,Bbb | ![CNaturalFullDiminishedSeventh](ChordCNaturalFullDiminishedSeventhRootPosition.png) |
+| FirstInversion | Eb,Gb,Bbb,C | ![CNaturalFullDiminishedSeventh](ChordCNaturalFullDiminishedSeventhFirstInversion.png) |
+| SecondInversion | Gb,Bbb,C,Eb | ![CNaturalFullDiminishedSeventh](ChordCNaturalFullDiminishedSeventhSecondInversion.png) |
+| ThirdInversion | Bbb,C,Eb,Gb | ![CNaturalFullDiminishedSeventh](ChordCNaturalFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 
