@@ -20,3 +20,15 @@ F
 
 ![FNaturalPhrygianFlat4](ScaleFNaturalPhrygianFlat4.png)
 
+## Chords
+
+| Root | Name | Illustration |
+|------|------|--------------|
+| F | [Fm](ChordFNaturalMinor) | ![Fm](ChordFNaturalMinor.png) |
+| Gb | [Gbm](ChordGFlatMinor) | ![Gbm](ChordGFlatMinor.png) |
+| Ab | [AbM](ChordAFlatMajor) | ![AbM](ChordAFlatMajor.png) |
+| Bbb | [A+](ChordANaturalAugmented) | ![A+](ChordANaturalAugmented.png) |
+| C | [Co](ChordCNaturalDiminished) | ![Co](ChordCNaturalDiminished.png) |
+| Db | [DbM](ChordDFlatMajor) | ![DbM](ChordDFlatMajor.png) |
+| Eb | [Ebo](ChordEFlatDiminished) | ![Ebo](ChordEFlatDiminished.png) |
+| F | [Fm](ChordFNaturalMinor) | ![Fm](ChordFNaturalMinor.png) |

@@ -20,3 +20,15 @@ Gb
 
 ![GFlatAeolianHarmonic](ScaleGFlatAeolianHarmonic.png)
 
+## Chords
+
+| Root | Name | Illustration |
+|------|------|--------------|
+| Gb | [GbM](ChordGFlatMajor) | ![GbM](ChordGFlatMajor.png) |
+| A | [Ao](ChordANaturalDiminished) | ![Ao](ChordANaturalDiminished.png) |
+| Bb | [Bbm](ChordBFlatMinor) | ![Bbm](ChordBFlatMinor.png) |
+| C | [Co](ChordCNaturalDiminished) | ![Co](ChordCNaturalDiminished.png) |
+| Db | [Db+](ChordDFlatAugmented) | ![Db+](ChordDFlatAugmented.png) |
+| Eb | [Ebm](ChordEFlatMinor) | ![Ebm](ChordEFlatMinor.png) |
+| F | [FM](ChordFNaturalMajor) | ![FM](ChordFNaturalMajor.png) |
+| Gb | [GbM](ChordGFlatMajor) | ![GbM](ChordGFlatMajor.png) |

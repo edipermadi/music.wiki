@@ -20,3 +20,15 @@ G
 
 ![GNaturalDorianFlat2](ScaleGNaturalDorianFlat2.png)
 
+## Chords
+
+| Root | Name | Illustration |
+|------|------|--------------|
+| G | [Gm](ChordGNaturalMinor) | ![Gm](ChordGNaturalMinor.png) |
+| Ab | [Ab+](ChordAFlatAugmented) | ![Ab+](ChordAFlatAugmented.png) |
+| Bb | [BbM](ChordBFlatMajor) | ![BbM](ChordBFlatMajor.png) |
+| C | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajor.png) |
+| D | [Do](ChordDNaturalDiminished) | ![Do](ChordDNaturalDiminished.png) |
+| E | [Eo](ChordENaturalDiminished) | ![Eo](ChordENaturalDiminished.png) |
+| F | [Fm](ChordFNaturalMinor) | ![Fm](ChordFNaturalMinor.png) |
+| G | [Gm](ChordGNaturalMinor) | ![Gm](ChordGNaturalMinor.png) |

@@ -20,3 +20,15 @@ Db
 
 ![DFlatSuperLocrian](ScaleDFlatSuperLocrian.png)
 
+## Chords
+
+| Root | Name | Illustration |
+|------|------|--------------|
+| Db | [Dbo](ChordDFlatDiminished) | ![Dbo](ChordDFlatDiminished.png) |
+| Ebb | [Dm](ChordDNaturalMinor) | ![Dm](ChordDNaturalMinor.png) |
+| Fb | [Em](ChordENaturalMinor) | ![Em](ChordENaturalMinor.png) |
+| Gbb | [F+](ChordFNaturalAugmented) | ![F+](ChordFNaturalAugmented.png) |
+| Abb | [GM](ChordGNaturalMajor) | ![GM](ChordGNaturalMajor.png) |
+| Bbb | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajor.png) |
+| Cb | [Bo](ChordBNaturalDiminished) | ![Bo](ChordBNaturalDiminished.png) |
+| Db | [Dbo](ChordDFlatDiminished) | ![Dbo](ChordDFlatDiminished.png) |
