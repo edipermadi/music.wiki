@@ -1,6 +1,6 @@
 # Scale Db LydianDiminished
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

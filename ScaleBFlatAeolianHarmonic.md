@@ -1,6 +1,6 @@
 # Scale Bb AeolianHarmonic
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

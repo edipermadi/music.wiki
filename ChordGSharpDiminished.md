@@ -1,6 +1,6 @@
 # GSharpDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,5 +17,5 @@ G#
 - D
 ## Scales
 
-- [GSharpIonianAugmented](ScaleGSharpIonianAugmented.md)
-- [GSharpLydianAugmented](ScaleGSharpLydianAugmented.md)
+- [GSharpIonianAugmented](ScaleGSharpIonianAugmented)
+- [GSharpLydianAugmented](ScaleGSharpLydianAugmented)

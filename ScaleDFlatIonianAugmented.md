@@ -1,6 +1,6 @@
 # Scale Db IonianAugmented
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

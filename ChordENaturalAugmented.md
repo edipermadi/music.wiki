@@ -1,6 +1,6 @@
 # ENaturalAugmented
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,6 +17,6 @@ E
 - B#
 ## Scales
 
-- [FFlatUltralocrian](ScaleFFlatUltralocrian.md)
-- [FFlatSuperLocrian](ScaleFFlatSuperLocrian.md)
-- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4.md)
+- [FFlatUltralocrian](ScaleFFlatUltralocrian)
+- [FFlatSuperLocrian](ScaleFFlatSuperLocrian)
+- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4)

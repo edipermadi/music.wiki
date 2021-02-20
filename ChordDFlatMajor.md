@@ -1,6 +1,6 @@
 # DFlatMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,7 +17,7 @@ Db
 - Ab
 ## Scales
 
-- [DFlatLocrianDoubleFlat7](ScaleDFlatLocrianDoubleFlat7.md)
-- [DFlatLocrian](ScaleDFlatLocrian.md)
-- [DFlatPhrygian](ScaleDFlatPhrygian.md)
-- [DFlatPhrygianDominant](ScaleDFlatPhrygianDominant.md)
+- [DFlatLocrianDoubleFlat7](ScaleDFlatLocrianDoubleFlat7)
+- [DFlatLocrian](ScaleDFlatLocrian)
+- [DFlatPhrygian](ScaleDFlatPhrygian)
+- [DFlatPhrygianDominant](ScaleDFlatPhrygianDominant)

@@ -1,6 +1,6 @@
 # Scale D Ionian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

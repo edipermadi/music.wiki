@@ -1,6 +1,6 @@
 # Scale B SuperLocrian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

@@ -1,6 +1,6 @@
 # BFlatAugmented
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,5 +17,5 @@ Bb
 - F#
 ## Scales
 
-- [BFlatLydianDiminished](ScaleBFlatLydianDiminished.md)
-- [BFlatLydianDominant](ScaleBFlatLydianDominant.md)
+- [BFlatLydianDiminished](ScaleBFlatLydianDiminished)
+- [BFlatLydianDominant](ScaleBFlatLydianDominant)

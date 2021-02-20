@@ -1,6 +1,6 @@
 # Scale E Aeolian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

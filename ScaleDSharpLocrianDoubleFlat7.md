@@ -1,6 +1,6 @@
 # Scale D# LocrianDoubleFlat7
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

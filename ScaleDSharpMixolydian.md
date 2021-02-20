@@ -1,6 +1,6 @@
 # Scale D# Mixolydian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

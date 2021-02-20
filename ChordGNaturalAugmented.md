@@ -1,6 +1,6 @@
 # GNaturalAugmented
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,4 +17,4 @@ G
 - D#
 ## Scales
 
-- [GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonic.md)
+- [GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonic)

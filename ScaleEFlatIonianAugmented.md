@@ -1,6 +1,6 @@
 # Scale Eb IonianAugmented
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

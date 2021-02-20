@@ -1,6 +1,6 @@
 # ANaturalAugmented
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,4 +17,4 @@ A
 - E#
 ## Scales
 
-- [BDoubleFlatLocrianDoubleFlat7](ScaleBDoubleFlatLocrianDoubleFlat7.md)
+- [BDoubleFlatLocrianDoubleFlat7](ScaleBDoubleFlatLocrianDoubleFlat7)

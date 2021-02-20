@@ -1,6 +1,6 @@
 # CNaturalDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,17 +17,17 @@ C
 - Gb
 ## Scales
 
-- [CNaturalUltralocrian](ScaleCNaturalUltralocrian.md)
-- [CNaturalUltralocrian](ScaleCNaturalUltralocrian.md)
-- [CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7.md)
-- [CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7.md)
-- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian.md)
-- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian.md)
-- [CNaturalLocrian](ScaleCNaturalLocrian.md)
-- [CNaturalLocrian](ScaleCNaturalLocrian.md)
-- [CNaturalMinorLocrian](ScaleCNaturalMinorLocrian.md)
-- [CNaturalMinorLocrian](ScaleCNaturalMinorLocrian.md)
-- [CNaturalLocrianSharp6](ScaleCNaturalLocrianSharp6.md)
-- [CNaturalLocrianSharp6](ScaleCNaturalLocrianSharp6.md)
-- [CNaturalDorianFlat5](ScaleCNaturalDorianFlat5.md)
-- [CNaturalDorianFlat5](ScaleCNaturalDorianFlat5.md)
+- [CNaturalUltralocrian](ScaleCNaturalUltralocrian)
+- [CNaturalUltralocrian](ScaleCNaturalUltralocrian)
+- [CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7)
+- [CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7)
+- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian)
+- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian)
+- [CNaturalLocrian](ScaleCNaturalLocrian)
+- [CNaturalLocrian](ScaleCNaturalLocrian)
+- [CNaturalMinorLocrian](ScaleCNaturalMinorLocrian)
+- [CNaturalMinorLocrian](ScaleCNaturalMinorLocrian)
+- [CNaturalLocrianSharp6](ScaleCNaturalLocrianSharp6)
+- [CNaturalLocrianSharp6](ScaleCNaturalLocrianSharp6)
+- [CNaturalDorianFlat5](ScaleCNaturalDorianFlat5)
+- [CNaturalDorianFlat5](ScaleCNaturalDorianFlat5)

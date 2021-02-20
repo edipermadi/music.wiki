@@ -1,6 +1,6 @@
 # AFlatAugmented
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,6 +17,6 @@ Ab
 - E
 ## Scales
 
-- [AFlatPhrygianDominant](ScaleAFlatPhrygianDominant.md)
-- [AFlatMelodicMajor](ScaleAFlatMelodicMajor.md)
-- [AFlatHarmonicMajor](ScaleAFlatHarmonicMajor.md)
+- [AFlatPhrygianDominant](ScaleAFlatPhrygianDominant)
+- [AFlatMelodicMajor](ScaleAFlatMelodicMajor)
+- [AFlatHarmonicMajor](ScaleAFlatHarmonicMajor)

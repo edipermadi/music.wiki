@@ -1,6 +1,6 @@
 # Scale Db HarmonicMajor
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

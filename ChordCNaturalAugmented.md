@@ -1,6 +1,6 @@
 # CNaturalAugmented
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,9 +17,9 @@ C
 - G#
 ## Scales
 
-- [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented.md)
-- [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented.md)
-- [CNaturalLydianAugmented](ScaleCNaturalLydianAugmented.md)
-- [CNaturalLydianAugmented](ScaleCNaturalLydianAugmented.md)
-- [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2.md)
-- [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2.md)
+- [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented)
+- [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented)
+- [CNaturalLydianAugmented](ScaleCNaturalLydianAugmented)
+- [CNaturalLydianAugmented](ScaleCNaturalLydianAugmented)
+- [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2)
+- [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2)

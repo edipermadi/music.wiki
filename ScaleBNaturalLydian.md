@@ -1,6 +1,6 @@
 # Scale B Lydian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

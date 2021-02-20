@@ -1,6 +1,6 @@
 # Scale D DorianFlat5
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

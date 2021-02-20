@@ -1,6 +1,6 @@
 # GNaturalDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,8 +17,8 @@ G
 - Db
 ## Scales
 
-- [GNaturalPhrygianFlat4](ScaleGNaturalPhrygianFlat4.md)
-- [GNaturalPhrygian](ScaleGNaturalPhrygian.md)
-- [GNaturalPhrygianDominant](ScaleGNaturalPhrygianDominant.md)
-- [GNaturalDorianFlat2](ScaleGNaturalDorianFlat2.md)
-- [GNaturalMixolydianFlat2](ScaleGNaturalMixolydianFlat2.md)
+- [GNaturalPhrygianFlat4](ScaleGNaturalPhrygianFlat4)
+- [GNaturalPhrygian](ScaleGNaturalPhrygian)
+- [GNaturalPhrygianDominant](ScaleGNaturalPhrygianDominant)
+- [GNaturalDorianFlat2](ScaleGNaturalDorianFlat2)
+- [GNaturalMixolydianFlat2](ScaleGNaturalMixolydianFlat2)

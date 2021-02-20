@@ -1,6 +1,6 @@
 # EFlatMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,9 +17,9 @@ Eb
 - Bb
 ## Scales
 
-- [EFlatPhrygianFlat4](ScaleEFlatPhrygianFlat4.md)
-- [EFlatPhrygian](ScaleEFlatPhrygian.md)
-- [EFlatAeolian](ScaleEFlatAeolian.md)
-- [EFlatDorianFlat2](ScaleEFlatDorianFlat2.md)
-- [EFlatDorian](ScaleEFlatDorian.md)
-- [EFlatLydianDiminished](ScaleEFlatLydianDiminished.md)
+- [EFlatPhrygianFlat4](ScaleEFlatPhrygianFlat4)
+- [EFlatPhrygian](ScaleEFlatPhrygian)
+- [EFlatAeolian](ScaleEFlatAeolian)
+- [EFlatDorianFlat2](ScaleEFlatDorianFlat2)
+- [EFlatDorian](ScaleEFlatDorian)
+- [EFlatLydianDiminished](ScaleEFlatLydianDiminished)

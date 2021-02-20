@@ -1,6 +1,6 @@
 # Scale E PhrygianFlat4
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

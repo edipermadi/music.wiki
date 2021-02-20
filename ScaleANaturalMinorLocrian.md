@@ -1,6 +1,6 @@
 # Scale A MinorLocrian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

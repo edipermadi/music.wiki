@@ -1,6 +1,6 @@
 # EFlatMinorSeventh
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 

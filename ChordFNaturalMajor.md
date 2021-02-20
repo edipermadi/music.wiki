@@ -1,6 +1,6 @@
 # FNaturalMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,12 +17,12 @@ F
 - C
 ## Scales
 
-- [FNaturalLocrianSharp6](ScaleFNaturalLocrianSharp6.md)
-- [FNaturalDorianFlat5](ScaleFNaturalDorianFlat5.md)
-- [FNaturalDorianFlat2](ScaleFNaturalDorianFlat2.md)
-- [FNaturalDorian](ScaleFNaturalDorian.md)
-- [FNaturalMixolydianFlat2](ScaleFNaturalMixolydianFlat2.md)
-- [FNaturalMixolydian](ScaleFNaturalMixolydian.md)
-- [FNaturalMelodicMinor](ScaleFNaturalMelodicMinor.md)
-- [FNaturalIonian](ScaleFNaturalIonian.md)
-- [FNaturalIonianAugmented](ScaleFNaturalIonianAugmented.md)
+- [FNaturalLocrianSharp6](ScaleFNaturalLocrianSharp6)
+- [FNaturalDorianFlat5](ScaleFNaturalDorianFlat5)
+- [FNaturalDorianFlat2](ScaleFNaturalDorianFlat2)
+- [FNaturalDorian](ScaleFNaturalDorian)
+- [FNaturalMixolydianFlat2](ScaleFNaturalMixolydianFlat2)
+- [FNaturalMixolydian](ScaleFNaturalMixolydian)
+- [FNaturalMelodicMinor](ScaleFNaturalMelodicMinor)
+- [FNaturalIonian](ScaleFNaturalIonian)
+- [FNaturalIonianAugmented](ScaleFNaturalIonianAugmented)

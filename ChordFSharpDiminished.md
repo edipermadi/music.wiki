@@ -1,6 +1,6 @@
 # FSharpDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,10 +17,10 @@ F#
 - C
 ## Scales
 
-- [FSharpLydianDiminished](ScaleFSharpLydianDiminished.md)
-- [FSharpLydianDominant](ScaleFSharpLydianDominant.md)
-- [FSharpLydianMinor](ScaleFSharpLydianMinor.md)
-- [FSharpLydian](ScaleFSharpLydian.md)
-- [FSharpAeolianHarmonic](ScaleFSharpAeolianHarmonic.md)
-- [FSharpLydianAugmented](ScaleFSharpLydianAugmented.md)
-- [FSharpLydianAugmented2](ScaleFSharpLydianAugmented2.md)
+- [FSharpLydianDiminished](ScaleFSharpLydianDiminished)
+- [FSharpLydianDominant](ScaleFSharpLydianDominant)
+- [FSharpLydianMinor](ScaleFSharpLydianMinor)
+- [FSharpLydian](ScaleFSharpLydian)
+- [FSharpAeolianHarmonic](ScaleFSharpAeolianHarmonic)
+- [FSharpLydianAugmented](ScaleFSharpLydianAugmented)
+- [FSharpLydianAugmented2](ScaleFSharpLydianAugmented2)

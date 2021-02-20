@@ -1,6 +1,6 @@
 # EFlatAugmented
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,6 +17,6 @@ Eb
 - B
 ## Scales
 
-- [EFlatHarmonicMinor](ScaleEFlatHarmonicMinor.md)
-- [EFlatMelodicMinor](ScaleEFlatMelodicMinor.md)
-- [EFlatLydianMinor](ScaleEFlatLydianMinor.md)
+- [EFlatHarmonicMinor](ScaleEFlatHarmonicMinor)
+- [EFlatMelodicMinor](ScaleEFlatMelodicMinor)
+- [EFlatLydianMinor](ScaleEFlatLydianMinor)

@@ -1,6 +1,6 @@
 # BFlatDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,5 +17,5 @@ Bb
 - Fb
 ## Scales
 
-- [BFlatSuperLocrian](ScaleBFlatSuperLocrian.md)
-- [BFlatPhrygianFlat4](ScaleBFlatPhrygianFlat4.md)
+- [BFlatSuperLocrian](ScaleBFlatSuperLocrian)
+- [BFlatPhrygianFlat4](ScaleBFlatPhrygianFlat4)

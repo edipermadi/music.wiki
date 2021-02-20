@@ -1,6 +1,6 @@
 # EFlatMinor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,8 +17,8 @@ Eb
 - Bb
 ## Scales
 
-- [EFlatSuperLocrian](ScaleEFlatSuperLocrian.md)
-- [EFlatLocrian](ScaleEFlatLocrian.md)
-- [EFlatMinorLocrian](ScaleEFlatMinorLocrian.md)
-- [EFlatLocrianSharp6](ScaleEFlatLocrianSharp6.md)
-- [EFlatDorianFlat5](ScaleEFlatDorianFlat5.md)
+- [EFlatSuperLocrian](ScaleEFlatSuperLocrian)
+- [EFlatLocrian](ScaleEFlatLocrian)
+- [EFlatMinorLocrian](ScaleEFlatMinorLocrian)
+- [EFlatLocrianSharp6](ScaleEFlatLocrianSharp6)
+- [EFlatDorianFlat5](ScaleEFlatDorianFlat5)

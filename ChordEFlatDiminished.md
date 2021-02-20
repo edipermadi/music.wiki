@@ -1,6 +1,6 @@
 # EFlatDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,5 +17,5 @@ Eb
 - Bbb
 ## Scales
 
-- [EFlatUltralocrian](ScaleEFlatUltralocrian.md)
-- [EFlatLocrianDoubleFlat7](ScaleEFlatLocrianDoubleFlat7.md)
+- [EFlatUltralocrian](ScaleEFlatUltralocrian)
+- [EFlatLocrianDoubleFlat7](ScaleEFlatLocrianDoubleFlat7)

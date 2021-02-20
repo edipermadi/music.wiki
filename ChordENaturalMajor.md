@@ -1,6 +1,6 @@
 # ENaturalMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,6 +17,6 @@ E
 - B
 ## Scales
 
-- [ENaturalIonianAugmented](ScaleENaturalIonianAugmented.md)
-- [ENaturalLydianAugmented](ScaleENaturalLydianAugmented.md)
-- [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2.md)
+- [ENaturalIonianAugmented](ScaleENaturalIonianAugmented)
+- [ENaturalLydianAugmented](ScaleENaturalLydianAugmented)
+- [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2)

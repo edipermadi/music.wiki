@@ -1,6 +1,6 @@
 # Scale D LydianDiminished
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

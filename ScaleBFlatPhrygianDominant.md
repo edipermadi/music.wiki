@@ -1,6 +1,6 @@
 # Scale Bb PhrygianDominant
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

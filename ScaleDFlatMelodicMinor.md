@@ -1,6 +1,6 @@
 # Scale Db MelodicMinor
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

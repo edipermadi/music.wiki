@@ -1,6 +1,6 @@
 # BFlatMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,9 +17,9 @@ Bb
 - F
 ## Scales
 
-- [BFlatMinorLocrian](ScaleBFlatMinorLocrian.md)
-- [BFlatAeolian](ScaleBFlatAeolian.md)
-- [BFlatMelodicMajor](ScaleBFlatMelodicMajor.md)
-- [BFlatDorianFlat5](ScaleBFlatDorianFlat5.md)
-- [BFlatDorian](ScaleBFlatDorian.md)
-- [BFlatMixolydian](ScaleBFlatMixolydian.md)
+- [BFlatMinorLocrian](ScaleBFlatMinorLocrian)
+- [BFlatAeolian](ScaleBFlatAeolian)
+- [BFlatMelodicMajor](ScaleBFlatMelodicMajor)
+- [BFlatDorianFlat5](ScaleBFlatDorianFlat5)
+- [BFlatDorian](ScaleBFlatDorian)
+- [BFlatMixolydian](ScaleBFlatMixolydian)

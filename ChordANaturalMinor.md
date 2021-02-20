@@ -1,6 +1,6 @@
 # ANaturalMinor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,12 +17,12 @@ A
 - E
 ## Scales
 
-- [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2.md)
-- [ANaturalMixolydian](ScaleANaturalMixolydian.md)
-- [ANaturalLydianDominant](ScaleANaturalLydianDominant.md)
-- [ANaturalIonian](ScaleANaturalIonian.md)
-- [ANaturalLydian](ScaleANaturalLydian.md)
-- [ANaturalAeolianHarmonic](ScaleANaturalAeolianHarmonic.md)
-- [ANaturalIonianAugmented](ScaleANaturalIonianAugmented.md)
-- [ANaturalLydianAugmented](ScaleANaturalLydianAugmented.md)
-- [ANaturalLydianAugmented2](ScaleANaturalLydianAugmented2.md)
+- [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2)
+- [ANaturalMixolydian](ScaleANaturalMixolydian)
+- [ANaturalLydianDominant](ScaleANaturalLydianDominant)
+- [ANaturalIonian](ScaleANaturalIonian)
+- [ANaturalLydian](ScaleANaturalLydian)
+- [ANaturalAeolianHarmonic](ScaleANaturalAeolianHarmonic)
+- [ANaturalIonianAugmented](ScaleANaturalIonianAugmented)
+- [ANaturalLydianAugmented](ScaleANaturalLydianAugmented)
+- [ANaturalLydianAugmented2](ScaleANaturalLydianAugmented2)

@@ -1,6 +1,6 @@
 # Scale B Dorian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

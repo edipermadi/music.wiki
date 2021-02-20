@@ -1,6 +1,6 @@
 # ENaturalMinor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,7 +17,7 @@ E
 - B
 ## Scales
 
-- [ENaturalHarmonicMajor](ScaleENaturalHarmonicMajor.md)
-- [ENaturalIonian](ScaleENaturalIonian.md)
-- [ENaturalLydian](ScaleENaturalLydian.md)
-- [ENaturalAeolianHarmonic](ScaleENaturalAeolianHarmonic.md)
+- [ENaturalHarmonicMajor](ScaleENaturalHarmonicMajor)
+- [ENaturalIonian](ScaleENaturalIonian)
+- [ENaturalLydian](ScaleENaturalLydian)
+- [ENaturalAeolianHarmonic](ScaleENaturalAeolianHarmonic)

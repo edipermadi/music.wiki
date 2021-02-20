@@ -1,6 +1,6 @@
 # Scale Db DorianFlat2
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

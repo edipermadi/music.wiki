@@ -1,6 +1,6 @@
 # Scale Db Phrygian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

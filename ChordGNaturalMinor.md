@@ -1,6 +1,6 @@
 # GNaturalMinor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,9 +17,9 @@ G
 - D
 ## Scales
 
-- [GNaturalAeolian](ScaleGNaturalAeolian.md)
-- [GNaturalMelodicMajor](ScaleGNaturalMelodicMajor.md)
-- [GNaturalDorian](ScaleGNaturalDorian.md)
-- [GNaturalMixolydian](ScaleGNaturalMixolydian.md)
-- [GNaturalLydianDiminished](ScaleGNaturalLydianDiminished.md)
-- [GNaturalLydianDominant](ScaleGNaturalLydianDominant.md)
+- [GNaturalAeolian](ScaleGNaturalAeolian)
+- [GNaturalMelodicMajor](ScaleGNaturalMelodicMajor)
+- [GNaturalDorian](ScaleGNaturalDorian)
+- [GNaturalMixolydian](ScaleGNaturalMixolydian)
+- [GNaturalLydianDiminished](ScaleGNaturalLydianDiminished)
+- [GNaturalLydianDominant](ScaleGNaturalLydianDominant)

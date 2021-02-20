@@ -1,6 +1,6 @@
 # AFlatMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,12 +17,12 @@ Ab
 - Eb
 ## Scales
 
-- [AFlatUltralocrian](ScaleAFlatUltralocrian.md)
-- [AFlatLocrianDoubleFlat7](ScaleAFlatLocrianDoubleFlat7.md)
-- [AFlatSuperLocrian](ScaleAFlatSuperLocrian.md)
-- [AFlatLocrian](ScaleAFlatLocrian.md)
-- [AFlatMinorLocrian](ScaleAFlatMinorLocrian.md)
-- [AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4.md)
-- [AFlatPhrygian](ScaleAFlatPhrygian.md)
-- [AFlatAeolian](ScaleAFlatAeolian.md)
-- [AFlatHarmonicMinor](ScaleAFlatHarmonicMinor.md)
+- [AFlatUltralocrian](ScaleAFlatUltralocrian)
+- [AFlatLocrianDoubleFlat7](ScaleAFlatLocrianDoubleFlat7)
+- [AFlatSuperLocrian](ScaleAFlatSuperLocrian)
+- [AFlatLocrian](ScaleAFlatLocrian)
+- [AFlatMinorLocrian](ScaleAFlatMinorLocrian)
+- [AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4)
+- [AFlatPhrygian](ScaleAFlatPhrygian)
+- [AFlatAeolian](ScaleAFlatAeolian)
+- [AFlatHarmonicMinor](ScaleAFlatHarmonicMinor)

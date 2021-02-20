@@ -1,6 +1,6 @@
 # DSharpDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,5 +17,5 @@ D#
 - A
 ## Scales
 
-- [DSharpAeolianHarmonic](ScaleDSharpAeolianHarmonic.md)
-- [DSharpLydianAugmented2](ScaleDSharpLydianAugmented2.md)
+- [DSharpAeolianHarmonic](ScaleDSharpAeolianHarmonic)
+- [DSharpLydianAugmented2](ScaleDSharpLydianAugmented2)

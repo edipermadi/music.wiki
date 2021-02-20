@@ -1,6 +1,6 @@
 # DFlatAugmented
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,6 +17,6 @@ Db
 - A
 ## Scales
 
-- [DFlatLocrianSharp6](ScaleDFlatLocrianSharp6.md)
-- [DFlatDorianFlat2](ScaleDFlatDorianFlat2.md)
-- [DFlatMixolydianFlat2](ScaleDFlatMixolydianFlat2.md)
+- [DFlatLocrianSharp6](ScaleDFlatLocrianSharp6)
+- [DFlatDorianFlat2](ScaleDFlatDorianFlat2)
+- [DFlatMixolydianFlat2](ScaleDFlatMixolydianFlat2)

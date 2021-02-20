@@ -1,6 +1,6 @@
 # Scale F MelodicMajor
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

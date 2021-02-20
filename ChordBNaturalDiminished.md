@@ -1,6 +1,6 @@
 # BNaturalDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,8 +17,8 @@ B
 - F
 ## Scales
 
-- [BNaturalHarmonicMinor](ScaleBNaturalHarmonicMinor.md)
-- [BNaturalHarmonicMajor](ScaleBNaturalHarmonicMajor.md)
-- [BNaturalMelodicMinor](ScaleBNaturalMelodicMinor.md)
-- [BNaturalIonian](ScaleBNaturalIonian.md)
-- [BNaturalIonianAugmented](ScaleBNaturalIonianAugmented.md)
+- [BNaturalHarmonicMinor](ScaleBNaturalHarmonicMinor)
+- [BNaturalHarmonicMajor](ScaleBNaturalHarmonicMajor)
+- [BNaturalMelodicMinor](ScaleBNaturalMelodicMinor)
+- [BNaturalIonian](ScaleBNaturalIonian)
+- [BNaturalIonianAugmented](ScaleBNaturalIonianAugmented)

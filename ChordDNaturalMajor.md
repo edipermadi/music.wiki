@@ -1,6 +1,6 @@
 # DNaturalMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,8 +17,8 @@ D
 - A
 ## Scales
 
-- [DNaturalLydianDiminished](ScaleDNaturalLydianDiminished.md)
-- [DNaturalLydianDominant](ScaleDNaturalLydianDominant.md)
-- [DNaturalLydianMinor](ScaleDNaturalLydianMinor.md)
-- [DNaturalLydian](ScaleDNaturalLydian.md)
-- [DNaturalLydianAugmented](ScaleDNaturalLydianAugmented.md)
+- [DNaturalLydianDiminished](ScaleDNaturalLydianDiminished)
+- [DNaturalLydianDominant](ScaleDNaturalLydianDominant)
+- [DNaturalLydianMinor](ScaleDNaturalLydianMinor)
+- [DNaturalLydian](ScaleDNaturalLydian)
+- [DNaturalLydianAugmented](ScaleDNaturalLydianAugmented)

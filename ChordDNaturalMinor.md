@@ -1,6 +1,6 @@
 # DNaturalMinor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,9 +17,9 @@ D
 - A
 ## Scales
 
-- [DNaturalDorianFlat5](ScaleDNaturalDorianFlat5.md)
-- [DNaturalDorian](ScaleDNaturalDorian.md)
-- [DNaturalMixolydian](ScaleDNaturalMixolydian.md)
-- [DNaturalMelodicMinor](ScaleDNaturalMelodicMinor.md)
-- [DNaturalIonian](ScaleDNaturalIonian.md)
-- [DNaturalIonianAugmented](ScaleDNaturalIonianAugmented.md)
+- [DNaturalDorianFlat5](ScaleDNaturalDorianFlat5)
+- [DNaturalDorian](ScaleDNaturalDorian)
+- [DNaturalMixolydian](ScaleDNaturalMixolydian)
+- [DNaturalMelodicMinor](ScaleDNaturalMelodicMinor)
+- [DNaturalIonian](ScaleDNaturalIonian)
+- [DNaturalIonianAugmented](ScaleDNaturalIonianAugmented)

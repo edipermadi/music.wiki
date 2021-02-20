@@ -1,6 +1,6 @@
 # Scale B Locrian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

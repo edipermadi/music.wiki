@@ -1,6 +1,6 @@
 # Scale E Ultralocrian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

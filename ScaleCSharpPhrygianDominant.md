@@ -1,6 +1,6 @@
 # Scale C# PhrygianDominant
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

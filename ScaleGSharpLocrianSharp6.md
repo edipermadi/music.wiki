@@ -1,6 +1,6 @@
 # Scale G# LocrianSharp6
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

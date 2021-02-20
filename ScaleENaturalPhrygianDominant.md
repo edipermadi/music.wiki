@@ -1,6 +1,6 @@
 # Scale E PhrygianDominant
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

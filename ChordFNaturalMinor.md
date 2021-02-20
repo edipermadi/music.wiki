@@ -1,6 +1,6 @@
 # FNaturalMinor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,12 +17,12 @@ F
 - C
 ## Scales
 
-- [FNaturalLocrianDoubleFlat7](ScaleFNaturalLocrianDoubleFlat7.md)
-- [FNaturalLocrian](ScaleFNaturalLocrian.md)
-- [FNaturalMinorLocrian](ScaleFNaturalMinorLocrian.md)
-- [FNaturalPhrygian](ScaleFNaturalPhrygian.md)
-- [FNaturalAeolian](ScaleFNaturalAeolian.md)
-- [FNaturalPhrygianDominant](ScaleFNaturalPhrygianDominant.md)
-- [FNaturalMelodicMajor](ScaleFNaturalMelodicMajor.md)
-- [FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor.md)
-- [FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor.md)
+- [FNaturalLocrianDoubleFlat7](ScaleFNaturalLocrianDoubleFlat7)
+- [FNaturalLocrian](ScaleFNaturalLocrian)
+- [FNaturalMinorLocrian](ScaleFNaturalMinorLocrian)
+- [FNaturalPhrygian](ScaleFNaturalPhrygian)
+- [FNaturalAeolian](ScaleFNaturalAeolian)
+- [FNaturalPhrygianDominant](ScaleFNaturalPhrygianDominant)
+- [FNaturalMelodicMajor](ScaleFNaturalMelodicMajor)
+- [FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor)
+- [FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor)

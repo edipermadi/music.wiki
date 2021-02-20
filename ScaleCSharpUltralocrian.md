@@ -1,6 +1,6 @@
 # Scale C# Ultralocrian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

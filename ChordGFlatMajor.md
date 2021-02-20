@@ -1,6 +1,6 @@
 # GFlatMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,6 +17,6 @@ Gb
 - Db
 ## Scales
 
-- [GFlatSuperLocrian](ScaleGFlatSuperLocrian.md)
-- [GFlatLocrian](ScaleGFlatLocrian.md)
-- [GFlatLocrianSharp6](ScaleGFlatLocrianSharp6.md)
+- [GFlatSuperLocrian](ScaleGFlatSuperLocrian)
+- [GFlatLocrian](ScaleGFlatLocrian)
+- [GFlatLocrianSharp6](ScaleGFlatLocrianSharp6)

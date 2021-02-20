@@ -1,6 +1,6 @@
 # CNaturalMinor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,21 +17,21 @@ C
 - G
 ## Scales
 
-- [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4.md)
-- [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4.md)
-- [CNaturalPhrygian](ScaleCNaturalPhrygian.md)
-- [CNaturalPhrygian](ScaleCNaturalPhrygian.md)
-- [CNaturalAeolian](ScaleCNaturalAeolian.md)
-- [CNaturalAeolian](ScaleCNaturalAeolian.md)
-- [CNaturalDorianFlat2](ScaleCNaturalDorianFlat2.md)
-- [CNaturalDorianFlat2](ScaleCNaturalDorianFlat2.md)
-- [CNaturalDorian](ScaleCNaturalDorian.md)
-- [CNaturalDorian](ScaleCNaturalDorian.md)
-- [CNaturalLydianDiminished](ScaleCNaturalLydianDiminished.md)
-- [CNaturalLydianDiminished](ScaleCNaturalLydianDiminished.md)
-- [CNaturalHarmonicMinor](ScaleCNaturalHarmonicMinor.md)
-- [CNaturalHarmonicMinor](ScaleCNaturalHarmonicMinor.md)
-- [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor.md)
-- [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor.md)
-- [CNaturalLydianMinor](ScaleCNaturalLydianMinor.md)
-- [CNaturalLydianMinor](ScaleCNaturalLydianMinor.md)
+- [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4)
+- [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4)
+- [CNaturalPhrygian](ScaleCNaturalPhrygian)
+- [CNaturalPhrygian](ScaleCNaturalPhrygian)
+- [CNaturalAeolian](ScaleCNaturalAeolian)
+- [CNaturalAeolian](ScaleCNaturalAeolian)
+- [CNaturalDorianFlat2](ScaleCNaturalDorianFlat2)
+- [CNaturalDorianFlat2](ScaleCNaturalDorianFlat2)
+- [CNaturalDorian](ScaleCNaturalDorian)
+- [CNaturalDorian](ScaleCNaturalDorian)
+- [CNaturalLydianDiminished](ScaleCNaturalLydianDiminished)
+- [CNaturalLydianDiminished](ScaleCNaturalLydianDiminished)
+- [CNaturalHarmonicMinor](ScaleCNaturalHarmonicMinor)
+- [CNaturalHarmonicMinor](ScaleCNaturalHarmonicMinor)
+- [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor)
+- [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor)
+- [CNaturalLydianMinor](ScaleCNaturalLydianMinor)
+- [CNaturalLydianMinor](ScaleCNaturalLydianMinor)

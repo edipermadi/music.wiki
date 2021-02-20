@@ -1,6 +1,6 @@
 # ANaturalDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,10 +17,10 @@ A
 - Eb
 ## Scales
 
-- [ANaturalLocrianSharp6](ScaleANaturalLocrianSharp6.md)
-- [ANaturalDorianFlat5](ScaleANaturalDorianFlat5.md)
-- [ANaturalDorianFlat2](ScaleANaturalDorianFlat2.md)
-- [ANaturalDorian](ScaleANaturalDorian.md)
-- [ANaturalLydianDiminished](ScaleANaturalLydianDiminished.md)
-- [ANaturalMelodicMinor](ScaleANaturalMelodicMinor.md)
-- [ANaturalLydianMinor](ScaleANaturalLydianMinor.md)
+- [ANaturalLocrianSharp6](ScaleANaturalLocrianSharp6)
+- [ANaturalDorianFlat5](ScaleANaturalDorianFlat5)
+- [ANaturalDorianFlat2](ScaleANaturalDorianFlat2)
+- [ANaturalDorian](ScaleANaturalDorian)
+- [ANaturalLydianDiminished](ScaleANaturalLydianDiminished)
+- [ANaturalMelodicMinor](ScaleANaturalMelodicMinor)
+- [ANaturalLydianMinor](ScaleANaturalLydianMinor)

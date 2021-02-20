@@ -1,6 +1,6 @@
 # ENaturalDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,8 +17,8 @@ E
 - Bb
 ## Scales
 
-- [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant.md)
-- [ENaturalMelodicMajor](ScaleENaturalMelodicMajor.md)
-- [ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2.md)
-- [ENaturalMixolydian](ScaleENaturalMixolydian.md)
-- [ENaturalLydianDominant](ScaleENaturalLydianDominant.md)
+- [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)
+- [ENaturalMelodicMajor](ScaleENaturalMelodicMajor)
+- [ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2)
+- [ENaturalMixolydian](ScaleENaturalMixolydian)
+- [ENaturalLydianDominant](ScaleENaturalLydianDominant)

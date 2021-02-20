@@ -1,6 +1,6 @@
 # Scale Db SuperLocrian
 
-[Scales Index](scales.md)
+[Scales Index](scales)
 
 ## Tonic
 

@@ -1,6 +1,6 @@
 # DNaturalDiminished
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,8 +17,8 @@ D
 - Ab
 ## Scales
 
-- [DNaturalMinorLocrian](ScaleDNaturalMinorLocrian.md)
-- [DNaturalAeolian](ScaleDNaturalAeolian.md)
-- [DNaturalMelodicMajor](ScaleDNaturalMelodicMajor.md)
-- [DNaturalHarmonicMinor](ScaleDNaturalHarmonicMinor.md)
-- [DNaturalHarmonicMajor](ScaleDNaturalHarmonicMajor.md)
+- [DNaturalMinorLocrian](ScaleDNaturalMinorLocrian)
+- [DNaturalAeolian](ScaleDNaturalAeolian)
+- [DNaturalMelodicMajor](ScaleDNaturalMelodicMajor)
+- [DNaturalHarmonicMinor](ScaleDNaturalHarmonicMinor)
+- [DNaturalHarmonicMajor](ScaleDNaturalHarmonicMajor)

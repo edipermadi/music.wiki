@@ -1,6 +1,6 @@
 # ANaturalMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,4 +17,4 @@ A
 - E
 ## Scales
 
-- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian.md)
+- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian)

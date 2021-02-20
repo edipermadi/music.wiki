@@ -1,6 +1,6 @@
 # BNaturalMajor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,5 +17,5 @@ B
 - F#
 ## Scales
 
-- [BNaturalAeolianHarmonic](ScaleBNaturalAeolianHarmonic.md)
-- [BNaturalLydianAugmented2](ScaleBNaturalLydianAugmented2.md)
+- [BNaturalAeolianHarmonic](ScaleBNaturalAeolianHarmonic)
+- [BNaturalLydianAugmented2](ScaleBNaturalLydianAugmented2)

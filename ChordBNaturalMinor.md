@@ -1,6 +1,6 @@
 # BNaturalMinor
 
-[Chords Index](chords.md)
+[Chords Index](chords)
 
 ## Root
 
@@ -17,6 +17,6 @@ B
 - F#
 ## Scales
 
-- [BNaturalLydianMinor](ScaleBNaturalLydianMinor.md)
-- [BNaturalLydian](ScaleBNaturalLydian.md)
-- [BNaturalLydianAugmented](ScaleBNaturalLydianAugmented.md)
+- [BNaturalLydianMinor](ScaleBNaturalLydianMinor)
+- [BNaturalLydian](ScaleBNaturalLydian)
+- [BNaturalLydianAugmented](ScaleBNaturalLydianAugmented)
