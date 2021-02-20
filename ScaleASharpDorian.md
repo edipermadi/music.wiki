@@ -18,7 +18,7 @@ A#
 - A#
 ## Illustration
 
-![ASharpDorian](ScaleASharpDorian.png)
+![ASharpDorian](ScaleASharpDorianRootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpLydianDominant](ScaleCSharpLydianDominant.png)
+![CSharpLydianDominant](ScaleCSharpLydianDominantRootPosition.png)
 
 ## Chords
 

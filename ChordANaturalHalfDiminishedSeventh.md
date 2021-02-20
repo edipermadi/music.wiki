@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalHalfDiminishedSeventh](ChordANaturalHalfDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

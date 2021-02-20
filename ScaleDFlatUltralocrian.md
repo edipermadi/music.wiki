@@ -18,7 +18,7 @@ Db
 - Db
 ## Illustration
 
-![DFlatUltralocrian](ScaleDFlatUltralocrian.png)
+![DFlatUltralocrian](ScaleDFlatUltralocrianRootPosition.png)
 
 ## Chords
 

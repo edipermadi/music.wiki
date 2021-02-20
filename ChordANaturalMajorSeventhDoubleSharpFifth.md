@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalMajorSeventhDoubleSharpFifth](ChordANaturalMajorSeventhDoubleSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

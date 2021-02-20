@@ -6,10 +6,6 @@
 
 Gb
 
-## Illustration
-
-![GFlatLocrian](ChordGFlatLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

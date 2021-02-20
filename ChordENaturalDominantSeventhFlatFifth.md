@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalDominantSeventhFlatFifth](ChordENaturalDominantSeventhFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -6,10 +6,6 @@
 
 B
 
-## Illustration
-
-![BNaturalLydian](ChordBNaturalLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

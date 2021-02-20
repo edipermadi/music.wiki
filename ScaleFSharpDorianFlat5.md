@@ -18,7 +18,7 @@ F#
 - F#
 ## Illustration
 
-![FSharpDorianFlat5](ScaleFSharpDorianFlat5.png)
+![FSharpDorianFlat5](ScaleFSharpDorianFlat5RootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 F
 
-## Illustration
-
-![FNaturalMinorMajorSeventh](ChordFNaturalMinorMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpLocrian](ChordFSharpLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

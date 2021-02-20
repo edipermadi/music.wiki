@@ -18,7 +18,7 @@ D#
 - D#
 ## Illustration
 
-![DSharpLydian](ScaleDSharpLydian.png)
+![DSharpLydian](ScaleDSharpLydianRootPosition.png)
 
 ## Chords
 

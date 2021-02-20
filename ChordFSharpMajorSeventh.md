@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpMajorSeventh](ChordFSharpMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

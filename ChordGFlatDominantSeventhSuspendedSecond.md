@@ -6,10 +6,6 @@
 
 Gb
 
-## Illustration
-
-![GFlatDominantSeventhSuspendedSecond](ChordGFlatDominantSeventhSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

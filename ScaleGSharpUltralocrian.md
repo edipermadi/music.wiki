@@ -18,7 +18,7 @@ G#
 - G#
 ## Illustration
 
-![GSharpUltralocrian](ScaleGSharpUltralocrian.png)
+![GSharpUltralocrian](ScaleGSharpUltralocrianRootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ F
 - F
 ## Illustration
 
-![FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor.png)
+![FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinorRootPosition.png)
 
 ## Chords
 

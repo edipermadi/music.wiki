@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpLydian](ChordFSharpLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

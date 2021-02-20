@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatLocrian](ScaleEFlatLocrian.png)
+![EFlatLocrian](ScaleEFlatLocrianRootPosition.png)
 
 ## Chords
 

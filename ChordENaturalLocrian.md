@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalLocrian](ChordENaturalLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatDiminished](ChordAFlatDiminished.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

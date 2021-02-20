@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatLydian](ChordAFlatLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

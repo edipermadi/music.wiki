@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatMajorSeventh](ChordEFlatMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

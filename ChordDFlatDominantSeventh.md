@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatDominantSeventh](ChordDFlatDominantSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

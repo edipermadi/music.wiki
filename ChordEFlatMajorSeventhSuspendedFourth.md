@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatMajorSeventhSuspendedFourth](ChordEFlatMajorSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

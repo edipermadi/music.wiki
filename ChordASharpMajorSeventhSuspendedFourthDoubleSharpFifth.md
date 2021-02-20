@@ -6,10 +6,6 @@
 
 A#
 
-## Illustration
-
-![ASharpMajorSeventhSuspendedFourthDoubleSharpFifth](ChordASharpMajorSeventhSuspendedFourthDoubleSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

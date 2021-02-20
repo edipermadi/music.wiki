@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatLydian](ChordEFlatLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

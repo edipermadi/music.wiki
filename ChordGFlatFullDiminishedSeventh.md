@@ -6,10 +6,6 @@
 
 Gb
 
-## Illustration
-
-![GFlatFullDiminishedSeventh](ChordGFlatFullDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

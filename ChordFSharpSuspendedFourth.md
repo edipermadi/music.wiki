@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpSuspendedFourth](ChordFSharpSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

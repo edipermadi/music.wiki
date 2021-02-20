@@ -18,7 +18,7 @@ E
 - E
 ## Illustration
 
-![ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant.png)
+![ENaturalPhrygianDominant](ScaleENaturalPhrygianDominantRootPosition.png)
 
 ## Chords
 

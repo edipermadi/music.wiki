@@ -6,10 +6,6 @@
 
 D#
 
-## Illustration
-
-![DSharpSuspendedSecond](ChordDSharpSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

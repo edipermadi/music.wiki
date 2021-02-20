@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpDominantSeventhSuspendedSecondFlatFifth](ChordCSharpDominantSeventhSuspendedSecondFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

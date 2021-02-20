@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatMajor](ChordBFlatMajor.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatMixolydianFlat2](ScaleEFlatMixolydianFlat2.png)
+![EFlatMixolydianFlat2](ScaleEFlatMixolydianFlat2RootPosition.png)
 
 ## Chords
 

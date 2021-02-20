@@ -6,10 +6,6 @@
 
 D
 
-## Illustration
-
-![DNaturalDominantSeventhSuspendedSecondFlatFifth](ChordDNaturalDominantSeventhSuspendedSecondFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

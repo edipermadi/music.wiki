@@ -18,7 +18,7 @@ B
 - B
 ## Illustration
 
-![BNaturalIonian](ScaleBNaturalIonian.png)
+![BNaturalIonian](ScaleBNaturalIonianRootPosition.png)
 
 ## Chords
 

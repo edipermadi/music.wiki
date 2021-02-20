@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatMajorSeventhFlatFifth](ChordDFlatMajorSeventhFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

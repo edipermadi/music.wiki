@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatPhrygianAddSeventh](ChordEFlatPhrygianAddSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalMinorSeventhDoubleFlatFifth](ChordENaturalMinorSeventhDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

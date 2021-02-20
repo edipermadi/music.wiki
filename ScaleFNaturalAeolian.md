@@ -18,7 +18,7 @@ F
 - F
 ## Illustration
 
-![FNaturalAeolian](ScaleFNaturalAeolian.png)
+![FNaturalAeolian](ScaleFNaturalAeolianRootPosition.png)
 
 ## Chords
 

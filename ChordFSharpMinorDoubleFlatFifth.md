@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpMinorDoubleFlatFifth](ChordFSharpMinorDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

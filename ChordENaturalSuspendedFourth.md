@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalSuspendedFourth](ChordENaturalSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

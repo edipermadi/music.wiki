@@ -18,7 +18,7 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatLocrianDoubleFlat7](ScaleAFlatLocrianDoubleFlat7.png)
+![AFlatLocrianDoubleFlat7](ScaleAFlatLocrianDoubleFlat7RootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalIonianAugmented](ScaleGNaturalIonianAugmented.png)
+![GNaturalIonianAugmented](ScaleGNaturalIonianAugmentedRootPosition.png)
 
 ## Chords
 

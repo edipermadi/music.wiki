@@ -18,7 +18,7 @@ B
 - B
 ## Illustration
 
-![BNaturalPhrygianDominant](ScaleBNaturalPhrygianDominant.png)
+![BNaturalPhrygianDominant](ScaleBNaturalPhrygianDominantRootPosition.png)
 
 ## Chords
 

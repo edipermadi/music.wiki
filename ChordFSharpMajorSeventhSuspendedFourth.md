@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpMajorSeventhSuspendedFourth](ChordFSharpMajorSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

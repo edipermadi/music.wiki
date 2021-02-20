@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatMinorSeventhDoubleFlatFifth](ChordAFlatMinorSeventhDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

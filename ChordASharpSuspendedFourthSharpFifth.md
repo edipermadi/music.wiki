@@ -6,10 +6,6 @@
 
 A#
 
-## Illustration
-
-![ASharpSuspendedFourthSharpFifth](ChordASharpSuspendedFourthSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpLocrian](ScaleCSharpLocrian.png)
+![CSharpLocrian](ScaleCSharpLocrianRootPosition.png)
 
 ## Chords
 

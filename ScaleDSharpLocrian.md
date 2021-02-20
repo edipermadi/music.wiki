@@ -18,7 +18,7 @@ D#
 - D#
 ## Illustration
 
-![DSharpLocrian](ScaleDSharpLocrian.png)
+![DSharpLocrian](ScaleDSharpLocrianRootPosition.png)
 
 ## Chords
 

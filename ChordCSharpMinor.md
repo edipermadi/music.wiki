@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpMinor](ChordCSharpMinor.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

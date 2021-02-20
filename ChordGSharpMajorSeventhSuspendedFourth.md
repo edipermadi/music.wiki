@@ -6,10 +6,6 @@
 
 G#
 
-## Illustration
-
-![GSharpMajorSeventhSuspendedFourth](ChordGSharpMajorSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

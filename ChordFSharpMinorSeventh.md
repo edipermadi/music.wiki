@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpMinorSeventh](ChordFSharpMinorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

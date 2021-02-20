@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatPhrygianAddSeventh](ChordAFlatPhrygianAddSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

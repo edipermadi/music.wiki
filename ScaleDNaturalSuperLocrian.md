@@ -18,7 +18,7 @@ D
 - D
 ## Illustration
 
-![DNaturalSuperLocrian](ScaleDNaturalSuperLocrian.png)
+![DNaturalSuperLocrian](ScaleDNaturalSuperLocrianRootPosition.png)
 
 ## Chords
 

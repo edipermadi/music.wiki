@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpMinorDoubleFlatFifth](ChordCSharpMinorDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

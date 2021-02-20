@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalFullDiminishedSeventh](ChordANaturalFullDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

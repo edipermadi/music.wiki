@@ -6,10 +6,6 @@
 
 A#
 
-## Illustration
-
-![ASharpMinorMajorSeventh](ChordASharpMinorMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

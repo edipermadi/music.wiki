@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpDominantSeventhSuspendedSecond](ChordFSharpDominantSeventhSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

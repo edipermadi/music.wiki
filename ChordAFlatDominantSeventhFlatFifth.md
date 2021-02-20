@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatDominantSeventhFlatFifth](ChordAFlatDominantSeventhFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

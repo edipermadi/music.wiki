@@ -6,10 +6,6 @@
 
 B
 
-## Illustration
-
-![BNaturalMajorSeventhSuspendedSecond](ChordBNaturalMajorSeventhSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ F#
 - F#
 ## Illustration
 
-![FSharpPhrygianFlat4](ScaleFSharpPhrygianFlat4.png)
+![FSharpPhrygianFlat4](ScaleFSharpPhrygianFlat4RootPosition.png)
 
 ## Chords
 

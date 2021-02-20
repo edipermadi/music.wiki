@@ -6,10 +6,6 @@
 
 Gb
 
-## Illustration
-
-![GFlatMinorSharpFifth](ChordGFlatMinorSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

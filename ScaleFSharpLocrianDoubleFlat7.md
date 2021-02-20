@@ -18,7 +18,7 @@ F#
 - F#
 ## Illustration
 
-![FSharpLocrianDoubleFlat7](ScaleFSharpLocrianDoubleFlat7.png)
+![FSharpLocrianDoubleFlat7](ScaleFSharpLocrianDoubleFlat7RootPosition.png)
 
 ## Chords
 

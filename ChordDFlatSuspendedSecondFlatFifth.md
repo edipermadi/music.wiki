@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatSuspendedSecondFlatFifth](ChordDFlatSuspendedSecondFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -6,10 +6,6 @@
 
 G
 
-## Illustration
-
-![GNaturalMajorSeventhSuspendedFourthDoubleSharpFifth](ChordGNaturalMajorSeventhSuspendedFourthDoubleSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

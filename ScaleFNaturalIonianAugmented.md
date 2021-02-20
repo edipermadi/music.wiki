@@ -18,7 +18,7 @@ F
 - F
 ## Illustration
 
-![FNaturalIonianAugmented](ScaleFNaturalIonianAugmented.png)
+![FNaturalIonianAugmented](ScaleFNaturalIonianAugmentedRootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatAeolianHarmonic](ScaleEFlatAeolianHarmonic.png)
+![EFlatAeolianHarmonic](ScaleEFlatAeolianHarmonicRootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ E
 - E
 ## Illustration
 
-![ENaturalPhrygianFlat4](ScaleENaturalPhrygianFlat4.png)
+![ENaturalPhrygianFlat4](ScaleENaturalPhrygianFlat4RootPosition.png)
 
 ## Chords
 

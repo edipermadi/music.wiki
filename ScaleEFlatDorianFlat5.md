@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatDorianFlat5](ScaleEFlatDorianFlat5.png)
+![EFlatDorianFlat5](ScaleEFlatDorianFlat5RootPosition.png)
 
 ## Chords
 

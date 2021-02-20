@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalMajorDoubleSharpFifth](ChordENaturalMajorDoubleSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

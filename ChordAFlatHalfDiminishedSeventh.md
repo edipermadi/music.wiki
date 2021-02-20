@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatHalfDiminishedSeventh](ChordAFlatHalfDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

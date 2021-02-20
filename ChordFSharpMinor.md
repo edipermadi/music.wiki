@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpMinor](ChordFSharpMinor.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

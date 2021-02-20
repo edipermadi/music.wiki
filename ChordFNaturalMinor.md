@@ -6,10 +6,6 @@
 
 F
 
-## Illustration
-
-![FNaturalMinor](ChordFNaturalMinor.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

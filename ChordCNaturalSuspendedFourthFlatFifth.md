@@ -6,10 +6,6 @@
 
 C
 
-## Illustration
-
-![CNaturalSuspendedFourthFlatFifth](ChordCNaturalSuspendedFourthFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

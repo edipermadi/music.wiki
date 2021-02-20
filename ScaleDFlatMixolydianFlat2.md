@@ -18,7 +18,7 @@ Db
 - Db
 ## Illustration
 
-![DFlatMixolydianFlat2](ScaleDFlatMixolydianFlat2.png)
+![DFlatMixolydianFlat2](ScaleDFlatMixolydianFlat2RootPosition.png)
 
 ## Chords
 

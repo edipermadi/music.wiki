@@ -18,7 +18,7 @@ Db
 - Db
 ## Illustration
 
-![DFlatLydian](ScaleDFlatLydian.png)
+![DFlatLydian](ScaleDFlatLydianRootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalMixolydian](ScaleGNaturalMixolydian.png)
+![GNaturalMixolydian](ScaleGNaturalMixolydianRootPosition.png)
 
 ## Chords
 

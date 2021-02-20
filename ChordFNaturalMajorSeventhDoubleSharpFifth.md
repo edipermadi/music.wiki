@@ -6,10 +6,6 @@
 
 F
 
-## Illustration
-
-![FNaturalMajorSeventhDoubleSharpFifth](ChordFNaturalMajorSeventhDoubleSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

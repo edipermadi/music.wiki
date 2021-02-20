@@ -18,7 +18,7 @@ A
 - A
 ## Illustration
 
-![ANaturalMinorLocrian](ScaleANaturalMinorLocrian.png)
+![ANaturalMinorLocrian](ScaleANaturalMinorLocrianRootPosition.png)
 
 ## Chords
 

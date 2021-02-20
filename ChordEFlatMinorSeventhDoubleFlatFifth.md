@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatMinorSeventhDoubleFlatFifth](ChordEFlatMinorSeventhDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ A#
 - A#
 ## Illustration
 
-![ASharpMelodicMinor](ScaleASharpMelodicMinor.png)
+![ASharpMelodicMinor](ScaleASharpMelodicMinorRootPosition.png)
 
 ## Chords
 

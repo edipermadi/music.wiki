@@ -6,10 +6,6 @@
 
 A#
 
-## Illustration
-
-![ASharpMajorDoubleSharpFifth](ChordASharpMajorDoubleSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

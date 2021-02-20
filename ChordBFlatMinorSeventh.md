@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatMinorSeventh](ChordBFlatMinorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

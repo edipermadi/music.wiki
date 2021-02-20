@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatLocrian](ChordDFlatLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

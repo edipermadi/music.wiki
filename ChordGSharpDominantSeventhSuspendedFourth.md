@@ -6,10 +6,6 @@
 
 G#
 
-## Illustration
-
-![GSharpDominantSeventhSuspendedFourth](ChordGSharpDominantSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

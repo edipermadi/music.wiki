@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpUltralocrian](ScaleCSharpUltralocrian.png)
+![CSharpUltralocrian](ScaleCSharpUltralocrianRootPosition.png)
 
 ## Chords
 

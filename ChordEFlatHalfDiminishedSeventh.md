@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatHalfDiminishedSeventh](ChordEFlatHalfDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

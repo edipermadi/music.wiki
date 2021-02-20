@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalMajorSeventh](ChordENaturalMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ G#
 - G#
 ## Illustration
 
-![GSharpDorian](ScaleGSharpDorian.png)
+![GSharpDorian](ScaleGSharpDorianRootPosition.png)
 
 ## Chords
 

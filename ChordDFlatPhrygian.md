@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatPhrygian](ChordDFlatPhrygian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

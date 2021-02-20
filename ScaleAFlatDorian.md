@@ -18,7 +18,7 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatDorian](ScaleAFlatDorian.png)
+![AFlatDorian](ScaleAFlatDorianRootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatSuspendedSecondSharpFifth](ChordAFlatSuspendedSecondSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

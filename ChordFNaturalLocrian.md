@@ -6,10 +6,6 @@
 
 F
 
-## Illustration
-
-![FNaturalLocrian](ChordFNaturalLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

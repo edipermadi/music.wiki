@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalMajorSeventhSuspendedFourth](ChordANaturalMajorSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

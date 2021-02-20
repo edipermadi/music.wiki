@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatMajorSeventhSuspendedFourth](ChordBFlatMajorSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

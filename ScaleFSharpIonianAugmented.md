@@ -18,7 +18,7 @@ F#
 - F#
 ## Illustration
 
-![FSharpIonianAugmented](ScaleFSharpIonianAugmented.png)
+![FSharpIonianAugmented](ScaleFSharpIonianAugmentedRootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 G#
 
-## Illustration
-
-![GSharpLydian](ChordGSharpLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ E
 - E
 ## Illustration
 
-![ENaturalHarmonicMajor](ScaleENaturalHarmonicMajor.png)
+![ENaturalHarmonicMajor](ScaleENaturalHarmonicMajorRootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 D
 
-## Illustration
-
-![DNaturalMinorDoubleFlatFifth](ChordDNaturalMinorDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

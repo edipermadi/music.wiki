@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatHalfDiminishedSeventh](ChordBFlatHalfDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

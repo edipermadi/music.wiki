@@ -18,7 +18,7 @@ B
 - B
 ## Illustration
 
-![BNaturalMelodicMinor](ScaleBNaturalMelodicMinor.png)
+![BNaturalMelodicMinor](ScaleBNaturalMelodicMinorRootPosition.png)
 
 ## Chords
 

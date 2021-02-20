@@ -18,7 +18,7 @@ A
 - A
 ## Illustration
 
-![ANaturalHarmonicMinor](ScaleANaturalHarmonicMinor.png)
+![ANaturalHarmonicMinor](ScaleANaturalHarmonicMinorRootPosition.png)
 
 ## Chords
 

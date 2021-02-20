@@ -18,7 +18,7 @@ E
 - E
 ## Illustration
 
-![ENaturalUltralocrian](ScaleENaturalUltralocrian.png)
+![ENaturalUltralocrian](ScaleENaturalUltralocrianRootPosition.png)
 
 ## Chords
 

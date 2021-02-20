@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpPhrygianDominant](ScaleCSharpPhrygianDominant.png)
+![CSharpPhrygianDominant](ScaleCSharpPhrygianDominantRootPosition.png)
 
 ## Chords
 

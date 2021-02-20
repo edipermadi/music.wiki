@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpMixolydian](ScaleCSharpMixolydian.png)
+![CSharpMixolydian](ScaleCSharpMixolydianRootPosition.png)
 
 ## Chords
 

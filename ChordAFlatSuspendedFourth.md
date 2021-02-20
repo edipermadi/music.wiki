@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatSuspendedFourth](ChordAFlatSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

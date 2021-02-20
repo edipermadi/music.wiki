@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatAugmentedAugmentedSeventh](ChordEFlatAugmentedAugmentedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

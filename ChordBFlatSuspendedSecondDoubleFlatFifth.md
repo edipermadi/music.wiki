@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatSuspendedSecondDoubleFlatFifth](ChordBFlatSuspendedSecondDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

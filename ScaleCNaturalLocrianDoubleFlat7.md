@@ -18,7 +18,7 @@ C
 - C
 ## Illustration
 
-![CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7.png)
+![CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7RootPosition.png)
 
 ## Chords
 

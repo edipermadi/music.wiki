@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpDorianFlat2](ScaleCSharpDorianFlat2.png)
+![CSharpDorianFlat2](ScaleCSharpDorianFlat2RootPosition.png)
 
 ## Chords
 

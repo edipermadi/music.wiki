@@ -18,7 +18,7 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatIonianAugmented](ScaleGFlatIonianAugmented.png)
+![GFlatIonianAugmented](ScaleGFlatIonianAugmentedRootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatPhrygian](ChordBFlatPhrygian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

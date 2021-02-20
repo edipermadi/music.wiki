@@ -6,10 +6,6 @@
 
 B
 
-## Illustration
-
-![BNaturalMinorSeventh](ChordBNaturalMinorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

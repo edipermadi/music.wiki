@@ -6,10 +6,6 @@
 
 G#
 
-## Illustration
-
-![GSharpMajorSeventhFlatFifth](ChordGSharpMajorSeventhFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

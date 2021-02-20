@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalUltralocrian](ScaleGNaturalUltralocrian.png)
+![GNaturalUltralocrian](ScaleGNaturalUltralocrianRootPosition.png)
 
 ## Chords
 

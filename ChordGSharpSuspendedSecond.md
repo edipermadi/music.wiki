@@ -6,10 +6,6 @@
 
 G#
 
-## Illustration
-
-![GSharpSuspendedSecond](ChordGSharpSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

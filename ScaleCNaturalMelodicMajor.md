@@ -18,7 +18,7 @@ C
 - C
 ## Illustration
 
-![CNaturalMelodicMajor](ScaleCNaturalMelodicMajor.png)
+![CNaturalMelodicMajor](ScaleCNaturalMelodicMajorRootPosition.png)
 
 ## Chords
 

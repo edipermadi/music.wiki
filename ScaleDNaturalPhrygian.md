@@ -18,7 +18,7 @@ D
 - D
 ## Illustration
 
-![DNaturalPhrygian](ScaleDNaturalPhrygian.png)
+![DNaturalPhrygian](ScaleDNaturalPhrygianRootPosition.png)
 
 ## Chords
 

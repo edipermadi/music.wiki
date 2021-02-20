@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatDiminished](ChordEFlatDiminished.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

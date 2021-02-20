@@ -18,7 +18,7 @@ A#
 - A#
 ## Illustration
 
-![ASharpMixolydianFlat2](ScaleASharpMixolydianFlat2.png)
+![ASharpMixolydianFlat2](ScaleASharpMixolydianFlat2RootPosition.png)
 
 ## Chords
 

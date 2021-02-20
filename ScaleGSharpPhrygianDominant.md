@@ -18,7 +18,7 @@ G#
 - G#
 ## Illustration
 
-![GSharpPhrygianDominant](ScaleGSharpPhrygianDominant.png)
+![GSharpPhrygianDominant](ScaleGSharpPhrygianDominantRootPosition.png)
 
 ## Chords
 

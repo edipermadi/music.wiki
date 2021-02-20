@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonic.png)
+![GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonicRootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ G#
 - G#
 ## Illustration
 
-![GSharpMixolydian](ScaleGSharpMixolydian.png)
+![GSharpMixolydian](ScaleGSharpMixolydianRootPosition.png)
 
 ## Chords
 

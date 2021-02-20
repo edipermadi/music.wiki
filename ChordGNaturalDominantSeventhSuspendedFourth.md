@@ -6,10 +6,6 @@
 
 G
 
-## Illustration
-
-![GNaturalDominantSeventhSuspendedFourth](ChordGNaturalDominantSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

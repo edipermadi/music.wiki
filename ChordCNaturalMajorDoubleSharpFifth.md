@@ -6,10 +6,6 @@
 
 C
 
-## Illustration
-
-![CNaturalMajorDoubleSharpFifth](ChordCNaturalMajorDoubleSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

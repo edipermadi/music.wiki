@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalPhrygianFlat4](ScaleGNaturalPhrygianFlat4.png)
+![GNaturalPhrygianFlat4](ScaleGNaturalPhrygianFlat4RootPosition.png)
 
 ## Chords
 

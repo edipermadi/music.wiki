@@ -18,7 +18,7 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatUltralocrian](ScaleAFlatUltralocrian.png)
+![AFlatUltralocrian](ScaleAFlatUltralocrianRootPosition.png)
 
 ## Chords
 

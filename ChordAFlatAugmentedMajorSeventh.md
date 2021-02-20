@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatAugmentedMajorSeventh](ChordAFlatAugmentedMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

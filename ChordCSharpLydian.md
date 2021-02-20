@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpLydian](ChordCSharpLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

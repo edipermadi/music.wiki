@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalMinorSharpFifth](ChordENaturalMinorSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ E
 - E
 ## Illustration
 
-![ENaturalDorian](ScaleENaturalDorian.png)
+![ENaturalDorian](ScaleENaturalDorianRootPosition.png)
 
 ## Chords
 

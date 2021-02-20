@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatSuspendedFourthSharpFifth](ChordBFlatSuspendedFourthSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

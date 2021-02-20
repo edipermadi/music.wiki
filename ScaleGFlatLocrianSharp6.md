@@ -18,7 +18,7 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatLocrianSharp6](ScaleGFlatLocrianSharp6.png)
+![GFlatLocrianSharp6](ScaleGFlatLocrianSharp6RootPosition.png)
 
 ## Chords
 

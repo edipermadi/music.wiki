@@ -18,7 +18,7 @@ B
 - B
 ## Illustration
 
-![BNaturalPhrygianFlat4](ScaleBNaturalPhrygianFlat4.png)
+![BNaturalPhrygianFlat4](ScaleBNaturalPhrygianFlat4RootPosition.png)
 
 ## Chords
 

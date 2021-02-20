@@ -18,7 +18,7 @@ F#
 - F#
 ## Illustration
 
-![FSharpAeolianHarmonic](ScaleFSharpAeolianHarmonic.png)
+![FSharpAeolianHarmonic](ScaleFSharpAeolianHarmonicRootPosition.png)
 
 ## Chords
 

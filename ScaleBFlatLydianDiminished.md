@@ -18,7 +18,7 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatLydianDiminished](ScaleBFlatLydianDiminished.png)
+![BFlatLydianDiminished](ScaleBFlatLydianDiminishedRootPosition.png)
 
 ## Chords
 

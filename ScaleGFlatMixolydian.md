@@ -18,7 +18,7 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatMixolydian](ScaleGFlatMixolydian.png)
+![GFlatMixolydian](ScaleGFlatMixolydianRootPosition.png)
 
 ## Chords
 

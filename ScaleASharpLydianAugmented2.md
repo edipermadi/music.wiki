@@ -18,7 +18,7 @@ A#
 - A#
 ## Illustration
 
-![ASharpLydianAugmented2](ScaleASharpLydianAugmented2.png)
+![ASharpLydianAugmented2](ScaleASharpLydianAugmented2RootPosition.png)
 
 ## Chords
 

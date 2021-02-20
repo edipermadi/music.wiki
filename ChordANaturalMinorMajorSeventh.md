@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalMinorMajorSeventh](ChordANaturalMinorMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

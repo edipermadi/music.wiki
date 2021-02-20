@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatSuspendedFourth](ChordDFlatSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

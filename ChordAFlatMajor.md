@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatMajor](ChordAFlatMajor.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

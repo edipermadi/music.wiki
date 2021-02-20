@@ -6,10 +6,6 @@
 
 C
 
-## Illustration
-
-![CNaturalAugmentedMajorSeventh](ChordCNaturalAugmentedMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

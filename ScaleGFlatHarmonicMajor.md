@@ -18,7 +18,7 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatHarmonicMajor](ScaleGFlatHarmonicMajor.png)
+![GFlatHarmonicMajor](ScaleGFlatHarmonicMajorRootPosition.png)
 
 ## Chords
 

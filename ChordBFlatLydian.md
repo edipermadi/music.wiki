@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatLydian](ChordBFlatLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

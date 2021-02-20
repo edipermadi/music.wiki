@@ -6,10 +6,6 @@
 
 F
 
-## Illustration
-
-![FNaturalSuspendedSecond](ChordFNaturalSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

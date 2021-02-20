@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatAugmentedAugmentedSeventh](ChordDFlatAugmentedAugmentedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

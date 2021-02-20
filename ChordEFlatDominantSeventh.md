@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatDominantSeventh](ChordEFlatDominantSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

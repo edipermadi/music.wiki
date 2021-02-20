@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpSuspendedFourthFlatFifth](ChordCSharpSuspendedFourthFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

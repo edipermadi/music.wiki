@@ -18,7 +18,7 @@ Db
 - Db
 ## Illustration
 
-![DFlatAeolian](ScaleDFlatAeolian.png)
+![DFlatAeolian](ScaleDFlatAeolianRootPosition.png)
 
 ## Chords
 

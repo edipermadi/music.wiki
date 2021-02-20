@@ -6,10 +6,6 @@
 
 D#
 
-## Illustration
-
-![DSharpAugmented](ChordDSharpAugmented.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

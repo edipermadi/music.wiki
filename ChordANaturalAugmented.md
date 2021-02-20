@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalAugmented](ChordANaturalAugmented.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

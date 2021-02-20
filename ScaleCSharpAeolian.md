@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpAeolian](ScaleCSharpAeolian.png)
+![CSharpAeolian](ScaleCSharpAeolianRootPosition.png)
 
 ## Chords
 

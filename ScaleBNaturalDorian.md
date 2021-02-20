@@ -18,7 +18,7 @@ B
 - B
 ## Illustration
 
-![BNaturalDorian](ScaleBNaturalDorian.png)
+![BNaturalDorian](ScaleBNaturalDorianRootPosition.png)
 
 ## Chords
 

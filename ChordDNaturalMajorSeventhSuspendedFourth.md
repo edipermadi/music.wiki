@@ -6,10 +6,6 @@
 
 D
 
-## Illustration
-
-![DNaturalMajorSeventhSuspendedFourth](ChordDNaturalMajorSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

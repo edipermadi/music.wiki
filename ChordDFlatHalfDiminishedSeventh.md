@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatHalfDiminishedSeventh](ChordDFlatHalfDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

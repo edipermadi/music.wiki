@@ -6,10 +6,6 @@
 
 A#
 
-## Illustration
-
-![ASharpDominantSeventhSuspendedFourth](ChordASharpDominantSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

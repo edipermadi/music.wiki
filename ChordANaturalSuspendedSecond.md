@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalSuspendedSecond](ChordANaturalSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

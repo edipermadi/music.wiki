@@ -6,10 +6,6 @@
 
 D
 
-## Illustration
-
-![DNaturalMajor](ChordDNaturalMajor.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

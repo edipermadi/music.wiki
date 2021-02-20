@@ -18,7 +18,7 @@ D
 - D
 ## Illustration
 
-![DNaturalLydianAugmented](ScaleDNaturalLydianAugmented.png)
+![DNaturalLydianAugmented](ScaleDNaturalLydianAugmentedRootPosition.png)
 
 ## Chords
 

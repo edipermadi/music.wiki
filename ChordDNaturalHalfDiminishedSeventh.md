@@ -6,10 +6,6 @@
 
 D
 
-## Illustration
-
-![DNaturalHalfDiminishedSeventh](ChordDNaturalHalfDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

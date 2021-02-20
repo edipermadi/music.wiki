@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatLocrian](ChordEFlatLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

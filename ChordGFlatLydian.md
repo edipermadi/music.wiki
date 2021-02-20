@@ -6,10 +6,6 @@
 
 Gb
 
-## Illustration
-
-![GFlatLydian](ChordGFlatLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

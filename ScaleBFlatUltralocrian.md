@@ -18,7 +18,7 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatUltralocrian](ScaleBFlatUltralocrian.png)
+![BFlatUltralocrian](ScaleBFlatUltralocrianRootPosition.png)
 
 ## Chords
 

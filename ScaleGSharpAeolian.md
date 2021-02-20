@@ -18,7 +18,7 @@ G#
 - G#
 ## Illustration
 
-![GSharpAeolian](ScaleGSharpAeolian.png)
+![GSharpAeolian](ScaleGSharpAeolianRootPosition.png)
 
 ## Chords
 

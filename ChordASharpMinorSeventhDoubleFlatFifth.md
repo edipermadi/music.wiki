@@ -6,10 +6,6 @@
 
 A#
 
-## Illustration
-
-![ASharpMinorSeventhDoubleFlatFifth](ChordASharpMinorSeventhDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

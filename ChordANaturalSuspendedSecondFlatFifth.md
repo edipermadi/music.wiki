@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalSuspendedSecondFlatFifth](ChordANaturalSuspendedSecondFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

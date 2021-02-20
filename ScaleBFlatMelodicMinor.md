@@ -18,7 +18,7 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatMelodicMinor](ScaleBFlatMelodicMinor.png)
+![BFlatMelodicMinor](ScaleBFlatMelodicMinorRootPosition.png)
 
 ## Chords
 

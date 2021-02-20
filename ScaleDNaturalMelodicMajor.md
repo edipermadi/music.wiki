@@ -18,7 +18,7 @@ D
 - D
 ## Illustration
 
-![DNaturalMelodicMajor](ScaleDNaturalMelodicMajor.png)
+![DNaturalMelodicMajor](ScaleDNaturalMelodicMajorRootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpMajorFlatFifth](ChordCSharpMajorFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatMinorSharpFifth](ChordAFlatMinorSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

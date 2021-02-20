@@ -6,10 +6,6 @@
 
 D#
 
-## Illustration
-
-![DSharpMajorFlatFifth](ChordDSharpMajorFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

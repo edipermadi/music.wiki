@@ -18,7 +18,7 @@ B
 - B
 ## Illustration
 
-![BNaturalLydianAugmented2](ScaleBNaturalLydianAugmented2.png)
+![BNaturalLydianAugmented2](ScaleBNaturalLydianAugmented2RootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ D
 - D
 ## Illustration
 
-![DNaturalAeolianHarmonic](ScaleDNaturalAeolianHarmonic.png)
+![DNaturalAeolianHarmonic](ScaleDNaturalAeolianHarmonicRootPosition.png)
 
 ## Chords
 

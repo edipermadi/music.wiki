@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalHarmonicMajor](ScaleGNaturalHarmonicMajor.png)
+![GNaturalHarmonicMajor](ScaleGNaturalHarmonicMajorRootPosition.png)
 
 ## Chords
 

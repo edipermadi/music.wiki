@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpPhrygian](ScaleCSharpPhrygian.png)
+![CSharpPhrygian](ScaleCSharpPhrygianRootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ A#
 - A#
 ## Illustration
 
-![ASharpAeolianHarmonic](ScaleASharpAeolianHarmonic.png)
+![ASharpAeolianHarmonic](ScaleASharpAeolianHarmonicRootPosition.png)
 
 ## Chords
 

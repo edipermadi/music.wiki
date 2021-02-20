@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatDominantSeventhSuspendedFourth](ChordAFlatDominantSeventhSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ C
 - C
 ## Illustration
 
-![CNaturalLydianDiminished](ScaleCNaturalLydianDiminished.png)
+![CNaturalLydianDiminished](ScaleCNaturalLydianDiminishedRootPosition.png)
 
 ## Chords
 

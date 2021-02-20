@@ -18,7 +18,7 @@ A#
 - A#
 ## Illustration
 
-![ASharpPhrygian](ScaleASharpPhrygian.png)
+![ASharpPhrygian](ScaleASharpPhrygianRootPosition.png)
 
 ## Chords
 

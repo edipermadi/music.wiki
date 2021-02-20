@@ -6,10 +6,6 @@
 
 C
 
-## Illustration
-
-![CNaturalMajorSeventhFlatFifth](ChordCNaturalMajorSeventhFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -6,10 +6,6 @@
 
 C
 
-## Illustration
-
-![CNaturalMinorSeventhDoubleFlatFifth](ChordCNaturalMinorSeventhDoubleFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

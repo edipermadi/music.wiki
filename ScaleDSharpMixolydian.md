@@ -18,7 +18,7 @@ D#
 - D#
 ## Illustration
 
-![DSharpMixolydian](ScaleDSharpMixolydian.png)
+![DSharpMixolydian](ScaleDSharpMixolydianRootPosition.png)
 
 ## Chords
 

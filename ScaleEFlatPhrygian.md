@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatPhrygian](ScaleEFlatPhrygian.png)
+![EFlatPhrygian](ScaleEFlatPhrygianRootPosition.png)
 
 ## Chords
 

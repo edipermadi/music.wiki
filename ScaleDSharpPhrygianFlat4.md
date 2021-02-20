@@ -18,7 +18,7 @@ D#
 - D#
 ## Illustration
 
-![DSharpPhrygianFlat4](ScaleDSharpPhrygianFlat4.png)
+![DSharpPhrygianFlat4](ScaleDSharpPhrygianFlat4RootPosition.png)
 
 ## Chords
 

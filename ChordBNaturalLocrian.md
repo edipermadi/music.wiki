@@ -6,10 +6,6 @@
 
 B
 
-## Illustration
-
-![BNaturalLocrian](ChordBNaturalLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

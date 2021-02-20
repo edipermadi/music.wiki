@@ -18,7 +18,7 @@ A
 - A
 ## Illustration
 
-![ANaturalDorianFlat2](ScaleANaturalDorianFlat2.png)
+![ANaturalDorianFlat2](ScaleANaturalDorianFlat2RootPosition.png)
 
 ## Chords
 

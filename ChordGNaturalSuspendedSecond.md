@@ -6,10 +6,6 @@
 
 G
 
-## Illustration
-
-![GNaturalSuspendedSecond](ChordGNaturalSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

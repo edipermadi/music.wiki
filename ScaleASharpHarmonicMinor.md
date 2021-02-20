@@ -18,7 +18,7 @@ A#
 - A#
 ## Illustration
 
-![ASharpHarmonicMinor](ScaleASharpHarmonicMinor.png)
+![ASharpHarmonicMinor](ScaleASharpHarmonicMinorRootPosition.png)
 
 ## Chords
 

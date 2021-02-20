@@ -18,7 +18,7 @@ G#
 - G#
 ## Illustration
 
-![GSharpMelodicMinor](ScaleGSharpMelodicMinor.png)
+![GSharpMelodicMinor](ScaleGSharpMelodicMinorRootPosition.png)
 
 ## Chords
 

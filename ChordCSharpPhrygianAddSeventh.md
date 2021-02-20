@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpPhrygianAddSeventh](ChordCSharpPhrygianAddSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

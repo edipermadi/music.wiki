@@ -18,7 +18,7 @@ B
 - B
 ## Illustration
 
-![BNaturalSuperLocrian](ScaleBNaturalSuperLocrian.png)
+![BNaturalSuperLocrian](ScaleBNaturalSuperLocrianRootPosition.png)
 
 ## Chords
 

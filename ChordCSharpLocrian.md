@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpLocrian](ChordCSharpLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

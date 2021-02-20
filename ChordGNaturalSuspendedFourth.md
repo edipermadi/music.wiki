@@ -6,10 +6,6 @@
 
 G
 
-## Illustration
-
-![GNaturalSuspendedFourth](ChordGNaturalSuspendedFourth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

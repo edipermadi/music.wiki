@@ -18,7 +18,7 @@ A
 - A
 ## Illustration
 
-![ANaturalAeolian](ScaleANaturalAeolian.png)
+![ANaturalAeolian](ScaleANaturalAeolianRootPosition.png)
 
 ## Chords
 

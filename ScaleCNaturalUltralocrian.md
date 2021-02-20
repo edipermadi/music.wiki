@@ -18,7 +18,7 @@ C
 - C
 ## Illustration
 
-![CNaturalUltralocrian](ScaleCNaturalUltralocrian.png)
+![CNaturalUltralocrian](ScaleCNaturalUltralocrianRootPosition.png)
 
 ## Chords
 

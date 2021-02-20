@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatAugmentedMajorSeventh](ChordBFlatAugmentedMajorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

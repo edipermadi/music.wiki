@@ -18,7 +18,7 @@ F#
 - F#
 ## Illustration
 
-![FSharpLydianDiminished](ScaleFSharpLydianDiminished.png)
+![FSharpLydianDiminished](ScaleFSharpLydianDiminishedRootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 F
 
-## Illustration
-
-![FNaturalAugmented](ChordFNaturalAugmented.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

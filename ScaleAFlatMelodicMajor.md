@@ -18,7 +18,7 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatMelodicMajor](ScaleAFlatMelodicMajor.png)
+![AFlatMelodicMajor](ScaleAFlatMelodicMajorRootPosition.png)
 
 ## Chords
 

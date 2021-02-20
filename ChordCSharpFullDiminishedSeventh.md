@@ -6,10 +6,6 @@
 
 C#
 
-## Illustration
-
-![CSharpFullDiminishedSeventh](ChordCSharpFullDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

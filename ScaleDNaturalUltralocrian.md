@@ -18,7 +18,7 @@ D
 - D
 ## Illustration
 
-![DNaturalUltralocrian](ScaleDNaturalUltralocrian.png)
+![DNaturalUltralocrian](ScaleDNaturalUltralocrianRootPosition.png)
 
 ## Chords
 

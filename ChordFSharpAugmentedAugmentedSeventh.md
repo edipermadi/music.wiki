@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpAugmentedAugmentedSeventh](ChordFSharpAugmentedAugmentedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

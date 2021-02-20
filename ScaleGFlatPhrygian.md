@@ -18,7 +18,7 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatPhrygian](ScaleGFlatPhrygian.png)
+![GFlatPhrygian](ScaleGFlatPhrygianRootPosition.png)
 
 ## Chords
 

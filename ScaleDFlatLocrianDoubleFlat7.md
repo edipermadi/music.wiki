@@ -18,7 +18,7 @@ Db
 - Db
 ## Illustration
 
-![DFlatLocrianDoubleFlat7](ScaleDFlatLocrianDoubleFlat7.png)
+![DFlatLocrianDoubleFlat7](ScaleDFlatLocrianDoubleFlat7RootPosition.png)
 
 ## Chords
 

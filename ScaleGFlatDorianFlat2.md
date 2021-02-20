@@ -18,7 +18,7 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatDorianFlat2](ScaleGFlatDorianFlat2.png)
+![GFlatDorianFlat2](ScaleGFlatDorianFlat2RootPosition.png)
 
 ## Chords
 

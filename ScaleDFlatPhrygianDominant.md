@@ -18,7 +18,7 @@ Db
 - Db
 ## Illustration
 
-![DFlatPhrygianDominant](ScaleDFlatPhrygianDominant.png)
+![DFlatPhrygianDominant](ScaleDFlatPhrygianDominantRootPosition.png)
 
 ## Chords
 

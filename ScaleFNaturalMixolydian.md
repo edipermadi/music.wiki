@@ -18,7 +18,7 @@ F
 - F
 ## Illustration
 
-![FNaturalMixolydian](ScaleFNaturalMixolydian.png)
+![FNaturalMixolydian](ScaleFNaturalMixolydianRootPosition.png)
 
 ## Chords
 

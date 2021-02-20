@@ -18,7 +18,7 @@ C
 - C
 ## Illustration
 
-![CNaturalAeolianHarmonic](ScaleCNaturalAeolianHarmonic.png)
+![CNaturalAeolianHarmonic](ScaleCNaturalAeolianHarmonicRootPosition.png)
 
 ## Chords
 

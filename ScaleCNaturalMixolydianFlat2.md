@@ -18,7 +18,7 @@ C
 - C
 ## Illustration
 
-![CNaturalMixolydianFlat2](ScaleCNaturalMixolydianFlat2.png)
+![CNaturalMixolydianFlat2](ScaleCNaturalMixolydianFlat2RootPosition.png)
 
 ## Chords
 

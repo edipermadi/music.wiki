@@ -18,7 +18,7 @@ E
 - E
 ## Illustration
 
-![ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2.png)
+![ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2RootPosition.png)
 
 ## Chords
 

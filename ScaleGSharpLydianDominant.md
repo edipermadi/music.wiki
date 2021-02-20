@@ -18,7 +18,7 @@ G#
 - G#
 ## Illustration
 
-![GSharpLydianDominant](ScaleGSharpLydianDominant.png)
+![GSharpLydianDominant](ScaleGSharpLydianDominantRootPosition.png)
 
 ## Chords
 

@@ -18,7 +18,7 @@ F#
 - F#
 ## Illustration
 
-![FSharpMixolydian](ScaleFSharpMixolydian.png)
+![FSharpMixolydian](ScaleFSharpMixolydianRootPosition.png)
 
 ## Chords
 

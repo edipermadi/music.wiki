@@ -18,7 +18,7 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatAeolianHarmonic](ScaleBFlatAeolianHarmonic.png)
+![BFlatAeolianHarmonic](ScaleBFlatAeolianHarmonicRootPosition.png)
 
 ## Chords
 

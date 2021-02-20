@@ -6,10 +6,6 @@
 
 G
 
-## Illustration
-
-![GNaturalMinorSeventhSharpFifth](ChordGNaturalMinorSeventhSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

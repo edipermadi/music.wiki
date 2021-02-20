@@ -6,10 +6,6 @@
 
 Ab
 
-## Illustration
-
-![AFlatLocrian](ChordAFlatLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

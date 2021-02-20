@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpHarmonicMinor](ScaleCSharpHarmonicMinor.png)
+![CSharpHarmonicMinor](ScaleCSharpHarmonicMinorRootPosition.png)
 
 ## Chords
 

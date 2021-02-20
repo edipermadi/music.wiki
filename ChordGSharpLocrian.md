@@ -6,10 +6,6 @@
 
 G#
 
-## Illustration
-
-![GSharpLocrian](ChordGSharpLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

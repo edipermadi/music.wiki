@@ -18,7 +18,7 @@ G#
 - G#
 ## Illustration
 
-![GSharpPhrygian](ScaleGSharpPhrygian.png)
+![GSharpPhrygian](ScaleGSharpPhrygianRootPosition.png)
 
 ## Chords
 

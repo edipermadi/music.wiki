@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatUltralocrian](ScaleEFlatUltralocrian.png)
+![EFlatUltralocrian](ScaleEFlatUltralocrianRootPosition.png)
 
 ## Chords
 

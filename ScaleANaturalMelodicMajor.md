@@ -18,7 +18,7 @@ A
 - A
 ## Illustration
 
-![ANaturalMelodicMajor](ScaleANaturalMelodicMajor.png)
+![ANaturalMelodicMajor](ScaleANaturalMelodicMajorRootPosition.png)
 
 ## Chords
 

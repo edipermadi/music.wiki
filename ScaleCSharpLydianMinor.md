@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpLydianMinor](ScaleCSharpLydianMinor.png)
+![CSharpLydianMinor](ScaleCSharpLydianMinorRootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpSuspendedSecondFlatFifth](ChordFSharpSuspendedSecondFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatIonian](ScaleEFlatIonian.png)
+![EFlatIonian](ScaleEFlatIonianRootPosition.png)
 
 ## Chords
 

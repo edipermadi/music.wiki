@@ -6,10 +6,6 @@
 
 D#
 
-## Illustration
-
-![DSharpPhrygian](ChordDSharpPhrygian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

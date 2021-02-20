@@ -6,10 +6,6 @@
 
 Eb
 
-## Illustration
-
-![EFlatPhrygian](ChordEFlatPhrygian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

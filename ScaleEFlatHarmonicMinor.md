@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatHarmonicMinor](ScaleEFlatHarmonicMinor.png)
+![EFlatHarmonicMinor](ScaleEFlatHarmonicMinorRootPosition.png)
 
 ## Chords
 

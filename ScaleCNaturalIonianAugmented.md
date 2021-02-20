@@ -18,7 +18,7 @@ C
 - C
 ## Illustration
 
-![CNaturalIonianAugmented](ScaleCNaturalIonianAugmented.png)
+![CNaturalIonianAugmented](ScaleCNaturalIonianAugmentedRootPosition.png)
 
 ## Chords
 

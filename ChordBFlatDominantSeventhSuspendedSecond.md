@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatDominantSeventhSuspendedSecond](ChordBFlatDominantSeventhSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

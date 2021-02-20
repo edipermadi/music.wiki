@@ -6,10 +6,6 @@
 
 C
 
-## Illustration
-
-![CNaturalMinorSeventh](ChordCNaturalMinorSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

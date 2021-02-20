@@ -6,10 +6,6 @@
 
 Gb
 
-## Illustration
-
-![GFlatPhrygianAddSeventh](ChordGFlatPhrygianAddSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

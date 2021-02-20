@@ -18,7 +18,7 @@ D#
 - D#
 ## Illustration
 
-![DSharpHarmonicMajor](ScaleDSharpHarmonicMajor.png)
+![DSharpHarmonicMajor](ScaleDSharpHarmonicMajorRootPosition.png)
 
 ## Chords
 

@@ -6,10 +6,6 @@
 
 Gb
 
-## Illustration
-
-![GFlatPhrygian](ChordGFlatPhrygian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

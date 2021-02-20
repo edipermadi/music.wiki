@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalDominantSeventhSuspendedSecond](ChordANaturalDominantSeventhSuspendedSecond.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

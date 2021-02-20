@@ -18,7 +18,7 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatPhrygianDominant](ScaleBFlatPhrygianDominant.png)
+![BFlatPhrygianDominant](ScaleBFlatPhrygianDominantRootPosition.png)
 
 ## Chords
 

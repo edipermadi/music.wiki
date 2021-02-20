@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatMinor](ChordDFlatMinor.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

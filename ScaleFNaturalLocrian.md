@@ -18,7 +18,7 @@ F
 - F
 ## Illustration
 
-![FNaturalLocrian](ScaleFNaturalLocrian.png)
+![FNaturalLocrian](ScaleFNaturalLocrianRootPosition.png)
 
 ## Chords
 

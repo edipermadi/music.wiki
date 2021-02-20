@@ -18,7 +18,7 @@ Db
 - Db
 ## Illustration
 
-![DFlatDorianFlat5](ScaleDFlatDorianFlat5.png)
+![DFlatDorianFlat5](ScaleDFlatDorianFlat5RootPosition.png)
 
 ## Chords
 

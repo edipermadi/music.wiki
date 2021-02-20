@@ -6,10 +6,6 @@
 
 C
 
-## Illustration
-
-![CNaturalDominantSeventhSuspendedSecondFlatFifth](ChordCNaturalDominantSeventhSuspendedSecondFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatAeolian](ScaleGFlatAeolian.png)
+![GFlatAeolian](ScaleGFlatAeolianRootPosition.png)
 
 ## Chords
 

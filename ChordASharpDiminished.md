@@ -6,10 +6,6 @@
 
 A#
 
-## Illustration
-
-![ASharpDiminished](ChordASharpDiminished.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

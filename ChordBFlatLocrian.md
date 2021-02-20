@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatLocrian](ChordBFlatLocrian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -6,10 +6,6 @@
 
 Gb
 
-## Illustration
-
-![GFlatMajorFlatFifth](ChordGFlatMajorFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ C
 - C
 ## Illustration
 
-![CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4.png)
+![CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4RootPosition.png)
 
 ## Chords
 

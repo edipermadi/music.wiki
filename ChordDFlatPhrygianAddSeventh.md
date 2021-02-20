@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatPhrygianAddSeventh](ChordDFlatPhrygianAddSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

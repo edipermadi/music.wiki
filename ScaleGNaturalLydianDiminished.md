@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalLydianDiminished](ScaleGNaturalLydianDiminished.png)
+![GNaturalLydianDiminished](ScaleGNaturalLydianDiminishedRootPosition.png)
 
 ## Chords
 

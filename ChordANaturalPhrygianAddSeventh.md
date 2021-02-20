@@ -6,10 +6,6 @@
 
 A
 
-## Illustration
-
-![ANaturalPhrygianAddSeventh](ChordANaturalPhrygianAddSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

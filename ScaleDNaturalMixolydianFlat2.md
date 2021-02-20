@@ -18,7 +18,7 @@ D
 - D
 ## Illustration
 
-![DNaturalMixolydianFlat2](ScaleDNaturalMixolydianFlat2.png)
+![DNaturalMixolydianFlat2](ScaleDNaturalMixolydianFlat2RootPosition.png)
 
 ## Chords
 

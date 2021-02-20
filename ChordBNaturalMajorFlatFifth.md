@@ -6,10 +6,6 @@
 
 B
 
-## Illustration
-
-![BNaturalMajorFlatFifth](ChordBNaturalMajorFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

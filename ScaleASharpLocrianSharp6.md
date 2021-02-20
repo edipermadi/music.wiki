@@ -18,7 +18,7 @@ A#
 - A#
 ## Illustration
 
-![ASharpLocrianSharp6](ScaleASharpLocrianSharp6.png)
+![ASharpLocrianSharp6](ScaleASharpLocrianSharp6RootPosition.png)
 
 ## Chords
 

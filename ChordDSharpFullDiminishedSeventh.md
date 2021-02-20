@@ -6,10 +6,6 @@
 
 D#
 
-## Illustration
-
-![DSharpFullDiminishedSeventh](ChordDSharpFullDiminishedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

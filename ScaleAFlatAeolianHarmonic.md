@@ -18,7 +18,7 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatAeolianHarmonic](ScaleAFlatAeolianHarmonic.png)
+![AFlatAeolianHarmonic](ScaleAFlatAeolianHarmonicRootPosition.png)
 
 ## Chords
 

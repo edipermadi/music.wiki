@@ -6,10 +6,6 @@
 
 Db
 
-## Illustration
-
-![DFlatLydian](ChordDFlatLydian.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

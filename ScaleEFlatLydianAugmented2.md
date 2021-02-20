@@ -18,7 +18,7 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatLydianAugmented2](ScaleEFlatLydianAugmented2.png)
+![EFlatLydianAugmented2](ScaleEFlatLydianAugmented2RootPosition.png)
 
 ## Chords
 

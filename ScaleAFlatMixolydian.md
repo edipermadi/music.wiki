@@ -18,7 +18,7 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatMixolydian](ScaleAFlatMixolydian.png)
+![AFlatMixolydian](ScaleAFlatMixolydianRootPosition.png)
 
 ## Chords
 

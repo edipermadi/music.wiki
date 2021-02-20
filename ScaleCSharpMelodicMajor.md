@@ -18,7 +18,7 @@ C#
 - C#
 ## Illustration
 
-![CSharpMelodicMajor](ScaleCSharpMelodicMajor.png)
+![CSharpMelodicMajor](ScaleCSharpMelodicMajorRootPosition.png)
 
 ## Chords
 

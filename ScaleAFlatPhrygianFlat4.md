@@ -18,7 +18,7 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4.png)
+![AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4RootPosition.png)
 
 ## Chords
 

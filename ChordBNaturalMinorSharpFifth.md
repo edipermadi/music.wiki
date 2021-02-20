@@ -6,10 +6,6 @@
 
 B
 
-## Illustration
-
-![BNaturalMinorSharpFifth](ChordBNaturalMinorSharpFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

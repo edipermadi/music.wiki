@@ -18,7 +18,7 @@ F#
 - F#
 ## Illustration
 
-![FSharpHarmonicMajor](ScaleFSharpHarmonicMajor.png)
+![FSharpHarmonicMajor](ScaleFSharpHarmonicMajorRootPosition.png)
 
 ## Chords
 

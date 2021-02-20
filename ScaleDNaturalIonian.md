@@ -18,7 +18,7 @@ D
 - D
 ## Illustration
 
-![DNaturalIonian](ScaleDNaturalIonian.png)
+![DNaturalIonian](ScaleDNaturalIonianRootPosition.png)
 
 ## Chords
 

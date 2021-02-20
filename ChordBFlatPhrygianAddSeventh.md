@@ -6,10 +6,6 @@
 
 Bb
 
-## Illustration
-
-![BFlatPhrygianAddSeventh](ChordBFlatPhrygianAddSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

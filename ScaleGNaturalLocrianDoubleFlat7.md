@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalLocrianDoubleFlat7](ScaleGNaturalLocrianDoubleFlat7.png)
+![GNaturalLocrianDoubleFlat7](ScaleGNaturalLocrianDoubleFlat7RootPosition.png)
 
 ## Chords
 

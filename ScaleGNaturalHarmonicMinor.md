@@ -18,7 +18,7 @@ G
 - G
 ## Illustration
 
-![GNaturalHarmonicMinor](ScaleGNaturalHarmonicMinor.png)
+![GNaturalHarmonicMinor](ScaleGNaturalHarmonicMinorRootPosition.png)
 
 ## Chords
 

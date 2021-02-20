@@ -6,10 +6,6 @@
 
 F#
 
-## Illustration
-
-![FSharpDominantSeventhFlatFifth](ChordFSharpDominantSeventhFlatFifth.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

@@ -18,7 +18,7 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatLydian](ScaleAFlatLydian.png)
+![AFlatLydian](ScaleAFlatLydianRootPosition.png)
 
 ## Chords
 

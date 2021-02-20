@@ -18,7 +18,7 @@ Db
 - Db
 ## Illustration
 
-![DFlatHarmonicMajor](ScaleDFlatHarmonicMajor.png)
+![DFlatHarmonicMajor](ScaleDFlatHarmonicMajorRootPosition.png)
 
 ## Chords
 

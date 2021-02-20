@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalMajor](ChordENaturalMajor.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

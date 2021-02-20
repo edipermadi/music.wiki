@@ -18,7 +18,7 @@ F
 - F
 ## Illustration
 
-![FNaturalMelodicMajor](ScaleFNaturalMelodicMajor.png)
+![FNaturalMelodicMajor](ScaleFNaturalMelodicMajorRootPosition.png)
 
 ## Chords
 

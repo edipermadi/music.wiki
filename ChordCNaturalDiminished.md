@@ -6,10 +6,6 @@
 
 C
 
-## Illustration
-
-![CNaturalDiminished](ChordCNaturalDiminished.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

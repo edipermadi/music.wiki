@@ -6,10 +6,6 @@
 
 E
 
-## Illustration
-
-![ENaturalAugmentedAugmentedSeventh](ChordENaturalAugmentedAugmentedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |

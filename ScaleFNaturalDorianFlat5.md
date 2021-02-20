@@ -18,7 +18,7 @@ F
 - F
 ## Illustration
 
-![FNaturalDorianFlat5](ScaleFNaturalDorianFlat5.png)
+![FNaturalDorianFlat5](ScaleFNaturalDorianFlat5RootPosition.png)
 
 ## Chords
 

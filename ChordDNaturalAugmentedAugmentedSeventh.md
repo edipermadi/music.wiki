@@ -6,10 +6,6 @@
 
 D
 
-## Illustration
-
-![DNaturalAugmentedAugmentedSeventh](ChordDNaturalAugmentedAugmentedSeventh.png)
-
 ## Notes
 
 | Position | Notes | Illustration |
