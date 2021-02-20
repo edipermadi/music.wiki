@@ -1,0 +1,22 @@
+# Scale Ab DorianFlat5
+
+[Scales Index](scales.md)
+
+## Tonic
+
+Ab
+
+## Notes
+
+- Ab
+- Bb
+- Cb
+- Db
+- Ebb
+- F
+- Gb
+- Ab
+## Illustration
+
+![AFlatDorianFlat5](img/ScaleAFlatDorianFlat5.png)
+

@@ -1,0 +1,22 @@
+# Scale D# MinorLocrian
+
+[Scales Index](scales.md)
+
+## Tonic
+
+D#
+
+## Notes
+
+- D#
+- E#
+- F#
+- G#
+- A
+- B
+- C#
+- D#
+## Illustration
+
+![DSharpMinorLocrian](img/ScaleDSharpMinorLocrian.png)
+

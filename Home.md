@@ -1,1 +1,3 @@
-Welcome to the music wiki!
+# Documentation
+
+[Music](music/README.md)
