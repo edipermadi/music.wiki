@@ -18,17 +18,17 @@ Db
 - Db
 ## Illustration
 
-![DFlatLocrian](ScaleDFlatLocrianRootPosition.png)
+![DFlatLocrian](ScaleDFlatLocrian.png)
 
 ## Chords
 
 | Root | Name | Illustration |
 |------|------|--------------|
-| Db | [Dbo](ChordDFlatDiminished) | ![Dbo](ChordDFlatDiminished.png) |
-| Ebb | [EbbM](ChordEDoubleFlatMajor) | ![EbbM](ChordEDoubleFlatMajor.png) |
-| Fb | [Fbm](ChordFFlatMinor) | ![Fbm](ChordFFlatMinor.png) |
-| Gb | [Gbm](ChordGFlatMinor) | ![Gbm](ChordGFlatMinor.png) |
-| Abb | [AbbM](ChordADoubleFlatMajor) | ![AbbM](ChordADoubleFlatMajor.png) |
-| Bbb | [BbbM](ChordBDoubleFlatMajor) | ![BbbM](ChordBDoubleFlatMajor.png) |
-| Cb | [Cbm](ChordCFlatMinor) | ![Cbm](ChordCFlatMinor.png) |
-| Db | [Dbo](ChordDFlatDiminished) | ![Dbo](ChordDFlatDiminished.png) |
+| Db | [Dbo](ChordDFlatDiminished) | ![Dbo](ChordDFlatDiminishedRootPosition.png) |
+| Ebb | [EbbM](ChordEDoubleFlatMajor) | ![EbbM](ChordEDoubleFlatMajorRootPosition.png) |
+| Fb | [Fbm](ChordFFlatMinor) | ![Fbm](ChordFFlatMinorRootPosition.png) |
+| Gb | [Gbm](ChordGFlatMinor) | ![Gbm](ChordGFlatMinorRootPosition.png) |
+| Abb | [AbbM](ChordADoubleFlatMajor) | ![AbbM](ChordADoubleFlatMajorRootPosition.png) |
+| Bbb | [BbbM](ChordBDoubleFlatMajor) | ![BbbM](ChordBDoubleFlatMajorRootPosition.png) |
+| Cb | [Cbm](ChordCFlatMinor) | ![Cbm](ChordCFlatMinorRootPosition.png) |
+| Db | [Dbo](ChordDFlatDiminished) | ![Dbo](ChordDFlatDiminishedRootPosition.png) |

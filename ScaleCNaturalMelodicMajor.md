@@ -18,17 +18,17 @@ C
 - C
 ## Illustration
 
-![CNaturalMelodicMajor](ScaleCNaturalMelodicMajorRootPosition.png)
+![CNaturalMelodicMajor](ScaleCNaturalMelodicMajor.png)
 
 ## Chords
 
 | Root | Name | Illustration |
 |------|------|--------------|
-| C | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajor.png) |
-| D | [Do](ChordDNaturalDiminished) | ![Do](ChordDNaturalDiminished.png) |
-| E | [Eo](ChordENaturalDiminished) | ![Eo](ChordENaturalDiminished.png) |
-| F | [Fm](ChordFNaturalMinor) | ![Fm](ChordFNaturalMinor.png) |
-| G | [Gm](ChordGNaturalMinor) | ![Gm](ChordGNaturalMinor.png) |
-| Ab | [Ab+](ChordAFlatAugmented) | ![Ab+](ChordAFlatAugmented.png) |
-| Bb | [BbM](ChordBFlatMajor) | ![BbM](ChordBFlatMajor.png) |
-| C | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajor.png) |
+| C | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajorRootPosition.png) |
+| D | [Do](ChordDNaturalDiminished) | ![Do](ChordDNaturalDiminishedRootPosition.png) |
+| E | [Eo](ChordENaturalDiminished) | ![Eo](ChordENaturalDiminishedRootPosition.png) |
+| F | [Fm](ChordFNaturalMinor) | ![Fm](ChordFNaturalMinorRootPosition.png) |
+| G | [Gm](ChordGNaturalMinor) | ![Gm](ChordGNaturalMinorRootPosition.png) |
+| Ab | [Ab+](ChordAFlatAugmented) | ![Ab+](ChordAFlatAugmentedRootPosition.png) |
+| Bb | [BbM](ChordBFlatMajor) | ![BbM](ChordBFlatMajorRootPosition.png) |
+| C | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajorRootPosition.png) |

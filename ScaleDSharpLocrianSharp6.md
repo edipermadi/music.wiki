@@ -18,17 +18,17 @@ D#
 - D#
 ## Illustration
 
-![DSharpLocrianSharp6](ScaleDSharpLocrianSharp6RootPosition.png)
+![DSharpLocrianSharp6](ScaleDSharpLocrianSharp6.png)
 
 ## Chords
 
 | Root | Name | Illustration |
 |------|------|--------------|
-| D# | [D#o](ChordDSharpDiminished) | ![D#o](ChordDSharpDiminished.png) |
-| E | [E+](ChordENaturalAugmented) | ![E+](ChordENaturalAugmented.png) |
-| F# | [F#m](ChordFSharpMinor) | ![F#m](ChordFSharpMinor.png) |
-| G# | [G#M](ChordGSharpMajor) | ![G#M](ChordGSharpMajor.png) |
-| A | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajor.png) |
-| B# | [B#o](ChordBSharpDiminished) | ![B#o](ChordBSharpDiminished.png) |
-| C# | [C#m](ChordCSharpMinor) | ![C#m](ChordCSharpMinor.png) |
-| D# | [D#o](ChordDSharpDiminished) | ![D#o](ChordDSharpDiminished.png) |
+| D# | [D#o](ChordDSharpDiminished) | ![D#o](ChordDSharpDiminishedRootPosition.png) |
+| E | [E+](ChordENaturalAugmented) | ![E+](ChordENaturalAugmentedRootPosition.png) |
+| F# | [F#m](ChordFSharpMinor) | ![F#m](ChordFSharpMinorRootPosition.png) |
+| G# | [G#M](ChordGSharpMajor) | ![G#M](ChordGSharpMajorRootPosition.png) |
+| A | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajorRootPosition.png) |
+| B# | [B#o](ChordBSharpDiminished) | ![B#o](ChordBSharpDiminishedRootPosition.png) |
+| C# | [C#m](ChordCSharpMinor) | ![C#m](ChordCSharpMinorRootPosition.png) |
+| D# | [D#o](ChordDSharpDiminished) | ![D#o](ChordDSharpDiminishedRootPosition.png) |

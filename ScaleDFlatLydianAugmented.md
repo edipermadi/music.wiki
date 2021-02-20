@@ -18,17 +18,17 @@ Db
 - Db
 ## Illustration
 
-![DFlatLydianAugmented](ScaleDFlatLydianAugmentedRootPosition.png)
+![DFlatLydianAugmented](ScaleDFlatLydianAugmented.png)
 
 ## Chords
 
 | Root | Name | Illustration |
 |------|------|--------------|
-| Db | [Db+](ChordDFlatAugmented) | ![Db+](ChordDFlatAugmented.png) |
-| Eb | [EbM](ChordEFlatMajor) | ![EbM](ChordEFlatMajor.png) |
-| F | [FM](ChordFNaturalMajor) | ![FM](ChordFNaturalMajor.png) |
-| G | [Go](ChordGNaturalDiminished) | ![Go](ChordGNaturalDiminished.png) |
-| A | [Ao](ChordANaturalDiminished) | ![Ao](ChordANaturalDiminished.png) |
-| Bb | [Bbm](ChordBFlatMinor) | ![Bbm](ChordBFlatMinor.png) |
-| C | [Cm](ChordCNaturalMinor) | ![Cm](ChordCNaturalMinor.png) |
-| Db | [Db+](ChordDFlatAugmented) | ![Db+](ChordDFlatAugmented.png) |
+| Db | [Db+](ChordDFlatAugmented) | ![Db+](ChordDFlatAugmentedRootPosition.png) |
+| Eb | [EbM](ChordEFlatMajor) | ![EbM](ChordEFlatMajorRootPosition.png) |
+| F | [FM](ChordFNaturalMajor) | ![FM](ChordFNaturalMajorRootPosition.png) |
+| G | [Go](ChordGNaturalDiminished) | ![Go](ChordGNaturalDiminishedRootPosition.png) |
+| A | [Ao](ChordANaturalDiminished) | ![Ao](ChordANaturalDiminishedRootPosition.png) |
+| Bb | [Bbm](ChordBFlatMinor) | ![Bbm](ChordBFlatMinorRootPosition.png) |
+| C | [Cm](ChordCNaturalMinor) | ![Cm](ChordCNaturalMinorRootPosition.png) |
+| Db | [Db+](ChordDFlatAugmented) | ![Db+](ChordDFlatAugmentedRootPosition.png) |
