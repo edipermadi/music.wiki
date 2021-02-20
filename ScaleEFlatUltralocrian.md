@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatUltralocrian](img/ScaleEFlatUltralocrian.png)
+![EFlatUltralocrian](ScaleEFlatUltralocrian.png)
 

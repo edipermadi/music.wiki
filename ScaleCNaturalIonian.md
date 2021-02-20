@@ -18,5 +18,5 @@ C
 - C
 ## Illustration
 
-![CNaturalIonian](img/ScaleCNaturalIonian.png)
+![CNaturalIonian](ScaleCNaturalIonian.png)
 

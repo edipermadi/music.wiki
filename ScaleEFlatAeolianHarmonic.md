@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatAeolianHarmonic](img/ScaleEFlatAeolianHarmonic.png)
+![EFlatAeolianHarmonic](ScaleEFlatAeolianHarmonic.png)
 

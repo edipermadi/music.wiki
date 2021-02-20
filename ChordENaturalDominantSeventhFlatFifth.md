@@ -8,7 +8,7 @@ E
 
 ## Illustration
 
-![ENaturalDominantSeventhFlatFifth](img/ChordENaturalDominantSeventhFlatFifth.png)
+![ENaturalDominantSeventhFlatFifth](ChordENaturalDominantSeventhFlatFifth.png)
 
 ## Notes
 

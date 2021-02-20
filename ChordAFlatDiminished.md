@@ -8,7 +8,7 @@ Ab
 
 ## Illustration
 
-![AFlatDiminished](img/ChordAFlatDiminished.png)
+![AFlatDiminished](ChordAFlatDiminished.png)
 
 ## Notes
 

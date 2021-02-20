@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpPhrygianFlat4](img/ScaleDSharpPhrygianFlat4.png)
+![DSharpPhrygianFlat4](ScaleDSharpPhrygianFlat4.png)
 

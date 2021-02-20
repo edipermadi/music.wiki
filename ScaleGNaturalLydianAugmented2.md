@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalLydianAugmented2](img/ScaleGNaturalLydianAugmented2.png)
+![GNaturalLydianAugmented2](ScaleGNaturalLydianAugmented2.png)
 

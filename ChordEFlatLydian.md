@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatLydian](img/ChordEFlatLydian.png)
+![EFlatLydian](ChordEFlatLydian.png)
 
 ## Notes
 

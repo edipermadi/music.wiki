@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatDominantSeventh](img/ChordDFlatDominantSeventh.png)
+![DFlatDominantSeventh](ChordDFlatDominantSeventh.png)
 
 ## Notes
 

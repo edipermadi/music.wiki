@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatLocrianDoubleFlat7](img/ScaleGFlatLocrianDoubleFlat7.png)
+![GFlatLocrianDoubleFlat7](ScaleGFlatLocrianDoubleFlat7.png)
 

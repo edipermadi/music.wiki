@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatMajorSeventhSuspendedFourthDoubleSharpFifth](img/ChordGFlatMajorSeventhSuspendedFourthDoubleSharpFifth.png)
+![GFlatMajorSeventhSuspendedFourthDoubleSharpFifth](ChordGFlatMajorSeventhSuspendedFourthDoubleSharpFifth.png)
 
 ## Notes
 

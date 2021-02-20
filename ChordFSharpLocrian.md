@@ -8,7 +8,7 @@ F#
 
 ## Illustration
 
-![FSharpLocrian](img/ChordFSharpLocrian.png)
+![FSharpLocrian](ChordFSharpLocrian.png)
 
 ## Notes
 

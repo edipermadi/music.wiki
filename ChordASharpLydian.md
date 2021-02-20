@@ -8,7 +8,7 @@ A#
 
 ## Illustration
 
-![ASharpLydian](img/ChordASharpLydian.png)
+![ASharpLydian](ChordASharpLydian.png)
 
 ## Notes
 

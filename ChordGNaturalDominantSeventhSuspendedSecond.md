@@ -8,7 +8,7 @@ G
 
 ## Illustration
 
-![GNaturalDominantSeventhSuspendedSecond](img/ChordGNaturalDominantSeventhSuspendedSecond.png)
+![GNaturalDominantSeventhSuspendedSecond](ChordGNaturalDominantSeventhSuspendedSecond.png)
 
 ## Notes
 

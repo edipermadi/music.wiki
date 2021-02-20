@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatMajor](img/ChordGFlatMajor.png)
+![GFlatMajor](ChordGFlatMajor.png)
 
 ## Notes
 

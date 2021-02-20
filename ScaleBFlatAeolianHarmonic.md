@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatAeolianHarmonic](img/ScaleBFlatAeolianHarmonic.png)
+![BFlatAeolianHarmonic](ScaleBFlatAeolianHarmonic.png)
 

@@ -8,7 +8,7 @@ F
 
 ## Illustration
 
-![FNaturalDiminished](img/ChordFNaturalDiminished.png)
+![FNaturalDiminished](ChordFNaturalDiminished.png)
 
 ## Notes
 

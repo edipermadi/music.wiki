@@ -8,7 +8,7 @@ Bb
 
 ## Illustration
 
-![BFlatLocrian](img/ChordBFlatLocrian.png)
+![BFlatLocrian](ChordBFlatLocrian.png)
 
 ## Notes
 

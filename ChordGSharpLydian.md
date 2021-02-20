@@ -8,7 +8,7 @@ G#
 
 ## Illustration
 
-![GSharpLydian](img/ChordGSharpLydian.png)
+![GSharpLydian](ChordGSharpLydian.png)
 
 ## Notes
 

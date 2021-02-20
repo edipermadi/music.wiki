@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpDorianFlat2](img/ScaleFSharpDorianFlat2.png)
+![FSharpDorianFlat2](ScaleFSharpDorianFlat2.png)
 

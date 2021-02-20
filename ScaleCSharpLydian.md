@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpLydian](img/ScaleCSharpLydian.png)
+![CSharpLydian](ScaleCSharpLydian.png)
 

@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpLydian](img/ChordCSharpLydian.png)
+![CSharpLydian](ChordCSharpLydian.png)
 
 ## Notes
 

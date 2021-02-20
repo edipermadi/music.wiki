@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatPhrygianAddSeventh](img/ChordDFlatPhrygianAddSeventh.png)
+![DFlatPhrygianAddSeventh](ChordDFlatPhrygianAddSeventh.png)
 
 ## Notes
 

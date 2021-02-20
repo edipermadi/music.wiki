@@ -18,5 +18,5 @@ F
 - F
 ## Illustration
 
-![FNaturalHarmonicMajor](img/ScaleFNaturalHarmonicMajor.png)
+![FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor.png)
 

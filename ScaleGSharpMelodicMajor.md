@@ -18,5 +18,5 @@ G#
 - G#
 ## Illustration
 
-![GSharpMelodicMajor](img/ScaleGSharpMelodicMajor.png)
+![GSharpMelodicMajor](ScaleGSharpMelodicMajor.png)
 

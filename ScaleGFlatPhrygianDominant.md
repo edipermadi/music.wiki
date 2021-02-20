@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatPhrygianDominant](img/ScaleGFlatPhrygianDominant.png)
+![GFlatPhrygianDominant](ScaleGFlatPhrygianDominant.png)
 

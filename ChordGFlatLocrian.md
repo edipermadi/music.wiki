@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatLocrian](img/ChordGFlatLocrian.png)
+![GFlatLocrian](ChordGFlatLocrian.png)
 
 ## Notes
 

@@ -8,7 +8,7 @@ A#
 
 ## Illustration
 
-![ASharpLocrian](img/ChordASharpLocrian.png)
+![ASharpLocrian](ChordASharpLocrian.png)
 
 ## Notes
 

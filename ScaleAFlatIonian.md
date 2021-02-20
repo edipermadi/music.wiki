@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatIonian](img/ScaleAFlatIonian.png)
+![AFlatIonian](ScaleAFlatIonian.png)
 

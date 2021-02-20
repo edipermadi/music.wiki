@@ -8,7 +8,7 @@ F
 
 ## Illustration
 
-![FNaturalMajorSeventhFlatFifth](img/ChordFNaturalMajorSeventhFlatFifth.png)
+![FNaturalMajorSeventhFlatFifth](ChordFNaturalMajorSeventhFlatFifth.png)
 
 ## Notes
 

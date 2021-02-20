@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatLocrian](img/ChordEFlatLocrian.png)
+![EFlatLocrian](ChordEFlatLocrian.png)
 
 ## Notes
 

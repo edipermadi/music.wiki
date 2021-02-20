@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatMajorDoubleSharpFifth](img/ChordEFlatMajorDoubleSharpFifth.png)
+![EFlatMajorDoubleSharpFifth](ChordEFlatMajorDoubleSharpFifth.png)
 
 ## Notes
 

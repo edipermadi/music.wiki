@@ -18,5 +18,5 @@ F
 - F
 ## Illustration
 
-![FNaturalMelodicMinor](img/ScaleFNaturalMelodicMinor.png)
+![FNaturalMelodicMinor](ScaleFNaturalMelodicMinor.png)
 

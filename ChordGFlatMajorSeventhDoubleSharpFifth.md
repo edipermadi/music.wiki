@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatMajorSeventhDoubleSharpFifth](img/ChordGFlatMajorSeventhDoubleSharpFifth.png)
+![GFlatMajorSeventhDoubleSharpFifth](ChordGFlatMajorSeventhDoubleSharpFifth.png)
 
 ## Notes
 

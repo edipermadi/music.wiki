@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalMixolydianFlat2](img/ScaleGNaturalMixolydianFlat2.png)
+![GNaturalMixolydianFlat2](ScaleGNaturalMixolydianFlat2.png)
 

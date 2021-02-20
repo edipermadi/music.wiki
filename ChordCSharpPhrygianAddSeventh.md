@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpPhrygianAddSeventh](img/ChordCSharpPhrygianAddSeventh.png)
+![CSharpPhrygianAddSeventh](ChordCSharpPhrygianAddSeventh.png)
 
 ## Notes
 

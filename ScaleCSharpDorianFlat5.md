@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpDorianFlat5](img/ScaleCSharpDorianFlat5.png)
+![CSharpDorianFlat5](ScaleCSharpDorianFlat5.png)
 

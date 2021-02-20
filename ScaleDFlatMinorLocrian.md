@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatMinorLocrian](img/ScaleDFlatMinorLocrian.png)
+![DFlatMinorLocrian](ScaleDFlatMinorLocrian.png)
 

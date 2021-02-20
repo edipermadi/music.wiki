@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatSuspendedSecond](img/ChordDFlatSuspendedSecond.png)
+![DFlatSuspendedSecond](ChordDFlatSuspendedSecond.png)
 
 ## Notes
 

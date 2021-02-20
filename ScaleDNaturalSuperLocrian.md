@@ -18,5 +18,5 @@ D
 - D
 ## Illustration
 
-![DNaturalSuperLocrian](img/ScaleDNaturalSuperLocrian.png)
+![DNaturalSuperLocrian](ScaleDNaturalSuperLocrian.png)
 

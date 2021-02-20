@@ -8,7 +8,7 @@ Bb
 
 ## Illustration
 
-![BFlatAugmentedAugmentedSeventh](img/ChordBFlatAugmentedAugmentedSeventh.png)
+![BFlatAugmentedAugmentedSeventh](ChordBFlatAugmentedAugmentedSeventh.png)
 
 ## Notes
 

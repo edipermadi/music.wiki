@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatDorianFlat2](img/ScaleEFlatDorianFlat2.png)
+![EFlatDorianFlat2](ScaleEFlatDorianFlat2.png)
 

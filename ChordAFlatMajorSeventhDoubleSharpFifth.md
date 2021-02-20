@@ -8,7 +8,7 @@ Ab
 
 ## Illustration
 
-![AFlatMajorSeventhDoubleSharpFifth](img/ChordAFlatMajorSeventhDoubleSharpFifth.png)
+![AFlatMajorSeventhDoubleSharpFifth](ChordAFlatMajorSeventhDoubleSharpFifth.png)
 
 ## Notes
 

@@ -8,7 +8,7 @@ C
 
 ## Illustration
 
-![CNaturalMajorFlatFifth](img/ChordCNaturalMajorFlatFifth.png)
+![CNaturalMajorFlatFifth](ChordCNaturalMajorFlatFifth.png)
 
 ## Notes
 

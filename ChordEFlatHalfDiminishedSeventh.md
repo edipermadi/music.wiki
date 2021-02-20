@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatHalfDiminishedSeventh](img/ChordEFlatHalfDiminishedSeventh.png)
+![EFlatHalfDiminishedSeventh](ChordEFlatHalfDiminishedSeventh.png)
 
 ## Notes
 

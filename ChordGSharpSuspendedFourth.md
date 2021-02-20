@@ -8,7 +8,7 @@ G#
 
 ## Illustration
 
-![GSharpSuspendedFourth](img/ChordGSharpSuspendedFourth.png)
+![GSharpSuspendedFourth](ChordGSharpSuspendedFourth.png)
 
 ## Notes
 

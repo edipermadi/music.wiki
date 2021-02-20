@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatLocrianSharp6](img/ScaleEFlatLocrianSharp6.png)
+![EFlatLocrianSharp6](ScaleEFlatLocrianSharp6.png)
 

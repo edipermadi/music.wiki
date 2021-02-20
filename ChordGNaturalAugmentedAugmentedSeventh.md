@@ -8,7 +8,7 @@ G
 
 ## Illustration
 
-![GNaturalAugmentedAugmentedSeventh](img/ChordGNaturalAugmentedAugmentedSeventh.png)
+![GNaturalAugmentedAugmentedSeventh](ChordGNaturalAugmentedAugmentedSeventh.png)
 
 ## Notes
 

@@ -8,7 +8,7 @@ B
 
 ## Illustration
 
-![BNaturalFullDiminishedSeventh](img/ChordBNaturalFullDiminishedSeventh.png)
+![BNaturalFullDiminishedSeventh](ChordBNaturalFullDiminishedSeventh.png)
 
 ## Notes
 

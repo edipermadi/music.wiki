@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalMixolydian](img/ScaleGNaturalMixolydian.png)
+![GNaturalMixolydian](ScaleGNaturalMixolydian.png)
 

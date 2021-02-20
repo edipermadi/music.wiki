@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpMixolydian](img/ScaleDSharpMixolydian.png)
+![DSharpMixolydian](ScaleDSharpMixolydian.png)
 

@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatPhrygianAddSeventh](img/ChordEFlatPhrygianAddSeventh.png)
+![EFlatPhrygianAddSeventh](ChordEFlatPhrygianAddSeventh.png)
 
 ## Notes
 

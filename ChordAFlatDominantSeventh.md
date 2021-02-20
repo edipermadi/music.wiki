@@ -8,7 +8,7 @@ Ab
 
 ## Illustration
 
-![AFlatDominantSeventh](img/ChordAFlatDominantSeventh.png)
+![AFlatDominantSeventh](ChordAFlatDominantSeventh.png)
 
 ## Notes
 

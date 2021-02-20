@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatMixolydian](img/ScaleEFlatMixolydian.png)
+![EFlatMixolydian](ScaleEFlatMixolydian.png)
 

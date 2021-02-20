@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatIonianAugmented](img/ScaleGFlatIonianAugmented.png)
+![GFlatIonianAugmented](ScaleGFlatIonianAugmented.png)
 

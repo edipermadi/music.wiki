@@ -8,7 +8,7 @@ A#
 
 ## Illustration
 
-![ASharpMajorSeventhDoubleSharpFifth](img/ChordASharpMajorSeventhDoubleSharpFifth.png)
+![ASharpMajorSeventhDoubleSharpFifth](ChordASharpMajorSeventhDoubleSharpFifth.png)
 
 ## Notes
 

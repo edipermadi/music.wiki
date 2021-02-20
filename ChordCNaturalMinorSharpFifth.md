@@ -8,7 +8,7 @@ C
 
 ## Illustration
 
-![CNaturalMinorSharpFifth](img/ChordCNaturalMinorSharpFifth.png)
+![CNaturalMinorSharpFifth](ChordCNaturalMinorSharpFifth.png)
 
 ## Notes
 

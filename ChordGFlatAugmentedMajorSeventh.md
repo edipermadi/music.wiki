@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatAugmentedMajorSeventh](img/ChordGFlatAugmentedMajorSeventh.png)
+![GFlatAugmentedMajorSeventh](ChordGFlatAugmentedMajorSeventh.png)
 
 ## Notes
 

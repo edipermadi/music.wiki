@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatMajorSeventhSuspendedSecond](img/ChordEFlatMajorSeventhSuspendedSecond.png)
+![EFlatMajorSeventhSuspendedSecond](ChordEFlatMajorSeventhSuspendedSecond.png)
 
 ## Notes
 

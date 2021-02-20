@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpAeolian](img/ScaleCSharpAeolian.png)
+![CSharpAeolian](ScaleCSharpAeolian.png)
 

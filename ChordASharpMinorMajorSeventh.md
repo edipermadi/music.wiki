@@ -8,7 +8,7 @@ A#
 
 ## Illustration
 
-![ASharpMinorMajorSeventh](img/ChordASharpMinorMajorSeventh.png)
+![ASharpMinorMajorSeventh](ChordASharpMinorMajorSeventh.png)
 
 ## Notes
 

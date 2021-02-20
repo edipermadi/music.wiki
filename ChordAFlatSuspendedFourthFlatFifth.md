@@ -8,7 +8,7 @@ Ab
 
 ## Illustration
 
-![AFlatSuspendedFourthFlatFifth](img/ChordAFlatSuspendedFourthFlatFifth.png)
+![AFlatSuspendedFourthFlatFifth](ChordAFlatSuspendedFourthFlatFifth.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatLydianMinor](img/ScaleEFlatLydianMinor.png)
+![EFlatLydianMinor](ScaleEFlatLydianMinor.png)
 

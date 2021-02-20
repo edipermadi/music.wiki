@@ -8,7 +8,7 @@ F#
 
 ## Illustration
 
-![FSharpMajorSeventhSuspendedFourthSharpFifth](img/ChordFSharpMajorSeventhSuspendedFourthSharpFifth.png)
+![FSharpMajorSeventhSuspendedFourthSharpFifth](ChordFSharpMajorSeventhSuspendedFourthSharpFifth.png)
 
 ## Notes
 

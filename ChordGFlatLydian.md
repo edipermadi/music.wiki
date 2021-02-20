@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatLydian](img/ChordGFlatLydian.png)
+![GFlatLydian](ChordGFlatLydian.png)
 
 ## Notes
 

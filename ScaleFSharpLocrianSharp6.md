@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpLocrianSharp6](img/ScaleFSharpLocrianSharp6.png)
+![FSharpLocrianSharp6](ScaleFSharpLocrianSharp6.png)
 

@@ -8,7 +8,7 @@ A
 
 ## Illustration
 
-![ANaturalMajorFlatFifth](img/ChordANaturalMajorFlatFifth.png)
+![ANaturalMajorFlatFifth](ChordANaturalMajorFlatFifth.png)
 
 ## Notes
 

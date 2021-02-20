@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpAeolianHarmonic](img/ScaleDSharpAeolianHarmonic.png)
+![DSharpAeolianHarmonic](ScaleDSharpAeolianHarmonic.png)
 

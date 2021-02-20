@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatPhrygian](img/ScaleGFlatPhrygian.png)
+![GFlatPhrygian](ScaleGFlatPhrygian.png)
 

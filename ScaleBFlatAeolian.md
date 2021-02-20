@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatAeolian](img/ScaleBFlatAeolian.png)
+![BFlatAeolian](ScaleBFlatAeolian.png)
 

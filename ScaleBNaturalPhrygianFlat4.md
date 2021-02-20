@@ -18,5 +18,5 @@ B
 - B
 ## Illustration
 
-![BNaturalPhrygianFlat4](img/ScaleBNaturalPhrygianFlat4.png)
+![BNaturalPhrygianFlat4](ScaleBNaturalPhrygianFlat4.png)
 

@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpMelodicMajor](img/ScaleFSharpMelodicMajor.png)
+![FSharpMelodicMajor](ScaleFSharpMelodicMajor.png)
 

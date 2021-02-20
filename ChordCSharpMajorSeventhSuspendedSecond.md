@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpMajorSeventhSuspendedSecond](img/ChordCSharpMajorSeventhSuspendedSecond.png)
+![CSharpMajorSeventhSuspendedSecond](ChordCSharpMajorSeventhSuspendedSecond.png)
 
 ## Notes
 

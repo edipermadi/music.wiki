@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatAeolian](img/ScaleDFlatAeolian.png)
+![DFlatAeolian](ScaleDFlatAeolian.png)
 

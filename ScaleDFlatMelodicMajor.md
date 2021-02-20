@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatMelodicMajor](img/ScaleDFlatMelodicMajor.png)
+![DFlatMelodicMajor](ScaleDFlatMelodicMajor.png)
 

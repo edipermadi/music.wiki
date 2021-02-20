@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatHarmonicMinor](img/ScaleAFlatHarmonicMinor.png)
+![AFlatHarmonicMinor](ScaleAFlatHarmonicMinor.png)
 

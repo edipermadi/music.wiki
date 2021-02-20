@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpDominantSeventhFlatFifth](img/ChordCSharpDominantSeventhFlatFifth.png)
+![CSharpDominantSeventhFlatFifth](ChordCSharpDominantSeventhFlatFifth.png)
 
 ## Notes
 

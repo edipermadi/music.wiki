@@ -8,7 +8,7 @@ D#
 
 ## Illustration
 
-![DSharpFullDiminishedSeventh](img/ChordDSharpFullDiminishedSeventh.png)
+![DSharpFullDiminishedSeventh](ChordDSharpFullDiminishedSeventh.png)
 
 ## Notes
 

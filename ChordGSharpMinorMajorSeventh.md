@@ -8,7 +8,7 @@ G#
 
 ## Illustration
 
-![GSharpMinorMajorSeventh](img/ChordGSharpMinorMajorSeventh.png)
+![GSharpMinorMajorSeventh](ChordGSharpMinorMajorSeventh.png)
 
 ## Notes
 

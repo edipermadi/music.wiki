@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatDominantSeventhSuspendedFourth](img/ChordDFlatDominantSeventhSuspendedFourth.png)
+![DFlatDominantSeventhSuspendedFourth](ChordDFlatDominantSeventhSuspendedFourth.png)
 
 ## Notes
 

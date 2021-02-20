@@ -18,5 +18,5 @@ D
 - D
 ## Illustration
 
-![DNaturalAeolianHarmonic](img/ScaleDNaturalAeolianHarmonic.png)
+![DNaturalAeolianHarmonic](ScaleDNaturalAeolianHarmonic.png)
 

@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatDorianFlat5](img/ScaleGFlatDorianFlat5.png)
+![GFlatDorianFlat5](ScaleGFlatDorianFlat5.png)
 

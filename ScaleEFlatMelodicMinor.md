@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatMelodicMinor](img/ScaleEFlatMelodicMinor.png)
+![EFlatMelodicMinor](ScaleEFlatMelodicMinor.png)
 

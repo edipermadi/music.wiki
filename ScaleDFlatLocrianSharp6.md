@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatLocrianSharp6](img/ScaleDFlatLocrianSharp6.png)
+![DFlatLocrianSharp6](ScaleDFlatLocrianSharp6.png)
 

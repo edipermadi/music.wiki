@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatMinorLocrian](img/ScaleGFlatMinorLocrian.png)
+![GFlatMinorLocrian](ScaleGFlatMinorLocrian.png)
 

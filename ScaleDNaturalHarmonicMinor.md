@@ -18,5 +18,5 @@ D
 - D
 ## Illustration
 
-![DNaturalHarmonicMinor](img/ScaleDNaturalHarmonicMinor.png)
+![DNaturalHarmonicMinor](ScaleDNaturalHarmonicMinor.png)
 

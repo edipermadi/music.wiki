@@ -8,7 +8,7 @@ A#
 
 ## Illustration
 
-![ASharpHalfDiminishedSeventh](img/ChordASharpHalfDiminishedSeventh.png)
+![ASharpHalfDiminishedSeventh](ChordASharpHalfDiminishedSeventh.png)
 
 ## Notes
 

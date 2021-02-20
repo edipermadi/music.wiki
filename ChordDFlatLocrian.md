@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatLocrian](img/ChordDFlatLocrian.png)
+![DFlatLocrian](ChordDFlatLocrian.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpMinorLocrian](img/ScaleCSharpMinorLocrian.png)
+![CSharpMinorLocrian](ScaleCSharpMinorLocrian.png)
 

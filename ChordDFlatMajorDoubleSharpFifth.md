@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatMajorDoubleSharpFifth](img/ChordDFlatMajorDoubleSharpFifth.png)
+![DFlatMajorDoubleSharpFifth](ChordDFlatMajorDoubleSharpFifth.png)
 
 ## Notes
 

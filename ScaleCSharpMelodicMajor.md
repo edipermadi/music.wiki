@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpMelodicMajor](img/ScaleCSharpMelodicMajor.png)
+![CSharpMelodicMajor](ScaleCSharpMelodicMajor.png)
 

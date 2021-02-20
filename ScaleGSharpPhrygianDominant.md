@@ -18,5 +18,5 @@ G#
 - G#
 ## Illustration
 
-![GSharpPhrygianDominant](img/ScaleGSharpPhrygianDominant.png)
+![GSharpPhrygianDominant](ScaleGSharpPhrygianDominant.png)
 

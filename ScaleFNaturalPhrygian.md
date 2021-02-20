@@ -18,5 +18,5 @@ F
 - F
 ## Illustration
 
-![FNaturalPhrygian](img/ScaleFNaturalPhrygian.png)
+![FNaturalPhrygian](ScaleFNaturalPhrygian.png)
 

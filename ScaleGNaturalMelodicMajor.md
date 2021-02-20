@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalMelodicMajor](img/ScaleGNaturalMelodicMajor.png)
+![GNaturalMelodicMajor](ScaleGNaturalMelodicMajor.png)
 

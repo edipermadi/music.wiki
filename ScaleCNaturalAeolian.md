@@ -18,5 +18,5 @@ C
 - C
 ## Illustration
 
-![CNaturalAeolian](img/ScaleCNaturalAeolian.png)
+![CNaturalAeolian](ScaleCNaturalAeolian.png)
 

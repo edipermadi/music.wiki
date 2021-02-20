@@ -18,5 +18,5 @@ G#
 - G#
 ## Illustration
 
-![GSharpAeolianHarmonic](img/ScaleGSharpAeolianHarmonic.png)
+![GSharpAeolianHarmonic](ScaleGSharpAeolianHarmonic.png)
 

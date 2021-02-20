@@ -8,7 +8,7 @@ A
 
 ## Illustration
 
-![ANaturalAugmented](img/ChordANaturalAugmented.png)
+![ANaturalAugmented](ChordANaturalAugmented.png)
 
 ## Notes
 

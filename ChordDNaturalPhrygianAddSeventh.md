@@ -8,7 +8,7 @@ D
 
 ## Illustration
 
-![DNaturalPhrygianAddSeventh](img/ChordDNaturalPhrygianAddSeventh.png)
+![DNaturalPhrygianAddSeventh](ChordDNaturalPhrygianAddSeventh.png)
 
 ## Notes
 

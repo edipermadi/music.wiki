@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatSuperLocrian](img/ScaleAFlatSuperLocrian.png)
+![AFlatSuperLocrian](ScaleAFlatSuperLocrian.png)
 

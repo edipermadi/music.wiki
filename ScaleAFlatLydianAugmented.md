@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatLydianAugmented](img/ScaleAFlatLydianAugmented.png)
+![AFlatLydianAugmented](ScaleAFlatLydianAugmented.png)
 

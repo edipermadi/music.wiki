@@ -8,7 +8,7 @@ F
 
 ## Illustration
 
-![FNaturalMajor](img/ChordFNaturalMajor.png)
+![FNaturalMajor](ChordFNaturalMajor.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatMelodicMajor](img/ScaleBFlatMelodicMajor.png)
+![BFlatMelodicMajor](ScaleBFlatMelodicMajor.png)
 

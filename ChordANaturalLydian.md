@@ -8,7 +8,7 @@ A
 
 ## Illustration
 
-![ANaturalLydian](img/ChordANaturalLydian.png)
+![ANaturalLydian](ChordANaturalLydian.png)
 
 ## Notes
 

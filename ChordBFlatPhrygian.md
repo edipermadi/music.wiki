@@ -8,7 +8,7 @@ Bb
 
 ## Illustration
 
-![BFlatPhrygian](img/ChordBFlatPhrygian.png)
+![BFlatPhrygian](ChordBFlatPhrygian.png)
 
 ## Notes
 

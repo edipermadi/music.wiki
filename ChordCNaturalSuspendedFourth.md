@@ -8,7 +8,7 @@ C
 
 ## Illustration
 
-![CNaturalSuspendedFourth](img/ChordCNaturalSuspendedFourth.png)
+![CNaturalSuspendedFourth](ChordCNaturalSuspendedFourth.png)
 
 ## Notes
 

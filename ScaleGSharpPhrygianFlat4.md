@@ -18,5 +18,5 @@ G#
 - G#
 ## Illustration
 
-![GSharpPhrygianFlat4](img/ScaleGSharpPhrygianFlat4.png)
+![GSharpPhrygianFlat4](ScaleGSharpPhrygianFlat4.png)
 

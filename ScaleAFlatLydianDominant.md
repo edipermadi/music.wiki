@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatLydianDominant](img/ScaleAFlatLydianDominant.png)
+![AFlatLydianDominant](ScaleAFlatLydianDominant.png)
 

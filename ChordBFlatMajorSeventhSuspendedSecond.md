@@ -8,7 +8,7 @@ Bb
 
 ## Illustration
 
-![BFlatMajorSeventhSuspendedSecond](img/ChordBFlatMajorSeventhSuspendedSecond.png)
+![BFlatMajorSeventhSuspendedSecond](ChordBFlatMajorSeventhSuspendedSecond.png)
 
 ## Notes
 

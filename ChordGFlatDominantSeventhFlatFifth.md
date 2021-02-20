@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatDominantSeventhFlatFifth](img/ChordGFlatDominantSeventhFlatFifth.png)
+![GFlatDominantSeventhFlatFifth](ChordGFlatDominantSeventhFlatFifth.png)
 
 ## Notes
 

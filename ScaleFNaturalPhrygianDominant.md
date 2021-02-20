@@ -18,5 +18,5 @@ F
 - F
 ## Illustration
 
-![FNaturalPhrygianDominant](img/ScaleFNaturalPhrygianDominant.png)
+![FNaturalPhrygianDominant](ScaleFNaturalPhrygianDominant.png)
 

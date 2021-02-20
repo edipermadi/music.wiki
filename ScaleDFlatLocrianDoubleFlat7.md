@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatLocrianDoubleFlat7](img/ScaleDFlatLocrianDoubleFlat7.png)
+![DFlatLocrianDoubleFlat7](ScaleDFlatLocrianDoubleFlat7.png)
 

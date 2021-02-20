@@ -8,7 +8,7 @@ Bb
 
 ## Illustration
 
-![BFlatLydian](img/ChordBFlatLydian.png)
+![BFlatLydian](ChordBFlatLydian.png)
 
 ## Notes
 

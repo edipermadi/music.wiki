@@ -8,7 +8,7 @@ E
 
 ## Illustration
 
-![ENaturalHalfDiminishedSeventh](img/ChordENaturalHalfDiminishedSeventh.png)
+![ENaturalHalfDiminishedSeventh](ChordENaturalHalfDiminishedSeventh.png)
 
 ## Notes
 

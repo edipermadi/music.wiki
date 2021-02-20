@@ -18,5 +18,5 @@ B
 - B
 ## Illustration
 
-![BNaturalMinorLocrian](img/ScaleBNaturalMinorLocrian.png)
+![BNaturalMinorLocrian](ScaleBNaturalMinorLocrian.png)
 

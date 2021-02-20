@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatPhrygian](img/ChordDFlatPhrygian.png)
+![DFlatPhrygian](ChordDFlatPhrygian.png)
 
 ## Notes
 

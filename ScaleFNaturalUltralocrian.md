@@ -18,5 +18,5 @@ F
 - F
 ## Illustration
 
-![FNaturalUltralocrian](img/ScaleFNaturalUltralocrian.png)
+![FNaturalUltralocrian](ScaleFNaturalUltralocrian.png)
 

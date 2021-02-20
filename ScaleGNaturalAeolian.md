@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalAeolian](img/ScaleGNaturalAeolian.png)
+![GNaturalAeolian](ScaleGNaturalAeolian.png)
 

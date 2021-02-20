@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalLocrian](img/ScaleGNaturalLocrian.png)
+![GNaturalLocrian](ScaleGNaturalLocrian.png)
 

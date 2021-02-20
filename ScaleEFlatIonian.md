@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatIonian](img/ScaleEFlatIonian.png)
+![EFlatIonian](ScaleEFlatIonian.png)
 

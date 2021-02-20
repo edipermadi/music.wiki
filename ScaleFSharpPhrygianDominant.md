@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpPhrygianDominant](img/ScaleFSharpPhrygianDominant.png)
+![FSharpPhrygianDominant](ScaleFSharpPhrygianDominant.png)
 

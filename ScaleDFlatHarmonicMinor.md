@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatHarmonicMinor](img/ScaleDFlatHarmonicMinor.png)
+![DFlatHarmonicMinor](ScaleDFlatHarmonicMinor.png)
 

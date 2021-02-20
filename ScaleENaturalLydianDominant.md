@@ -18,5 +18,5 @@ E
 - E
 ## Illustration
 
-![ENaturalLydianDominant](img/ScaleENaturalLydianDominant.png)
+![ENaturalLydianDominant](ScaleENaturalLydianDominant.png)
 

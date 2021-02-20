@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatPhrygian](img/ChordEFlatPhrygian.png)
+![EFlatPhrygian](ChordEFlatPhrygian.png)
 
 ## Notes
 

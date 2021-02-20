@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatLydianAugmented](img/ScaleGFlatLydianAugmented.png)
+![GFlatLydianAugmented](ScaleGFlatLydianAugmented.png)
 

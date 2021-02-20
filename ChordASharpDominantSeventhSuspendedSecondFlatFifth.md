@@ -8,7 +8,7 @@ A#
 
 ## Illustration
 
-![ASharpDominantSeventhSuspendedSecondFlatFifth](img/ChordASharpDominantSeventhSuspendedSecondFlatFifth.png)
+![ASharpDominantSeventhSuspendedSecondFlatFifth](ChordASharpDominantSeventhSuspendedSecondFlatFifth.png)
 
 ## Notes
 

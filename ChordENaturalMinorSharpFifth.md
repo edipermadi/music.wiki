@@ -8,7 +8,7 @@ E
 
 ## Illustration
 
-![ENaturalMinorSharpFifth](img/ChordENaturalMinorSharpFifth.png)
+![ENaturalMinorSharpFifth](ChordENaturalMinorSharpFifth.png)
 
 ## Notes
 

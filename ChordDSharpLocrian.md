@@ -8,7 +8,7 @@ D#
 
 ## Illustration
 
-![DSharpLocrian](img/ChordDSharpLocrian.png)
+![DSharpLocrian](ChordDSharpLocrian.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ E
 - E
 ## Illustration
 
-![ENaturalMixolydianFlat2](img/ScaleENaturalMixolydianFlat2.png)
+![ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2.png)
 

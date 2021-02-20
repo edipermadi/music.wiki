@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatMinorDoubleFlatFifth](img/ChordDFlatMinorDoubleFlatFifth.png)
+![DFlatMinorDoubleFlatFifth](ChordDFlatMinorDoubleFlatFifth.png)
 
 ## Notes
 

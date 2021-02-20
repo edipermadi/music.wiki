@@ -8,7 +8,7 @@ A
 
 ## Illustration
 
-![ANaturalDominantSeventhSuspendedFourth](img/ChordANaturalDominantSeventhSuspendedFourth.png)
+![ANaturalDominantSeventhSuspendedFourth](ChordANaturalDominantSeventhSuspendedFourth.png)
 
 ## Notes
 

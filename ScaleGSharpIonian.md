@@ -18,5 +18,5 @@ G#
 - G#
 ## Illustration
 
-![GSharpIonian](img/ScaleGSharpIonian.png)
+![GSharpIonian](ScaleGSharpIonian.png)
 

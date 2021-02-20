@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpHarmonicMajor](img/ScaleCSharpHarmonicMajor.png)
+![CSharpHarmonicMajor](ScaleCSharpHarmonicMajor.png)
 

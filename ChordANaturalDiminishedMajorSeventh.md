@@ -8,7 +8,7 @@ A
 
 ## Illustration
 
-![ANaturalDiminishedMajorSeventh](img/ChordANaturalDiminishedMajorSeventh.png)
+![ANaturalDiminishedMajorSeventh](ChordANaturalDiminishedMajorSeventh.png)
 
 ## Notes
 

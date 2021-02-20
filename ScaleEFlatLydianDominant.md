@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatLydianDominant](img/ScaleEFlatLydianDominant.png)
+![EFlatLydianDominant](ScaleEFlatLydianDominant.png)
 

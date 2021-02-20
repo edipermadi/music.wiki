@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpMelodicMinor](img/ScaleDSharpMelodicMinor.png)
+![DSharpMelodicMinor](ScaleDSharpMelodicMinor.png)
 

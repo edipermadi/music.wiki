@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatSuperLocrian](img/ScaleDFlatSuperLocrian.png)
+![DFlatSuperLocrian](ScaleDFlatSuperLocrian.png)
 

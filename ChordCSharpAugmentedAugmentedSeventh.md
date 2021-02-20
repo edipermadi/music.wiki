@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpAugmentedAugmentedSeventh](img/ChordCSharpAugmentedAugmentedSeventh.png)
+![CSharpAugmentedAugmentedSeventh](ChordCSharpAugmentedAugmentedSeventh.png)
 
 ## Notes
 

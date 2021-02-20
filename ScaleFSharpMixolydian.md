@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpMixolydian](img/ScaleFSharpMixolydian.png)
+![FSharpMixolydian](ScaleFSharpMixolydian.png)
 

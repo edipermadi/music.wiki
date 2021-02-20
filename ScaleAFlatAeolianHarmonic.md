@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatAeolianHarmonic](img/ScaleAFlatAeolianHarmonic.png)
+![AFlatAeolianHarmonic](ScaleAFlatAeolianHarmonic.png)
 

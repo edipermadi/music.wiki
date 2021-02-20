@@ -18,5 +18,5 @@ B
 - B
 ## Illustration
 
-![BNaturalMixolydian](img/ScaleBNaturalMixolydian.png)
+![BNaturalMixolydian](ScaleBNaturalMixolydian.png)
 

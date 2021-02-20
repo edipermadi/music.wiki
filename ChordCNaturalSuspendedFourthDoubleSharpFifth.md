@@ -8,7 +8,7 @@ C
 
 ## Illustration
 
-![CNaturalSuspendedFourthDoubleSharpFifth](img/ChordCNaturalSuspendedFourthDoubleSharpFifth.png)
+![CNaturalSuspendedFourthDoubleSharpFifth](ChordCNaturalSuspendedFourthDoubleSharpFifth.png)
 
 ## Notes
 

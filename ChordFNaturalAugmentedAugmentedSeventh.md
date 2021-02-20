@@ -8,7 +8,7 @@ F
 
 ## Illustration
 
-![FNaturalAugmentedAugmentedSeventh](img/ChordFNaturalAugmentedAugmentedSeventh.png)
+![FNaturalAugmentedAugmentedSeventh](ChordFNaturalAugmentedAugmentedSeventh.png)
 
 ## Notes
 

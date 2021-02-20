@@ -8,7 +8,7 @@ D#
 
 ## Illustration
 
-![DSharpMinorSeventhSharpFifth](img/ChordDSharpMinorSeventhSharpFifth.png)
+![DSharpMinorSeventhSharpFifth](ChordDSharpMinorSeventhSharpFifth.png)
 
 ## Notes
 

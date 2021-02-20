@@ -18,5 +18,5 @@ F
 - F
 ## Illustration
 
-![FNaturalLydian](img/ScaleFNaturalLydian.png)
+![FNaturalLydian](ScaleFNaturalLydian.png)
 

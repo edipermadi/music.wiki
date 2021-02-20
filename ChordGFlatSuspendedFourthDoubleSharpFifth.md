@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatSuspendedFourthDoubleSharpFifth](img/ChordGFlatSuspendedFourthDoubleSharpFifth.png)
+![GFlatSuspendedFourthDoubleSharpFifth](ChordGFlatSuspendedFourthDoubleSharpFifth.png)
 
 ## Notes
 

@@ -8,7 +8,7 @@ Gb
 
 ## Illustration
 
-![GFlatDominantSeventhSuspendedFourth](img/ChordGFlatDominantSeventhSuspendedFourth.png)
+![GFlatDominantSeventhSuspendedFourth](ChordGFlatDominantSeventhSuspendedFourth.png)
 
 ## Notes
 

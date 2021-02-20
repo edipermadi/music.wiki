@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatLocrianSharp6](img/ScaleBFlatLocrianSharp6.png)
+![BFlatLocrianSharp6](ScaleBFlatLocrianSharp6.png)
 

@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatMajor](img/ChordEFlatMajor.png)
+![EFlatMajor](ChordEFlatMajor.png)
 
 ## Notes
 

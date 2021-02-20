@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatLydianDominant](img/ScaleBFlatLydianDominant.png)
+![BFlatLydianDominant](ScaleBFlatLydianDominant.png)
 

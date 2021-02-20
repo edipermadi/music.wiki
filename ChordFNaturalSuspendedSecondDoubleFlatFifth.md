@@ -8,7 +8,7 @@ F
 
 ## Illustration
 
-![FNaturalSuspendedSecondDoubleFlatFifth](img/ChordFNaturalSuspendedSecondDoubleFlatFifth.png)
+![FNaturalSuspendedSecondDoubleFlatFifth](ChordFNaturalSuspendedSecondDoubleFlatFifth.png)
 
 ## Notes
 

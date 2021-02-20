@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatSuperLocrian](img/ScaleBFlatSuperLocrian.png)
+![BFlatSuperLocrian](ScaleBFlatSuperLocrian.png)
 

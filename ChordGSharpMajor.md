@@ -8,7 +8,7 @@ G#
 
 ## Illustration
 
-![GSharpMajor](img/ChordGSharpMajor.png)
+![GSharpMajor](ChordGSharpMajor.png)
 
 ## Notes
 

@@ -8,7 +8,7 @@ Bb
 
 ## Illustration
 
-![BFlatMinor](img/ChordBFlatMinor.png)
+![BFlatMinor](ChordBFlatMinor.png)
 
 ## Notes
 

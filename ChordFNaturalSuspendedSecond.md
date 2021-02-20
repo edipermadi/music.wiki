@@ -8,7 +8,7 @@ F
 
 ## Illustration
 
-![FNaturalSuspendedSecond](img/ChordFNaturalSuspendedSecond.png)
+![FNaturalSuspendedSecond](ChordFNaturalSuspendedSecond.png)
 
 ## Notes
 

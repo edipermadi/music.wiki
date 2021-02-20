@@ -18,5 +18,5 @@ A#
 - A#
 ## Illustration
 
-![ASharpLydianDiminished](img/ScaleASharpLydianDiminished.png)
+![ASharpLydianDiminished](ScaleASharpLydianDiminished.png)
 

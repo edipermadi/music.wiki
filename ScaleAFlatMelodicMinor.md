@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatMelodicMinor](img/ScaleAFlatMelodicMinor.png)
+![AFlatMelodicMinor](ScaleAFlatMelodicMinor.png)
 

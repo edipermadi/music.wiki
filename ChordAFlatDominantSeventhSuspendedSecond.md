@@ -8,7 +8,7 @@ Ab
 
 ## Illustration
 
-![AFlatDominantSeventhSuspendedSecond](img/ChordAFlatDominantSeventhSuspendedSecond.png)
+![AFlatDominantSeventhSuspendedSecond](ChordAFlatDominantSeventhSuspendedSecond.png)
 
 ## Notes
 

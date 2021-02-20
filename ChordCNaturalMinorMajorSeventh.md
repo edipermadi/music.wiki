@@ -8,7 +8,7 @@ C
 
 ## Illustration
 
-![CNaturalMinorMajorSeventh](img/ChordCNaturalMinorMajorSeventh.png)
+![CNaturalMinorMajorSeventh](ChordCNaturalMinorMajorSeventh.png)
 
 ## Notes
 

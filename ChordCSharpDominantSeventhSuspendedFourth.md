@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpDominantSeventhSuspendedFourth](img/ChordCSharpDominantSeventhSuspendedFourth.png)
+![CSharpDominantSeventhSuspendedFourth](ChordCSharpDominantSeventhSuspendedFourth.png)
 
 ## Notes
 

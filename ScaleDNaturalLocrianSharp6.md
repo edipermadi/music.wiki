@@ -18,5 +18,5 @@ D
 - D
 ## Illustration
 
-![DNaturalLocrianSharp6](img/ScaleDNaturalLocrianSharp6.png)
+![DNaturalLocrianSharp6](ScaleDNaturalLocrianSharp6.png)
 

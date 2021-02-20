@@ -8,7 +8,7 @@ E
 
 ## Illustration
 
-![ENaturalMajorSeventh](img/ChordENaturalMajorSeventh.png)
+![ENaturalMajorSeventh](ChordENaturalMajorSeventh.png)
 
 ## Notes
 

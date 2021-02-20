@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatMelodicMinor](img/ScaleGFlatMelodicMinor.png)
+![GFlatMelodicMinor](ScaleGFlatMelodicMinor.png)
 

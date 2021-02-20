@@ -8,7 +8,7 @@ D#
 
 ## Illustration
 
-![DSharpSuspendedFourthDoubleSharpFifth](img/ChordDSharpSuspendedFourthDoubleSharpFifth.png)
+![DSharpSuspendedFourthDoubleSharpFifth](ChordDSharpSuspendedFourthDoubleSharpFifth.png)
 
 ## Notes
 

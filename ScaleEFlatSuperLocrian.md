@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatSuperLocrian](img/ScaleEFlatSuperLocrian.png)
+![EFlatSuperLocrian](ScaleEFlatSuperLocrian.png)
 

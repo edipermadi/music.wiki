@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatDiminished](img/ChordEFlatDiminished.png)
+![EFlatDiminished](ChordEFlatDiminished.png)
 
 ## Notes
 

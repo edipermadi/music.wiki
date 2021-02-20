@@ -18,5 +18,5 @@ A
 - A
 ## Illustration
 
-![ANaturalLocrianDoubleFlat7](img/ScaleANaturalLocrianDoubleFlat7.png)
+![ANaturalLocrianDoubleFlat7](ScaleANaturalLocrianDoubleFlat7.png)
 

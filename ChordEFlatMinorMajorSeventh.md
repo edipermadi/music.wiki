@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatMinorMajorSeventh](img/ChordEFlatMinorMajorSeventh.png)
+![EFlatMinorMajorSeventh](ChordEFlatMinorMajorSeventh.png)
 
 ## Notes
 

@@ -8,7 +8,7 @@ G#
 
 ## Illustration
 
-![GSharpDominantSeventhSuspendedSecond](img/ChordGSharpDominantSeventhSuspendedSecond.png)
+![GSharpDominantSeventhSuspendedSecond](ChordGSharpDominantSeventhSuspendedSecond.png)
 
 ## Notes
 

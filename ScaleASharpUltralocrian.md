@@ -18,5 +18,5 @@ A#
 - A#
 ## Illustration
 
-![ASharpUltralocrian](img/ScaleASharpUltralocrian.png)
+![ASharpUltralocrian](ScaleASharpUltralocrian.png)
 

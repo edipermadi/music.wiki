@@ -8,7 +8,7 @@ E
 
 ## Illustration
 
-![ENaturalSuspendedFourthDoubleSharpFifth](img/ChordENaturalSuspendedFourthDoubleSharpFifth.png)
+![ENaturalSuspendedFourthDoubleSharpFifth](ChordENaturalSuspendedFourthDoubleSharpFifth.png)
 
 ## Notes
 

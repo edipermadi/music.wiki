@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpUltralocrian](img/ScaleCSharpUltralocrian.png)
+![CSharpUltralocrian](ScaleCSharpUltralocrian.png)
 

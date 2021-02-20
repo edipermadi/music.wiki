@@ -18,5 +18,5 @@ C
 - C
 ## Illustration
 
-![CNaturalDorianFlat5](img/ScaleCNaturalDorianFlat5.png)
+![CNaturalDorianFlat5](ScaleCNaturalDorianFlat5.png)
 

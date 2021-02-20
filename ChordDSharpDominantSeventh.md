@@ -8,7 +8,7 @@ D#
 
 ## Illustration
 
-![DSharpDominantSeventh](img/ChordDSharpDominantSeventh.png)
+![DSharpDominantSeventh](ChordDSharpDominantSeventh.png)
 
 ## Notes
 

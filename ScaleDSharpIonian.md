@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpIonian](img/ScaleDSharpIonian.png)
+![DSharpIonian](ScaleDSharpIonian.png)
 

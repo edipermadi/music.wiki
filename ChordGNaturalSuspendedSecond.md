@@ -8,7 +8,7 @@ G
 
 ## Illustration
 
-![GNaturalSuspendedSecond](img/ChordGNaturalSuspendedSecond.png)
+![GNaturalSuspendedSecond](ChordGNaturalSuspendedSecond.png)
 
 ## Notes
 

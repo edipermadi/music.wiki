@@ -8,7 +8,7 @@ D
 
 ## Illustration
 
-![DNaturalDominantSeventhSuspendedSecond](img/ChordDNaturalDominantSeventhSuspendedSecond.png)
+![DNaturalDominantSeventhSuspendedSecond](ChordDNaturalDominantSeventhSuspendedSecond.png)
 
 ## Notes
 

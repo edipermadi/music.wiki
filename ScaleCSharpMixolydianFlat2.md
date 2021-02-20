@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpMixolydianFlat2](img/ScaleCSharpMixolydianFlat2.png)
+![CSharpMixolydianFlat2](ScaleCSharpMixolydianFlat2.png)
 

@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpLydianAugmented](img/ScaleFSharpLydianAugmented.png)
+![FSharpLydianAugmented](ScaleFSharpLydianAugmented.png)
 

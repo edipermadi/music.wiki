@@ -8,7 +8,7 @@ A#
 
 ## Illustration
 
-![ASharpAugmented](img/ChordASharpAugmented.png)
+![ASharpAugmented](ChordASharpAugmented.png)
 
 ## Notes
 

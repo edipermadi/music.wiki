@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpSuspendedFourthFlatFifth](img/ChordCSharpSuspendedFourthFlatFifth.png)
+![CSharpSuspendedFourthFlatFifth](ChordCSharpSuspendedFourthFlatFifth.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatHarmonicMajor](img/ScaleEFlatHarmonicMajor.png)
+![EFlatHarmonicMajor](ScaleEFlatHarmonicMajor.png)
 

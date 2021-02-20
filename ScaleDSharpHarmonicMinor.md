@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpHarmonicMinor](img/ScaleDSharpHarmonicMinor.png)
+![DSharpHarmonicMinor](ScaleDSharpHarmonicMinor.png)
 

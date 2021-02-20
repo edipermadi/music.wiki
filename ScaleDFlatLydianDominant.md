@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatLydianDominant](img/ScaleDFlatLydianDominant.png)
+![DFlatLydianDominant](ScaleDFlatLydianDominant.png)
 

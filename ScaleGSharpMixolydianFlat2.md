@@ -18,5 +18,5 @@ G#
 - G#
 ## Illustration
 
-![GSharpMixolydianFlat2](img/ScaleGSharpMixolydianFlat2.png)
+![GSharpMixolydianFlat2](ScaleGSharpMixolydianFlat2.png)
 

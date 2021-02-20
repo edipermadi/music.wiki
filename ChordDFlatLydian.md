@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatLydian](img/ChordDFlatLydian.png)
+![DFlatLydian](ChordDFlatLydian.png)
 
 ## Notes
 

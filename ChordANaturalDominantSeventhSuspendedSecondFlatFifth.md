@@ -8,7 +8,7 @@ A
 
 ## Illustration
 
-![ANaturalDominantSeventhSuspendedSecondFlatFifth](img/ChordANaturalDominantSeventhSuspendedSecondFlatFifth.png)
+![ANaturalDominantSeventhSuspendedSecondFlatFifth](ChordANaturalDominantSeventhSuspendedSecondFlatFifth.png)
 
 ## Notes
 

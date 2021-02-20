@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpLydianAugmented2](img/ScaleDSharpLydianAugmented2.png)
+![DSharpLydianAugmented2](ScaleDSharpLydianAugmented2.png)
 

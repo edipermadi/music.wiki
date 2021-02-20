@@ -18,5 +18,5 @@ E
 - E
 ## Illustration
 
-![ENaturalIonian](img/ScaleENaturalIonian.png)
+![ENaturalIonian](ScaleENaturalIonian.png)
 

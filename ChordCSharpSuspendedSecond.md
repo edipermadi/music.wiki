@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpSuspendedSecond](img/ChordCSharpSuspendedSecond.png)
+![CSharpSuspendedSecond](ChordCSharpSuspendedSecond.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatPhrygianDominant](img/ScaleAFlatPhrygianDominant.png)
+![AFlatPhrygianDominant](ScaleAFlatPhrygianDominant.png)
 

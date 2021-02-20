@@ -8,7 +8,7 @@ F#
 
 ## Illustration
 
-![FSharpDominantSeventhSuspendedSecond](img/ChordFSharpDominantSeventhSuspendedSecond.png)
+![FSharpDominantSeventhSuspendedSecond](ChordFSharpDominantSeventhSuspendedSecond.png)
 
 ## Notes
 

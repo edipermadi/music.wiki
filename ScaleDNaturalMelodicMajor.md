@@ -18,5 +18,5 @@ D
 - D
 ## Illustration
 
-![DNaturalMelodicMajor](img/ScaleDNaturalMelodicMajor.png)
+![DNaturalMelodicMajor](ScaleDNaturalMelodicMajor.png)
 

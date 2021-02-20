@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatLocrianDoubleFlat7](img/ScaleAFlatLocrianDoubleFlat7.png)
+![AFlatLocrianDoubleFlat7](ScaleAFlatLocrianDoubleFlat7.png)
 

@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpHarmonicMinor](img/ScaleFSharpHarmonicMinor.png)
+![FSharpHarmonicMinor](ScaleFSharpHarmonicMinor.png)
 

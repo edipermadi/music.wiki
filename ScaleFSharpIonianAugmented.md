@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpIonianAugmented](img/ScaleFSharpIonianAugmented.png)
+![FSharpIonianAugmented](ScaleFSharpIonianAugmented.png)
 

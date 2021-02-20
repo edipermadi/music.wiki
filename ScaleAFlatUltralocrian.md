@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatUltralocrian](img/ScaleAFlatUltralocrian.png)
+![AFlatUltralocrian](ScaleAFlatUltralocrian.png)
 

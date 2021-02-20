@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpUltralocrian](img/ScaleDSharpUltralocrian.png)
+![DSharpUltralocrian](ScaleDSharpUltralocrian.png)
 

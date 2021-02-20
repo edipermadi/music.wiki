@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpLocrian](img/ChordCSharpLocrian.png)
+![CSharpLocrian](ChordCSharpLocrian.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpIonianAugmented](img/ScaleCSharpIonianAugmented.png)
+![CSharpIonianAugmented](ScaleCSharpIonianAugmented.png)
 

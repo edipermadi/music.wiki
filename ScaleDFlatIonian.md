@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatIonian](img/ScaleDFlatIonian.png)
+![DFlatIonian](ScaleDFlatIonian.png)
 

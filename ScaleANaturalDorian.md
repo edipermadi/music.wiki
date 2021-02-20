@@ -18,5 +18,5 @@ A
 - A
 ## Illustration
 
-![ANaturalDorian](img/ScaleANaturalDorian.png)
+![ANaturalDorian](ScaleANaturalDorian.png)
 

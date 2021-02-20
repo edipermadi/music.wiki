@@ -8,7 +8,7 @@ Ab
 
 ## Illustration
 
-![AFlatPhrygianAddSeventh](img/ChordAFlatPhrygianAddSeventh.png)
+![AFlatPhrygianAddSeventh](ChordAFlatPhrygianAddSeventh.png)
 
 ## Notes
 

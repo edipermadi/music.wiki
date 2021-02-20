@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatPhrygianDominant](img/ScaleBFlatPhrygianDominant.png)
+![BFlatPhrygianDominant](ScaleBFlatPhrygianDominant.png)
 

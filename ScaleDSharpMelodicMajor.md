@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpMelodicMajor](img/ScaleDSharpMelodicMajor.png)
+![DSharpMelodicMajor](ScaleDSharpMelodicMajor.png)
 

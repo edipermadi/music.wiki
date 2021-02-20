@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatMixolydian](img/ScaleBFlatMixolydian.png)
+![BFlatMixolydian](ScaleBFlatMixolydian.png)
 

@@ -8,7 +8,7 @@ G
 
 ## Illustration
 
-![GNaturalAugmented](img/ChordGNaturalAugmented.png)
+![GNaturalAugmented](ChordGNaturalAugmented.png)
 
 ## Notes
 

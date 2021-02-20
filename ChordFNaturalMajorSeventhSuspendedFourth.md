@@ -8,7 +8,7 @@ F
 
 ## Illustration
 
-![FNaturalMajorSeventhSuspendedFourth](img/ChordFNaturalMajorSeventhSuspendedFourth.png)
+![FNaturalMajorSeventhSuspendedFourth](ChordFNaturalMajorSeventhSuspendedFourth.png)
 
 ## Notes
 

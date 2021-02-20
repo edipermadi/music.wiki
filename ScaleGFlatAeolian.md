@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatAeolian](img/ScaleGFlatAeolian.png)
+![GFlatAeolian](ScaleGFlatAeolian.png)
 

@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatHalfDiminishedSeventh](img/ChordDFlatHalfDiminishedSeventh.png)
+![DFlatHalfDiminishedSeventh](ChordDFlatHalfDiminishedSeventh.png)
 
 ## Notes
 

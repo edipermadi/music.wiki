@@ -8,7 +8,7 @@ Bb
 
 ## Illustration
 
-![BFlatMinorSeventhSharpFifth](img/ChordBFlatMinorSeventhSharpFifth.png)
+![BFlatMinorSeventhSharpFifth](ChordBFlatMinorSeventhSharpFifth.png)
 
 ## Notes
 

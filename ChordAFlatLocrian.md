@@ -8,7 +8,7 @@ Ab
 
 ## Illustration
 
-![AFlatLocrian](img/ChordAFlatLocrian.png)
+![AFlatLocrian](ChordAFlatLocrian.png)
 
 ## Notes
 

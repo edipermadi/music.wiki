@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatAeolianHarmonic](img/ScaleGFlatAeolianHarmonic.png)
+![GFlatAeolianHarmonic](ScaleGFlatAeolianHarmonic.png)
 

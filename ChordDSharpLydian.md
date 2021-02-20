@@ -8,7 +8,7 @@ D#
 
 ## Illustration
 
-![DSharpLydian](img/ChordDSharpLydian.png)
+![DSharpLydian](ChordDSharpLydian.png)
 
 ## Notes
 

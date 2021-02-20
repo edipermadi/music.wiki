@@ -18,5 +18,5 @@ A#
 - A#
 ## Illustration
 
-![ASharpDorianFlat2](img/ScaleASharpDorianFlat2.png)
+![ASharpDorianFlat2](ScaleASharpDorianFlat2.png)
 

@@ -18,5 +18,5 @@ A#
 - A#
 ## Illustration
 
-![ASharpMelodicMajor](img/ScaleASharpMelodicMajor.png)
+![ASharpMelodicMajor](ScaleASharpMelodicMajor.png)
 

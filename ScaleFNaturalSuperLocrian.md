@@ -18,5 +18,5 @@ F
 - F
 ## Illustration
 
-![FNaturalSuperLocrian](img/ScaleFNaturalSuperLocrian.png)
+![FNaturalSuperLocrian](ScaleFNaturalSuperLocrian.png)
 

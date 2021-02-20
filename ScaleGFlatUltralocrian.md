@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatUltralocrian](img/ScaleGFlatUltralocrian.png)
+![GFlatUltralocrian](ScaleGFlatUltralocrian.png)
 

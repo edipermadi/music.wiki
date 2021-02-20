@@ -18,5 +18,5 @@ A#
 - A#
 ## Illustration
 
-![ASharpSuperLocrian](img/ScaleASharpSuperLocrian.png)
+![ASharpSuperLocrian](ScaleASharpSuperLocrian.png)
 

@@ -8,7 +8,7 @@ C
 
 ## Illustration
 
-![CNaturalLocrian](img/ChordCNaturalLocrian.png)
+![CNaturalLocrian](ChordCNaturalLocrian.png)
 
 ## Notes
 

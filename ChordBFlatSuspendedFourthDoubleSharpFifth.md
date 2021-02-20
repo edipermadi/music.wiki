@@ -8,7 +8,7 @@ Bb
 
 ## Illustration
 
-![BFlatSuspendedFourthDoubleSharpFifth](img/ChordBFlatSuspendedFourthDoubleSharpFifth.png)
+![BFlatSuspendedFourthDoubleSharpFifth](ChordBFlatSuspendedFourthDoubleSharpFifth.png)
 
 ## Notes
 

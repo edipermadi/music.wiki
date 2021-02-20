@@ -18,5 +18,5 @@ A
 - A
 ## Illustration
 
-![ANaturalIonianAugmented](img/ScaleANaturalIonianAugmented.png)
+![ANaturalIonianAugmented](ScaleANaturalIonianAugmented.png)
 

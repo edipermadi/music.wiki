@@ -8,7 +8,7 @@ C
 
 ## Illustration
 
-![CNaturalLydian](img/ChordCNaturalLydian.png)
+![CNaturalLydian](ChordCNaturalLydian.png)
 
 ## Notes
 

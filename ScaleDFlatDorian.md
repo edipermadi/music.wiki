@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatDorian](img/ScaleDFlatDorian.png)
+![DFlatDorian](ScaleDFlatDorian.png)
 

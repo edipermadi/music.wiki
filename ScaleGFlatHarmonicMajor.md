@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatHarmonicMajor](img/ScaleGFlatHarmonicMajor.png)
+![GFlatHarmonicMajor](ScaleGFlatHarmonicMajor.png)
 

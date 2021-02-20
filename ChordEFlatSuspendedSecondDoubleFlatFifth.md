@@ -8,7 +8,7 @@ Eb
 
 ## Illustration
 
-![EFlatSuspendedSecondDoubleFlatFifth](img/ChordEFlatSuspendedSecondDoubleFlatFifth.png)
+![EFlatSuspendedSecondDoubleFlatFifth](ChordEFlatSuspendedSecondDoubleFlatFifth.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ C#
 - C#
 ## Illustration
 
-![CSharpPhrygianFlat4](img/ScaleCSharpPhrygianFlat4.png)
+![CSharpPhrygianFlat4](ScaleCSharpPhrygianFlat4.png)
 

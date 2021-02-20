@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatDorian](img/ScaleAFlatDorian.png)
+![AFlatDorian](ScaleAFlatDorian.png)
 

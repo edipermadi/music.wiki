@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalDorianFlat5](img/ScaleGNaturalDorianFlat5.png)
+![GNaturalDorianFlat5](ScaleGNaturalDorianFlat5.png)
 

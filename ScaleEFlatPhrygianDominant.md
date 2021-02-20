@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatPhrygianDominant](img/ScaleEFlatPhrygianDominant.png)
+![EFlatPhrygianDominant](ScaleEFlatPhrygianDominant.png)
 

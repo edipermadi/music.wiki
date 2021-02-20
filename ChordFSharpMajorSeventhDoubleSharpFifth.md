@@ -8,7 +8,7 @@ F#
 
 ## Illustration
 
-![FSharpMajorSeventhDoubleSharpFifth](img/ChordFSharpMajorSeventhDoubleSharpFifth.png)
+![FSharpMajorSeventhDoubleSharpFifth](ChordFSharpMajorSeventhDoubleSharpFifth.png)
 
 ## Notes
 

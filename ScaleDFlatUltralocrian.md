@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatUltralocrian](img/ScaleDFlatUltralocrian.png)
+![DFlatUltralocrian](ScaleDFlatUltralocrian.png)
 

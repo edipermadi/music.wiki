@@ -8,7 +8,7 @@ A#
 
 ## Illustration
 
-![ASharpPhrygian](img/ChordASharpPhrygian.png)
+![ASharpPhrygian](ChordASharpPhrygian.png)
 
 ## Notes
 

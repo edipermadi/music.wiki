@@ -18,5 +18,5 @@ A
 - A
 ## Illustration
 
-![ANaturalHarmonicMajor](img/ScaleANaturalHarmonicMajor.png)
+![ANaturalHarmonicMajor](ScaleANaturalHarmonicMajor.png)
 

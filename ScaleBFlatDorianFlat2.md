@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatDorianFlat2](img/ScaleBFlatDorianFlat2.png)
+![BFlatDorianFlat2](ScaleBFlatDorianFlat2.png)
 

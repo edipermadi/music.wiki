@@ -18,5 +18,5 @@ F#
 - F#
 ## Illustration
 
-![FSharpUltralocrian](img/ScaleFSharpUltralocrian.png)
+![FSharpUltralocrian](ScaleFSharpUltralocrian.png)
 

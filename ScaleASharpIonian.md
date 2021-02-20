@@ -18,5 +18,5 @@ A#
 - A#
 ## Illustration
 
-![ASharpIonian](img/ScaleASharpIonian.png)
+![ASharpIonian](ScaleASharpIonian.png)
 

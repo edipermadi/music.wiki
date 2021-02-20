@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatMixolydian](img/ScaleDFlatMixolydian.png)
+![DFlatMixolydian](ScaleDFlatMixolydian.png)
 

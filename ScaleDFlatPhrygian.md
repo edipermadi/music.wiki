@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatPhrygian](img/ScaleDFlatPhrygian.png)
+![DFlatPhrygian](ScaleDFlatPhrygian.png)
 

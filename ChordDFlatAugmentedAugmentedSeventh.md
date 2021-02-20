@@ -8,7 +8,7 @@ Db
 
 ## Illustration
 
-![DFlatAugmentedAugmentedSeventh](img/ChordDFlatAugmentedAugmentedSeventh.png)
+![DFlatAugmentedAugmentedSeventh](ChordDFlatAugmentedAugmentedSeventh.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalAeolianHarmonic](img/ScaleGNaturalAeolianHarmonic.png)
+![GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonic.png)
 

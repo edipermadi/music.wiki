@@ -8,7 +8,7 @@ E
 
 ## Illustration
 
-![ENaturalAugmented](img/ChordENaturalAugmented.png)
+![ENaturalAugmented](ChordENaturalAugmented.png)
 
 ## Notes
 

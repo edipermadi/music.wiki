@@ -18,5 +18,5 @@ C
 - C
 ## Illustration
 
-![CNaturalLocrian](img/ScaleCNaturalLocrian.png)
+![CNaturalLocrian](ScaleCNaturalLocrian.png)
 

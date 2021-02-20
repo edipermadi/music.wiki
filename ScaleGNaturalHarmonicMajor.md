@@ -18,5 +18,5 @@ G
 - G
 ## Illustration
 
-![GNaturalHarmonicMajor](img/ScaleGNaturalHarmonicMajor.png)
+![GNaturalHarmonicMajor](ScaleGNaturalHarmonicMajor.png)
 

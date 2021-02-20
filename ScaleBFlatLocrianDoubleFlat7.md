@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatLocrianDoubleFlat7](img/ScaleBFlatLocrianDoubleFlat7.png)
+![BFlatLocrianDoubleFlat7](ScaleBFlatLocrianDoubleFlat7.png)
 

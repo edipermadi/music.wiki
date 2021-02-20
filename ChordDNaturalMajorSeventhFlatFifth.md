@@ -8,7 +8,7 @@ D
 
 ## Illustration
 
-![DNaturalMajorSeventhFlatFifth](img/ChordDNaturalMajorSeventhFlatFifth.png)
+![DNaturalMajorSeventhFlatFifth](ChordDNaturalMajorSeventhFlatFifth.png)
 
 ## Notes
 

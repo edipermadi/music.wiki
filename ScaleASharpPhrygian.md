@@ -18,5 +18,5 @@ A#
 - A#
 ## Illustration
 
-![ASharpPhrygian](img/ScaleASharpPhrygian.png)
+![ASharpPhrygian](ScaleASharpPhrygian.png)
 

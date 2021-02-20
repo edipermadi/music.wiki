@@ -8,7 +8,7 @@ G#
 
 ## Illustration
 
-![GSharpMajorDoubleSharpFifth](img/ChordGSharpMajorDoubleSharpFifth.png)
+![GSharpMajorDoubleSharpFifth](ChordGSharpMajorDoubleSharpFifth.png)
 
 ## Notes
 

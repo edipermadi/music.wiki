@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatMelodicMajor](img/ScaleEFlatMelodicMajor.png)
+![EFlatMelodicMajor](ScaleEFlatMelodicMajor.png)
 

@@ -18,5 +18,5 @@ Eb
 - Eb
 ## Illustration
 
-![EFlatPhrygian](img/ScaleEFlatPhrygian.png)
+![EFlatPhrygian](ScaleEFlatPhrygian.png)
 

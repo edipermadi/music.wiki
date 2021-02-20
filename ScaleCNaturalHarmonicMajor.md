@@ -18,5 +18,5 @@ C
 - C
 ## Illustration
 
-![CNaturalHarmonicMajor](img/ScaleCNaturalHarmonicMajor.png)
+![CNaturalHarmonicMajor](ScaleCNaturalHarmonicMajor.png)
 

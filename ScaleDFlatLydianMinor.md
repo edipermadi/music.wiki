@@ -18,5 +18,5 @@ Db
 - Db
 ## Illustration
 
-![DFlatLydianMinor](img/ScaleDFlatLydianMinor.png)
+![DFlatLydianMinor](ScaleDFlatLydianMinor.png)
 

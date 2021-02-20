@@ -18,5 +18,5 @@ A#
 - A#
 ## Illustration
 
-![ASharpPhrygianDominant](img/ScaleASharpPhrygianDominant.png)
+![ASharpPhrygianDominant](ScaleASharpPhrygianDominant.png)
 

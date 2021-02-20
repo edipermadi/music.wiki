@@ -8,7 +8,7 @@ G#
 
 ## Illustration
 
-![GSharpPhrygian](img/ChordGSharpPhrygian.png)
+![GSharpPhrygian](ChordGSharpPhrygian.png)
 
 ## Notes
 

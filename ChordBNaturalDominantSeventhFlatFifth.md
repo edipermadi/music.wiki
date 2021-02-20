@@ -8,7 +8,7 @@ B
 
 ## Illustration
 
-![BNaturalDominantSeventhFlatFifth](img/ChordBNaturalDominantSeventhFlatFifth.png)
+![BNaturalDominantSeventhFlatFifth](ChordBNaturalDominantSeventhFlatFifth.png)
 
 ## Notes
 

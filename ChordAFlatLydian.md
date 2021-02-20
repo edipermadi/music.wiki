@@ -8,7 +8,7 @@ Ab
 
 ## Illustration
 
-![AFlatLydian](img/ChordAFlatLydian.png)
+![AFlatLydian](ChordAFlatLydian.png)
 
 ## Notes
 

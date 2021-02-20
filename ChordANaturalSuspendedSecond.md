@@ -8,7 +8,7 @@ A
 
 ## Illustration
 
-![ANaturalSuspendedSecond](img/ChordANaturalSuspendedSecond.png)
+![ANaturalSuspendedSecond](ChordANaturalSuspendedSecond.png)
 
 ## Notes
 

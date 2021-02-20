@@ -18,5 +18,5 @@ G#
 - G#
 ## Illustration
 
-![GSharpDorianFlat2](img/ScaleGSharpDorianFlat2.png)
+![GSharpDorianFlat2](ScaleGSharpDorianFlat2.png)
 

@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpPhrygian](img/ChordCSharpPhrygian.png)
+![CSharpPhrygian](ChordCSharpPhrygian.png)
 
 ## Notes
 

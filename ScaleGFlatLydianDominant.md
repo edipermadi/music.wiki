@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatLydianDominant](img/ScaleGFlatLydianDominant.png)
+![GFlatLydianDominant](ScaleGFlatLydianDominant.png)
 

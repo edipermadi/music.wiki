@@ -18,5 +18,5 @@ Gb
 - Gb
 ## Illustration
 
-![GFlatMixolydianFlat2](img/ScaleGFlatMixolydianFlat2.png)
+![GFlatMixolydianFlat2](ScaleGFlatMixolydianFlat2.png)
 

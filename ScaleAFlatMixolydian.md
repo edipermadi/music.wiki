@@ -18,5 +18,5 @@ Ab
 - Ab
 ## Illustration
 
-![AFlatMixolydian](img/ScaleAFlatMixolydian.png)
+![AFlatMixolydian](ScaleAFlatMixolydian.png)
 

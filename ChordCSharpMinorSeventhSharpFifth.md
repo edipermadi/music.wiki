@@ -8,7 +8,7 @@ C#
 
 ## Illustration
 
-![CSharpMinorSeventhSharpFifth](img/ChordCSharpMinorSeventhSharpFifth.png)
+![CSharpMinorSeventhSharpFifth](ChordCSharpMinorSeventhSharpFifth.png)
 
 ## Notes
 

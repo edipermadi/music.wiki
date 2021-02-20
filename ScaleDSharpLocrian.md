@@ -18,5 +18,5 @@ D#
 - D#
 ## Illustration
 
-![DSharpLocrian](img/ScaleDSharpLocrian.png)
+![DSharpLocrian](ScaleDSharpLocrian.png)
 

@@ -18,5 +18,5 @@ C
 - C
 ## Illustration
 
-![CNaturalLydian](img/ScaleCNaturalLydian.png)
+![CNaturalLydian](ScaleCNaturalLydian.png)
 

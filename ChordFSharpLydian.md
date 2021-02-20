@@ -8,7 +8,7 @@ F#
 
 ## Illustration
 
-![FSharpLydian](img/ChordFSharpLydian.png)
+![FSharpLydian](ChordFSharpLydian.png)
 
 ## Notes
 

@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatUltralocrian](img/ScaleBFlatUltralocrian.png)
+![BFlatUltralocrian](ScaleBFlatUltralocrian.png)
 

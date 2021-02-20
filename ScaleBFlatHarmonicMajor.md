@@ -18,5 +18,5 @@ Bb
 - Bb
 ## Illustration
 
-![BFlatHarmonicMajor](img/ScaleBFlatHarmonicMajor.png)
+![BFlatHarmonicMajor](ScaleBFlatHarmonicMajor.png)
 

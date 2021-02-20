@@ -18,5 +18,5 @@ G#
 - G#
 ## Illustration
 
-![GSharpLocrian](img/ScaleGSharpLocrian.png)
+![GSharpLocrian](ScaleGSharpLocrian.png)
 
