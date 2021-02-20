@@ -1,6 +1,6 @@
 # Scales
 
-[Documentation](README.md)
+[Documentation](music.md)
 
 ## Scale Indexes
 

@@ -1,6 +1,6 @@
 # Chords
 
-[Documentation](README.md)
+[Documentation](music.md)
 
 # Chords Index
 

@@ -1,3 +1,3 @@
 # Documentation
 
-[Music](music/README.md)
+[Music](music.md)
