@@ -8,7 +8,7 @@ Cbb
 
 ## Illustration
 
-![CDoubleFlatMajorSeventhDoubleSharpFifth](ChordCFlatMajorSeventhDoubleSharpFifth.png)
+![CDoubleFlatMajorSeventhDoubleSharpFifth](ChordCDoubleFlatMajorSeventhDoubleSharpFifth.png)
 
 ## Notes
 
