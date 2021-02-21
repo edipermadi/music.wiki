@@ -16,3 +16,6 @@ Bb
 | ThirdInversion | A,Bb,D,F# | ![BFlatAugmentedMajorSeventh](ChordBFlatAugmentedMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [BFlatDorianFlat5](ScaleBFlatDorianFlat5)
+- [BFlatLydianDiminished](ScaleBFlatLydianDiminished)
+- [BFlatLydianDominant](ScaleBFlatLydianDominant)

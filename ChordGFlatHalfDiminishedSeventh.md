@@ -16,3 +16,4 @@ Gb
 | ThirdInversion | Fb,Gb,Bbb,Dbb | ![GFlatHalfDiminishedSeventh](ChordGFlatHalfDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [GFlatUltralocrian](ScaleGFlatUltralocrian)

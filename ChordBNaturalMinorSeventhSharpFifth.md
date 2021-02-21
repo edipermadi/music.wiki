@@ -16,3 +16,7 @@ B
 | ThirdInversion | A,B,D,F## | ![BNaturalMinorSeventhSharpFifth](ChordBNaturalMinorSeventhSharpFifthThirdInversion.png) |
 ## Scales
 
+- [BNaturalMelodicMinor](ScaleBNaturalMelodicMinor)
+- [BNaturalIonian](ScaleBNaturalIonian)
+- [BNaturalLydianMinor](ScaleBNaturalLydianMinor)
+- [BNaturalLydian](ScaleBNaturalLydian)

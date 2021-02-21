@@ -15,6 +15,7 @@ C
 | SecondInversion | G,C,E | ![CNaturalMajor](ChordCNaturalMajorSecondInversion.png) |
 ## Scales
 
+- [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4)
 - [CNaturalPhrygianDominant](ScaleCNaturalPhrygianDominant)
 - [CNaturalMelodicMajor](ScaleCNaturalMelodicMajor)
 - [CNaturalMixolydianFlat2](ScaleCNaturalMixolydianFlat2)

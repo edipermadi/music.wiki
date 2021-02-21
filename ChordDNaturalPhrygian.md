@@ -15,3 +15,8 @@ D
 | SecondInversion | A,D,Eb | ![DNaturalPhrygian](ChordDNaturalPhrygianSecondInversion.png) |
 ## Scales
 
+- [DNaturalDorianFlat5](ScaleDNaturalDorianFlat5)
+- [DNaturalDorian](ScaleDNaturalDorian)
+- [DNaturalLydianDiminished](ScaleDNaturalLydianDiminished)
+- [DNaturalMelodicMinor](ScaleDNaturalMelodicMinor)
+- [DNaturalLydianMinor](ScaleDNaturalLydianMinor)

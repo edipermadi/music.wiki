@@ -15,3 +15,7 @@ Gb
 | SecondInversion | Db,Gb,Ab | ![GFlatSuspendedSecond](ChordGFlatSuspendedSecondSecondInversion.png) |
 ## Scales
 
+- [GFlatUltralocrian](ScaleGFlatUltralocrian)
+- [GFlatLocrianDoubleFlat7](ScaleGFlatLocrianDoubleFlat7)
+- [GFlatSuperLocrian](ScaleGFlatSuperLocrian)
+- [GFlatLocrian](ScaleGFlatLocrian)

@@ -15,3 +15,9 @@ D
 | SecondInversion | Bb,D,F | ![DNaturalMinorSharpFifth](ChordDNaturalMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [DNaturalMinorLocrian](ScaleDNaturalMinorLocrian)
+- [DNaturalAeolian](ScaleDNaturalAeolian)
+- [DNaturalMelodicMajor](ScaleDNaturalMelodicMajor)
+- [DNaturalDorianFlat5](ScaleDNaturalDorianFlat5)
+- [DNaturalDorian](ScaleDNaturalDorian)
+- [DNaturalMixolydian](ScaleDNaturalMixolydian)

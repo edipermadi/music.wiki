@@ -15,6 +15,7 @@ F
 | SecondInversion | C,F,A | ![FNaturalMajor](ChordFNaturalMajorSecondInversion.png) |
 ## Scales
 
+- [FNaturalLocrianDoubleFlat7](ScaleFNaturalLocrianDoubleFlat7)
 - [FNaturalLocrianSharp6](ScaleFNaturalLocrianSharp6)
 - [FNaturalDorianFlat5](ScaleFNaturalDorianFlat5)
 - [FNaturalDorianFlat2](ScaleFNaturalDorianFlat2)

@@ -24,3 +24,4 @@ F
 - [FNaturalMelodicMajor](ScaleFNaturalMelodicMajor)
 - [FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor)
 - [FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor)
+- [FNaturalIonianAugmented](ScaleFNaturalIonianAugmented)

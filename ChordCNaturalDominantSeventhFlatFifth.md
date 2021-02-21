@@ -16,3 +16,5 @@ C
 | ThirdInversion | Bb,C,E,Gb | ![CNaturalDominantSeventhFlatFifth](ChordCNaturalDominantSeventhFlatFifthThirdInversion.png) |
 ## Scales
 
+- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian)
+- [CNaturalLydianDominant](ScaleCNaturalLydianDominant)

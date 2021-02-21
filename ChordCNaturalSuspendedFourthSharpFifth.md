@@ -15,3 +15,13 @@ C
 | SecondInversion | G#,C,F | ![CNaturalSuspendedFourthSharpFifth](ChordCNaturalSuspendedFourthSharpFifthSecondInversion.png) |
 ## Scales
 
+- [CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7)
+- [CNaturalLocrian](ScaleCNaturalLocrian)
+- [CNaturalMinorLocrian](ScaleCNaturalMinorLocrian)
+- [CNaturalPhrygian](ScaleCNaturalPhrygian)
+- [CNaturalAeolian](ScaleCNaturalAeolian)
+- [CNaturalPhrygianDominant](ScaleCNaturalPhrygianDominant)
+- [CNaturalMelodicMajor](ScaleCNaturalMelodicMajor)
+- [CNaturalHarmonicMinor](ScaleCNaturalHarmonicMinor)
+- [CNaturalHarmonicMajor](ScaleCNaturalHarmonicMajor)
+- [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented)

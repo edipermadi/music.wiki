@@ -16,3 +16,9 @@ A
 | ThirdInversion | G,A,C,E | ![ANaturalMinorSeventh](ChordANaturalMinorSeventhThirdInversion.png) |
 ## Scales
 
+- [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2)
+- [ANaturalMixolydian](ScaleANaturalMixolydian)
+- [ANaturalLydianDominant](ScaleANaturalLydianDominant)
+- [ANaturalIonian](ScaleANaturalIonian)
+- [ANaturalLydian](ScaleANaturalLydian)
+- [ANaturalAeolianHarmonic](ScaleANaturalAeolianHarmonic)

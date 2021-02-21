@@ -15,3 +15,7 @@ F
 | SecondInversion | Cb,F,G | ![FNaturalSuspendedSecondFlatFifth](ChordFNaturalSuspendedSecondFlatFifthSecondInversion.png) |
 ## Scales
 
+- [FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor)
+- [FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor)
+- [FNaturalMelodicMinor](ScaleFNaturalMelodicMinor)
+- [FNaturalIonian](ScaleFNaturalIonian)

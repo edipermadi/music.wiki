@@ -15,3 +15,7 @@ F
 | SecondInversion | C#,F,G | ![FNaturalSuspendedSecondSharpFifth](ChordFNaturalSuspendedSecondSharpFifthSecondInversion.png) |
 ## Scales
 
+- [FNaturalPhrygian](ScaleFNaturalPhrygian)
+- [FNaturalPhrygianDominant](ScaleFNaturalPhrygianDominant)
+- [FNaturalDorianFlat2](ScaleFNaturalDorianFlat2)
+- [FNaturalMixolydianFlat2](ScaleFNaturalMixolydianFlat2)

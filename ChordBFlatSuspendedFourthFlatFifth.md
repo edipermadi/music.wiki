@@ -15,3 +15,5 @@ Bb
 | SecondInversion | Fb,Bb,Eb | ![BFlatSuspendedFourthFlatFifth](ChordBFlatSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 
+- [BFlatSuperLocrian](ScaleBFlatSuperLocrian)
+- [BFlatPhrygianFlat4](ScaleBFlatPhrygianFlat4)

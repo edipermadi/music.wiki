@@ -16,3 +16,5 @@ Ab
 | ThirdInversion | G,Ab,Db,E | ![AFlatMajorSeventhSuspendedFourthSharpFifth](ChordAFlatMajorSeventhSuspendedFourthSharpFifthThirdInversion.png) |
 ## Scales
 
+- [AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4)
+- [AFlatPhrygianDominant](ScaleAFlatPhrygianDominant)

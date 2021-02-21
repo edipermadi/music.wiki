@@ -15,3 +15,6 @@ Ab
 | SecondInversion | Eb,Ab,D | ![AFlatLydian](ChordAFlatLydianSecondInversion.png) |
 ## Scales
 
+- [AFlatMinorLocrian](ScaleAFlatMinorLocrian)
+- [AFlatAeolian](ScaleAFlatAeolian)
+- [AFlatHarmonicMinor](ScaleAFlatHarmonicMinor)

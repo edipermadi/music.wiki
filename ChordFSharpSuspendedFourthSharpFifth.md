@@ -15,3 +15,6 @@ F#
 | SecondInversion | C##,F#,B | ![FSharpSuspendedFourthSharpFifth](ChordFSharpSuspendedFourthSharpFifthSecondInversion.png) |
 ## Scales
 
+- [FSharpLydianMinor](ScaleFSharpLydianMinor)
+- [FSharpLydian](ScaleFSharpLydian)
+- [FSharpLydianAugmented](ScaleFSharpLydianAugmented)

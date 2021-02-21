@@ -15,3 +15,6 @@ Bb
 | SecondInversion | Fb,Bb,D | ![BFlatMajorFlatFifth](ChordBFlatMajorFlatFifthSecondInversion.png) |
 ## Scales
 
+- [BFlatMelodicMajor](ScaleBFlatMelodicMajor)
+- [BFlatMixolydian](ScaleBFlatMixolydian)
+- [BFlatLydianDominant](ScaleBFlatLydianDominant)

@@ -16,3 +16,7 @@ Eb
 | ThirdInversion | D,Eb,F,Bb | ![EFlatMajorSeventhSuspendedSecond](ChordEFlatMajorSeventhSuspendedSecondThirdInversion.png) |
 ## Scales
 
+- [EFlatMinorLocrian](ScaleEFlatMinorLocrian)
+- [EFlatAeolian](ScaleEFlatAeolian)
+- [EFlatDorianFlat5](ScaleEFlatDorianFlat5)
+- [EFlatDorian](ScaleEFlatDorian)

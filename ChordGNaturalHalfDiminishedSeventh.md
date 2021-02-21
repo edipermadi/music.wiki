@@ -16,3 +16,7 @@ G
 | ThirdInversion | F,G,Bb,Db | ![GNaturalHalfDiminishedSeventh](ChordGNaturalHalfDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [GNaturalPhrygian](ScaleGNaturalPhrygian)
+- [GNaturalPhrygianDominant](ScaleGNaturalPhrygianDominant)
+- [GNaturalDorianFlat2](ScaleGNaturalDorianFlat2)
+- [GNaturalMixolydianFlat2](ScaleGNaturalMixolydianFlat2)

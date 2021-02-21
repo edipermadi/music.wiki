@@ -16,3 +16,7 @@ A
 | ThirdInversion | Gb,A,B,E | ![ANaturalDominantSeventhSuspendedSecondFlatFifth](ChordANaturalDominantSeventhSuspendedSecondFlatFifthThirdInversion.png) |
 ## Scales
 
+- [ANaturalLydian](ScaleANaturalLydian)
+- [ANaturalAeolianHarmonic](ScaleANaturalAeolianHarmonic)
+- [ANaturalLydianAugmented](ScaleANaturalLydianAugmented)
+- [ANaturalLydianAugmented2](ScaleANaturalLydianAugmented2)

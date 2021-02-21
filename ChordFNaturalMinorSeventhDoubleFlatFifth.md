@@ -16,3 +16,7 @@ F
 | ThirdInversion | Eb,F,Ab,Bb | ![FNaturalMinorSeventhDoubleFlatFifth](ChordFNaturalMinorSeventhDoubleFlatFifthThirdInversion.png) |
 ## Scales
 
+- [FNaturalLocrian](ScaleFNaturalLocrian)
+- [FNaturalMinorLocrian](ScaleFNaturalMinorLocrian)
+- [FNaturalPhrygian](ScaleFNaturalPhrygian)
+- [FNaturalAeolian](ScaleFNaturalAeolian)

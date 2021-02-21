@@ -16,3 +16,4 @@ A
 | ThirdInversion | G,A,C#,Eb | ![ANaturalDominantSeventhFlatFifth](ChordANaturalDominantSeventhFlatFifthThirdInversion.png) |
 ## Scales
 
+- [ANaturalDorianFlat2](ScaleANaturalDorianFlat2)

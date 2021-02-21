@@ -15,3 +15,9 @@ D
 | SecondInversion | B,D,G | ![DNaturalSuspendedFourthDoubleSharpFifth](ChordDNaturalSuspendedFourthDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [DNaturalHarmonicMinor](ScaleDNaturalHarmonicMinor)
+- [DNaturalHarmonicMajor](ScaleDNaturalHarmonicMajor)
+- [DNaturalMelodicMinor](ScaleDNaturalMelodicMinor)
+- [DNaturalIonian](ScaleDNaturalIonian)
+- [DNaturalLydianMinor](ScaleDNaturalLydianMinor)
+- [DNaturalLydian](ScaleDNaturalLydian)

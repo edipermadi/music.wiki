@@ -15,3 +15,9 @@ G
 | SecondInversion | D#,G,A | ![GNaturalSuspendedSecondSharpFifth](ChordGNaturalSuspendedSecondSharpFifthSecondInversion.png) |
 ## Scales
 
+- [GNaturalDorianFlat2](ScaleGNaturalDorianFlat2)
+- [GNaturalDorian](ScaleGNaturalDorian)
+- [GNaturalLydianDiminished](ScaleGNaturalLydianDiminished)
+- [GNaturalMelodicMinor](ScaleGNaturalMelodicMinor)
+- [GNaturalLydianMinor](ScaleGNaturalLydianMinor)
+- [GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonic)

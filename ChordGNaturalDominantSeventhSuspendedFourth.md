@@ -16,3 +16,11 @@ G
 | ThirdInversion | F,G,C,D | ![GNaturalDominantSeventhSuspendedFourth](ChordGNaturalDominantSeventhSuspendedFourthThirdInversion.png) |
 ## Scales
 
+- [GNaturalAeolian](ScaleGNaturalAeolian)
+- [GNaturalMelodicMajor](ScaleGNaturalMelodicMajor)
+- [GNaturalDorian](ScaleGNaturalDorian)
+- [GNaturalMixolydian](ScaleGNaturalMixolydian)
+- [GNaturalHarmonicMinor](ScaleGNaturalHarmonicMinor)
+- [GNaturalHarmonicMajor](ScaleGNaturalHarmonicMajor)
+- [GNaturalMelodicMinor](ScaleGNaturalMelodicMinor)
+- [GNaturalIonian](ScaleGNaturalIonian)

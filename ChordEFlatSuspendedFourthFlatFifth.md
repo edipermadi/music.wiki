@@ -15,3 +15,5 @@ Eb
 | SecondInversion | Bbb,Eb,Ab | ![EFlatSuspendedFourthFlatFifth](ChordEFlatSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 
+- [EFlatUltralocrian](ScaleEFlatUltralocrian)
+- [EFlatLocrianDoubleFlat7](ScaleEFlatLocrianDoubleFlat7)

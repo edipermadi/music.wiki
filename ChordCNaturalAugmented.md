@@ -15,6 +15,12 @@ C
 | SecondInversion | G#,C,E | ![CNaturalAugmented](ChordCNaturalAugmentedSecondInversion.png) |
 ## Scales
 
+- [CNaturalUltralocrian](ScaleCNaturalUltralocrian)
+- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian)
+- [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4)
+- [CNaturalPhrygianDominant](ScaleCNaturalPhrygianDominant)
+- [CNaturalMelodicMajor](ScaleCNaturalMelodicMajor)
+- [CNaturalHarmonicMajor](ScaleCNaturalHarmonicMajor)
 - [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented)
 - [CNaturalLydianAugmented](ScaleCNaturalLydianAugmented)
 - [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2)

@@ -15,3 +15,12 @@ A
 | SecondInversion | F,A,C | ![ANaturalMinorSharpFifth](ChordANaturalMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [ANaturalLocrianSharp6](ScaleANaturalLocrianSharp6)
+- [ANaturalDorianFlat5](ScaleANaturalDorianFlat5)
+- [ANaturalDorianFlat2](ScaleANaturalDorianFlat2)
+- [ANaturalDorian](ScaleANaturalDorian)
+- [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2)
+- [ANaturalMixolydian](ScaleANaturalMixolydian)
+- [ANaturalMelodicMinor](ScaleANaturalMelodicMinor)
+- [ANaturalIonian](ScaleANaturalIonian)
+- [ANaturalIonianAugmented](ScaleANaturalIonianAugmented)

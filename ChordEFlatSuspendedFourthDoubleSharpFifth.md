@@ -15,3 +15,12 @@ Eb
 | SecondInversion | C,Eb,Ab | ![EFlatSuspendedFourthDoubleSharpFifth](ChordEFlatSuspendedFourthDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [EFlatUltralocrian](ScaleEFlatUltralocrian)
+- [EFlatLocrianDoubleFlat7](ScaleEFlatLocrianDoubleFlat7)
+- [EFlatSuperLocrian](ScaleEFlatSuperLocrian)
+- [EFlatLocrian](ScaleEFlatLocrian)
+- [EFlatMinorLocrian](ScaleEFlatMinorLocrian)
+- [EFlatPhrygianFlat4](ScaleEFlatPhrygianFlat4)
+- [EFlatPhrygian](ScaleEFlatPhrygian)
+- [EFlatAeolian](ScaleEFlatAeolian)
+- [EFlatHarmonicMinor](ScaleEFlatHarmonicMinor)

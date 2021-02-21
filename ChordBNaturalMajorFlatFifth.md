@@ -15,3 +15,5 @@ B
 | SecondInversion | F,B,D# | ![BNaturalMajorFlatFifth](ChordBNaturalMajorFlatFifthSecondInversion.png) |
 ## Scales
 
+- [BNaturalHarmonicMinor](ScaleBNaturalHarmonicMinor)
+- [BNaturalMelodicMinor](ScaleBNaturalMelodicMinor)

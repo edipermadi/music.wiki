@@ -15,3 +15,12 @@ E
 | SecondInversion | B#,E,A | ![ENaturalSuspendedFourthSharpFifth](ChordENaturalSuspendedFourthSharpFifthSecondInversion.png) |
 ## Scales
 
+- [ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2)
+- [ENaturalMixolydian](ScaleENaturalMixolydian)
+- [ENaturalLydianDominant](ScaleENaturalLydianDominant)
+- [ENaturalIonian](ScaleENaturalIonian)
+- [ENaturalLydian](ScaleENaturalLydian)
+- [ENaturalAeolianHarmonic](ScaleENaturalAeolianHarmonic)
+- [ENaturalIonianAugmented](ScaleENaturalIonianAugmented)
+- [ENaturalLydianAugmented](ScaleENaturalLydianAugmented)
+- [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2)

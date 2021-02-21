@@ -15,3 +15,9 @@ B
 | SecondInversion | G,B,D | ![BNaturalMinorSharpFifth](ChordBNaturalMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [BNaturalHarmonicMinor](ScaleBNaturalHarmonicMinor)
+- [BNaturalHarmonicMajor](ScaleBNaturalHarmonicMajor)
+- [BNaturalMelodicMinor](ScaleBNaturalMelodicMinor)
+- [BNaturalIonian](ScaleBNaturalIonian)
+- [BNaturalLydianMinor](ScaleBNaturalLydianMinor)
+- [BNaturalLydian](ScaleBNaturalLydian)

@@ -15,3 +15,6 @@ G#
 | SecondInversion | D##,G#,B# | ![GSharpAugmented](ChordGSharpAugmentedSecondInversion.png) |
 ## Scales
 
+- [GSharpIonianAugmented](ScaleGSharpIonianAugmented)
+- [GSharpLydianAugmented](ScaleGSharpLydianAugmented)
+- [GSharpLydianAugmented2](ScaleGSharpLydianAugmented2)

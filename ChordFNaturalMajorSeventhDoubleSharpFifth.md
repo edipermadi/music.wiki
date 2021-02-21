@@ -16,3 +16,6 @@ F
 | ThirdInversion | E,F,A,D | ![FNaturalMajorSeventhDoubleSharpFifth](ChordFNaturalMajorSeventhDoubleSharpFifthThirdInversion.png) |
 ## Scales
 
+- [FNaturalMixolydian](ScaleFNaturalMixolydian)
+- [FNaturalIonian](ScaleFNaturalIonian)
+- [FNaturalIonianAugmented](ScaleFNaturalIonianAugmented)

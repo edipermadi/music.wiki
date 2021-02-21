@@ -16,3 +16,6 @@ E
 | ThirdInversion | D,E,G,Bb | ![ENaturalHalfDiminishedSeventh](ChordENaturalHalfDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [ENaturalMelodicMajor](ScaleENaturalMelodicMajor)
+- [ENaturalMixolydian](ScaleENaturalMixolydian)
+- [ENaturalLydianDominant](ScaleENaturalLydianDominant)

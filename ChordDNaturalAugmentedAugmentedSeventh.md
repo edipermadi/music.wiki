@@ -16,3 +16,7 @@ D
 | ThirdInversion | C##,D,F#,A# | ![DNaturalAugmentedAugmentedSeventh](ChordDNaturalAugmentedAugmentedSeventhThirdInversion.png) |
 ## Scales
 
+- [DNaturalMinorLocrian](ScaleDNaturalMinorLocrian)
+- [DNaturalDorianFlat5](ScaleDNaturalDorianFlat5)
+- [DNaturalLydianDiminished](ScaleDNaturalLydianDiminished)
+- [DNaturalLydianDominant](ScaleDNaturalLydianDominant)

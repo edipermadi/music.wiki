@@ -15,3 +15,5 @@ A
 | SecondInversion | Eb,A,C# | ![ANaturalMajorFlatFifth](ChordANaturalMajorFlatFifthSecondInversion.png) |
 ## Scales
 
+- [ANaturalLocrianSharp6](ScaleANaturalLocrianSharp6)
+- [ANaturalDorianFlat2](ScaleANaturalDorianFlat2)

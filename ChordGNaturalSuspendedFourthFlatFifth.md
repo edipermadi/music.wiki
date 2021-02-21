@@ -15,3 +15,8 @@ G
 | SecondInversion | Db,G,C | ![GNaturalSuspendedFourthFlatFifth](ChordGNaturalSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 
+- [GNaturalPhrygianFlat4](ScaleGNaturalPhrygianFlat4)
+- [GNaturalPhrygian](ScaleGNaturalPhrygian)
+- [GNaturalPhrygianDominant](ScaleGNaturalPhrygianDominant)
+- [GNaturalDorianFlat2](ScaleGNaturalDorianFlat2)
+- [GNaturalMixolydianFlat2](ScaleGNaturalMixolydianFlat2)

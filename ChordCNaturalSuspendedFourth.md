@@ -15,3 +15,15 @@ C
 | SecondInversion | G,C,F | ![CNaturalSuspendedFourth](ChordCNaturalSuspendedFourthSecondInversion.png) |
 ## Scales
 
+- [CNaturalPhrygian](ScaleCNaturalPhrygian)
+- [CNaturalAeolian](ScaleCNaturalAeolian)
+- [CNaturalPhrygianDominant](ScaleCNaturalPhrygianDominant)
+- [CNaturalMelodicMajor](ScaleCNaturalMelodicMajor)
+- [CNaturalDorianFlat2](ScaleCNaturalDorianFlat2)
+- [CNaturalDorian](ScaleCNaturalDorian)
+- [CNaturalMixolydianFlat2](ScaleCNaturalMixolydianFlat2)
+- [CNaturalMixolydian](ScaleCNaturalMixolydian)
+- [CNaturalHarmonicMinor](ScaleCNaturalHarmonicMinor)
+- [CNaturalHarmonicMajor](ScaleCNaturalHarmonicMajor)
+- [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor)
+- [CNaturalIonian](ScaleCNaturalIonian)

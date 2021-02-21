@@ -15,3 +15,11 @@ G
 | SecondInversion | D,G,A | ![GNaturalSuspendedSecond](ChordGNaturalSuspendedSecondSecondInversion.png) |
 ## Scales
 
+- [GNaturalDorian](ScaleGNaturalDorian)
+- [GNaturalMixolydian](ScaleGNaturalMixolydian)
+- [GNaturalLydianDiminished](ScaleGNaturalLydianDiminished)
+- [GNaturalLydianDominant](ScaleGNaturalLydianDominant)
+- [GNaturalMelodicMinor](ScaleGNaturalMelodicMinor)
+- [GNaturalIonian](ScaleGNaturalIonian)
+- [GNaturalLydianMinor](ScaleGNaturalLydianMinor)
+- [GNaturalLydian](ScaleGNaturalLydian)

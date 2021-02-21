@@ -15,3 +15,8 @@ B
 | SecondInversion | F,B,C | ![BNaturalLocrian](ChordBNaturalLocrianSecondInversion.png) |
 ## Scales
 
+- [BNaturalHarmonicMinor](ScaleBNaturalHarmonicMinor)
+- [BNaturalHarmonicMajor](ScaleBNaturalHarmonicMajor)
+- [BNaturalMelodicMinor](ScaleBNaturalMelodicMinor)
+- [BNaturalIonian](ScaleBNaturalIonian)
+- [BNaturalIonianAugmented](ScaleBNaturalIonianAugmented)

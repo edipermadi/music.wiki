@@ -15,3 +15,8 @@ C
 | SecondInversion | G,C,F# | ![CNaturalLydian](ChordCNaturalLydianSecondInversion.png) |
 ## Scales
 
+- [CNaturalLydianDiminished](ScaleCNaturalLydianDiminished)
+- [CNaturalLydianDominant](ScaleCNaturalLydianDominant)
+- [CNaturalLydianMinor](ScaleCNaturalLydianMinor)
+- [CNaturalLydian](ScaleCNaturalLydian)
+- [CNaturalAeolianHarmonic](ScaleCNaturalAeolianHarmonic)

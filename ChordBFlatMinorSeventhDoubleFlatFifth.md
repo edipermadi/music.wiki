@@ -16,3 +16,7 @@ Bb
 | ThirdInversion | Ab,Bb,Db,Eb | ![BFlatMinorSeventhDoubleFlatFifth](ChordBFlatMinorSeventhDoubleFlatFifthThirdInversion.png) |
 ## Scales
 
+- [BFlatSuperLocrian](ScaleBFlatSuperLocrian)
+- [BFlatLocrian](ScaleBFlatLocrian)
+- [BFlatPhrygianFlat4](ScaleBFlatPhrygianFlat4)
+- [BFlatPhrygian](ScaleBFlatPhrygian)

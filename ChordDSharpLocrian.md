@@ -15,3 +15,5 @@ D#
 | SecondInversion | A,D#,E | ![DSharpLocrian](ChordDSharpLocrianSecondInversion.png) |
 ## Scales
 
+- [DSharpAeolianHarmonic](ScaleDSharpAeolianHarmonic)
+- [DSharpLydianAugmented2](ScaleDSharpLydianAugmented2)

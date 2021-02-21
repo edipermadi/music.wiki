@@ -16,3 +16,9 @@ C
 | ThirdInversion | Bb,C,Eb,G# | ![CNaturalMinorSeventhSharpFifth](ChordCNaturalMinorSeventhSharpFifthThirdInversion.png) |
 ## Scales
 
+- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian)
+- [CNaturalLocrian](ScaleCNaturalLocrian)
+- [CNaturalMinorLocrian](ScaleCNaturalMinorLocrian)
+- [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4)
+- [CNaturalPhrygian](ScaleCNaturalPhrygian)
+- [CNaturalAeolian](ScaleCNaturalAeolian)

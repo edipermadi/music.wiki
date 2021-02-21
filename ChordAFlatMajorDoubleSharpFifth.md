@@ -15,3 +15,12 @@ Ab
 | SecondInversion | F,Ab,C | ![AFlatMajorDoubleSharpFifth](ChordAFlatMajorDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [AFlatLocrianDoubleFlat7](ScaleAFlatLocrianDoubleFlat7)
+- [AFlatLocrian](ScaleAFlatLocrian)
+- [AFlatMinorLocrian](ScaleAFlatMinorLocrian)
+- [AFlatPhrygian](ScaleAFlatPhrygian)
+- [AFlatAeolian](ScaleAFlatAeolian)
+- [AFlatPhrygianDominant](ScaleAFlatPhrygianDominant)
+- [AFlatMelodicMajor](ScaleAFlatMelodicMajor)
+- [AFlatHarmonicMinor](ScaleAFlatHarmonicMinor)
+- [AFlatHarmonicMajor](ScaleAFlatHarmonicMajor)

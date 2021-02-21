@@ -16,3 +16,9 @@ Bb
 | ThirdInversion | Ab,Bb,C,F | ![BFlatDominantSeventhSuspendedSecond](ChordBFlatDominantSeventhSuspendedSecondThirdInversion.png) |
 ## Scales
 
+- [BFlatLocrian](ScaleBFlatLocrian)
+- [BFlatMinorLocrian](ScaleBFlatMinorLocrian)
+- [BFlatPhrygian](ScaleBFlatPhrygian)
+- [BFlatAeolian](ScaleBFlatAeolian)
+- [BFlatPhrygianDominant](ScaleBFlatPhrygianDominant)
+- [BFlatMelodicMajor](ScaleBFlatMelodicMajor)

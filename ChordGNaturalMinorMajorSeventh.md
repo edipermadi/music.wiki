@@ -16,3 +16,5 @@ G
 | ThirdInversion | F#,G,Bb,D | ![GNaturalMinorMajorSeventh](ChordGNaturalMinorMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [GNaturalLydianDiminished](ScaleGNaturalLydianDiminished)
+- [GNaturalLydianDominant](ScaleGNaturalLydianDominant)

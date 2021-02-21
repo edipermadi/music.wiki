@@ -16,3 +16,9 @@ F
 | ThirdInversion | Eb,F,G,C | ![FNaturalDominantSeventhSuspendedSecond](ChordFNaturalDominantSeventhSuspendedSecondThirdInversion.png) |
 ## Scales
 
+- [FNaturalPhrygian](ScaleFNaturalPhrygian)
+- [FNaturalAeolian](ScaleFNaturalAeolian)
+- [FNaturalDorianFlat2](ScaleFNaturalDorianFlat2)
+- [FNaturalDorian](ScaleFNaturalDorian)
+- [FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor)
+- [FNaturalMelodicMinor](ScaleFNaturalMelodicMinor)

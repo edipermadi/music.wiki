@@ -16,3 +16,9 @@ D
 | ThirdInversion | C,D,F,A | ![DNaturalMinorSeventh](ChordDNaturalMinorSeventhThirdInversion.png) |
 ## Scales
 
+- [DNaturalDorianFlat5](ScaleDNaturalDorianFlat5)
+- [DNaturalDorian](ScaleDNaturalDorian)
+- [DNaturalMixolydian](ScaleDNaturalMixolydian)
+- [DNaturalMelodicMinor](ScaleDNaturalMelodicMinor)
+- [DNaturalIonian](ScaleDNaturalIonian)
+- [DNaturalIonianAugmented](ScaleDNaturalIonianAugmented)

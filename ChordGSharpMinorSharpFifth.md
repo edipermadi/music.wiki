@@ -15,3 +15,6 @@ G#
 | SecondInversion | E,G#,B | ![GSharpMinorSharpFifth](ChordGSharpMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [GSharpIonianAugmented](ScaleGSharpIonianAugmented)
+- [GSharpLydianAugmented](ScaleGSharpLydianAugmented)
+- [GSharpLydianAugmented2](ScaleGSharpLydianAugmented2)

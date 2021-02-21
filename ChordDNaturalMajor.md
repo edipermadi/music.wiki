@@ -15,6 +15,7 @@ D
 | SecondInversion | A,D,F# | ![DNaturalMajor](ChordDNaturalMajorSecondInversion.png) |
 ## Scales
 
+- [DNaturalDorianFlat5](ScaleDNaturalDorianFlat5)
 - [DNaturalLydianDiminished](ScaleDNaturalLydianDiminished)
 - [DNaturalLydianDominant](ScaleDNaturalLydianDominant)
 - [DNaturalLydianMinor](ScaleDNaturalLydianMinor)

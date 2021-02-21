@@ -15,3 +15,6 @@ F
 | SecondInversion | Cb,F,Ab | ![FNaturalDiminished](ChordFNaturalDiminishedSecondInversion.png) |
 ## Scales
 
+- [FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor)
+- [FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor)
+- [FNaturalIonianAugmented](ScaleFNaturalIonianAugmented)

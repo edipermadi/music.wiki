@@ -15,3 +15,6 @@ G
 | SecondInversion | Db,G,Ab | ![GNaturalLocrian](ChordGNaturalLocrianSecondInversion.png) |
 ## Scales
 
+- [GNaturalPhrygianFlat4](ScaleGNaturalPhrygianFlat4)
+- [GNaturalPhrygian](ScaleGNaturalPhrygian)
+- [GNaturalPhrygianDominant](ScaleGNaturalPhrygianDominant)

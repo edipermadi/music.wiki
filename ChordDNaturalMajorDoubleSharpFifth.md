@@ -15,3 +15,6 @@ D
 | SecondInversion | B,D,F# | ![DNaturalMajorDoubleSharpFifth](ChordDNaturalMajorDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [DNaturalLydianMinor](ScaleDNaturalLydianMinor)
+- [DNaturalLydian](ScaleDNaturalLydian)
+- [DNaturalLydianAugmented](ScaleDNaturalLydianAugmented)

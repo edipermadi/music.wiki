@@ -15,3 +15,7 @@ F
 | SecondInversion | C#,F,A | ![FNaturalAugmented](ChordFNaturalAugmentedSecondInversion.png) |
 ## Scales
 
+- [FNaturalLocrianDoubleFlat7](ScaleFNaturalLocrianDoubleFlat7)
+- [FNaturalLocrianSharp6](ScaleFNaturalLocrianSharp6)
+- [FNaturalDorianFlat2](ScaleFNaturalDorianFlat2)
+- [FNaturalMixolydianFlat2](ScaleFNaturalMixolydianFlat2)

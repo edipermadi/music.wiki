@@ -16,3 +16,5 @@ D#
 | ThirdInversion | C,D#,F#,A | ![DSharpFullDiminishedSeventh](ChordDSharpFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [DSharpAeolianHarmonic](ScaleDSharpAeolianHarmonic)
+- [DSharpLydianAugmented2](ScaleDSharpLydianAugmented2)

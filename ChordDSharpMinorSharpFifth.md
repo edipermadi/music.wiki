@@ -15,3 +15,5 @@ D#
 | SecondInversion | B,D#,F# | ![DSharpMinorSharpFifth](ChordDSharpMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [DSharpAeolianHarmonic](ScaleDSharpAeolianHarmonic)
+- [DSharpLydianAugmented2](ScaleDSharpLydianAugmented2)

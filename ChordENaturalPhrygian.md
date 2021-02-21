@@ -15,3 +15,6 @@ E
 | SecondInversion | B,E,F | ![ENaturalPhrygian](ChordENaturalPhrygianSecondInversion.png) |
 ## Scales
 
+- [ENaturalHarmonicMajor](ScaleENaturalHarmonicMajor)
+- [ENaturalIonian](ScaleENaturalIonian)
+- [ENaturalIonianAugmented](ScaleENaturalIonianAugmented)

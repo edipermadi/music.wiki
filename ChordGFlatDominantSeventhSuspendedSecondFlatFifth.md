@@ -16,3 +16,7 @@ Gb
 | ThirdInversion | Fbb,Gb,Ab,Db | ![GFlatDominantSeventhSuspendedSecondFlatFifth](ChordGFlatDominantSeventhSuspendedSecondFlatFifthThirdInversion.png) |
 ## Scales
 
+- [GFlatUltralocrian](ScaleGFlatUltralocrian)
+- [GFlatLocrianDoubleFlat7](ScaleGFlatLocrianDoubleFlat7)
+- [GFlatSuperLocrian](ScaleGFlatSuperLocrian)
+- [GFlatLocrian](ScaleGFlatLocrian)

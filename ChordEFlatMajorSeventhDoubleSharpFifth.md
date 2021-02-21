@@ -16,3 +16,9 @@ Eb
 | ThirdInversion | D,Eb,G,C | ![EFlatMajorSeventhDoubleSharpFifth](ChordEFlatMajorSeventhDoubleSharpFifthThirdInversion.png) |
 ## Scales
 
+- [EFlatAeolian](ScaleEFlatAeolian)
+- [EFlatDorian](ScaleEFlatDorian)
+- [EFlatLydianDiminished](ScaleEFlatLydianDiminished)
+- [EFlatHarmonicMinor](ScaleEFlatHarmonicMinor)
+- [EFlatMelodicMinor](ScaleEFlatMelodicMinor)
+- [EFlatLydianMinor](ScaleEFlatLydianMinor)

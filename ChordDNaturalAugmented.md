@@ -15,3 +15,7 @@ D
 | SecondInversion | A#,D,F# | ![DNaturalAugmented](ChordDNaturalAugmentedSecondInversion.png) |
 ## Scales
 
+- [DNaturalMinorLocrian](ScaleDNaturalMinorLocrian)
+- [DNaturalDorianFlat5](ScaleDNaturalDorianFlat5)
+- [DNaturalLydianDiminished](ScaleDNaturalLydianDiminished)
+- [DNaturalLydianDominant](ScaleDNaturalLydianDominant)

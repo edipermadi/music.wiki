@@ -15,3 +15,11 @@ D
 | SecondInversion | G,D,F | ![DNaturalMinorDoubleFlatFifth](ChordDNaturalMinorDoubleFlatFifthSecondInversion.png) |
 ## Scales
 
+- [DNaturalAeolian](ScaleDNaturalAeolian)
+- [DNaturalMelodicMajor](ScaleDNaturalMelodicMajor)
+- [DNaturalDorian](ScaleDNaturalDorian)
+- [DNaturalMixolydian](ScaleDNaturalMixolydian)
+- [DNaturalHarmonicMinor](ScaleDNaturalHarmonicMinor)
+- [DNaturalHarmonicMajor](ScaleDNaturalHarmonicMajor)
+- [DNaturalMelodicMinor](ScaleDNaturalMelodicMinor)
+- [DNaturalIonian](ScaleDNaturalIonian)

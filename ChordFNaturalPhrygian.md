@@ -15,3 +15,8 @@ F
 | SecondInversion | C,F,Gb | ![FNaturalPhrygian](ChordFNaturalPhrygianSecondInversion.png) |
 ## Scales
 
+- [FNaturalLocrianDoubleFlat7](ScaleFNaturalLocrianDoubleFlat7)
+- [FNaturalLocrian](ScaleFNaturalLocrian)
+- [FNaturalMinorLocrian](ScaleFNaturalMinorLocrian)
+- [FNaturalLocrianSharp6](ScaleFNaturalLocrianSharp6)
+- [FNaturalDorianFlat5](ScaleFNaturalDorianFlat5)

@@ -16,3 +16,4 @@ B
 | ThirdInversion | A,B,D#,F | ![BNaturalDominantSeventhFlatFifth](ChordBNaturalDominantSeventhFlatFifthThirdInversion.png) |
 ## Scales
 
+- [BNaturalMelodicMinor](ScaleBNaturalMelodicMinor)

@@ -17,3 +17,5 @@ Bb
 
 - [BFlatSuperLocrian](ScaleBFlatSuperLocrian)
 - [BFlatPhrygianFlat4](ScaleBFlatPhrygianFlat4)
+- [BFlatPhrygianDominant](ScaleBFlatPhrygianDominant)
+- [BFlatMixolydianFlat2](ScaleBFlatMixolydianFlat2)

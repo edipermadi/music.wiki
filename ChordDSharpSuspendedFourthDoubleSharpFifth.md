@@ -15,3 +15,4 @@ D#
 | SecondInversion | B#,D#,G# | ![DSharpSuspendedFourthDoubleSharpFifth](ChordDSharpSuspendedFourthDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [DSharpLydianAugmented2](ScaleDSharpLydianAugmented2)

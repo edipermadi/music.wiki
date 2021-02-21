@@ -15,3 +15,6 @@ E
 | SecondInversion | Bb,E,A | ![ENaturalSuspendedFourthFlatFifth](ChordENaturalSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 
+- [ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2)
+- [ENaturalMixolydian](ScaleENaturalMixolydian)
+- [ENaturalLydianDominant](ScaleENaturalLydianDominant)

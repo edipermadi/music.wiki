@@ -24,3 +24,4 @@ C
 - [CNaturalHarmonicMinor](ScaleCNaturalHarmonicMinor)
 - [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor)
 - [CNaturalLydianMinor](ScaleCNaturalLydianMinor)
+- [CNaturalAeolianHarmonic](ScaleCNaturalAeolianHarmonic)

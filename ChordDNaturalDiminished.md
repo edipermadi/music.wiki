@@ -20,3 +20,4 @@ D
 - [DNaturalMelodicMajor](ScaleDNaturalMelodicMajor)
 - [DNaturalHarmonicMinor](ScaleDNaturalHarmonicMinor)
 - [DNaturalHarmonicMajor](ScaleDNaturalHarmonicMajor)
+- [DNaturalIonianAugmented](ScaleDNaturalIonianAugmented)

@@ -20,3 +20,4 @@ Eb
 - [EFlatMinorLocrian](ScaleEFlatMinorLocrian)
 - [EFlatLocrianSharp6](ScaleEFlatLocrianSharp6)
 - [EFlatDorianFlat5](ScaleEFlatDorianFlat5)
+- [EFlatLydianDiminished](ScaleEFlatLydianDiminished)

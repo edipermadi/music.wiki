@@ -15,3 +15,6 @@ D
 | SecondInversion | A#,D,E | ![DNaturalSuspendedSecondSharpFifth](ChordDNaturalSuspendedSecondSharpFifthSecondInversion.png) |
 ## Scales
 
+- [DNaturalMelodicMajor](ScaleDNaturalMelodicMajor)
+- [DNaturalMixolydian](ScaleDNaturalMixolydian)
+- [DNaturalLydianDominant](ScaleDNaturalLydianDominant)

@@ -16,3 +16,7 @@ G
 | ThirdInversion | F,G,A,D | ![GNaturalDominantSeventhSuspendedSecond](ChordGNaturalDominantSeventhSuspendedSecondThirdInversion.png) |
 ## Scales
 
+- [GNaturalDorian](ScaleGNaturalDorian)
+- [GNaturalMixolydian](ScaleGNaturalMixolydian)
+- [GNaturalMelodicMinor](ScaleGNaturalMelodicMinor)
+- [GNaturalIonian](ScaleGNaturalIonian)

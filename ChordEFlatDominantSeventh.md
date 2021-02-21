@@ -16,3 +16,6 @@ Eb
 | ThirdInversion | Db,Eb,G,Bb | ![EFlatDominantSeventh](ChordEFlatDominantSeventhThirdInversion.png) |
 ## Scales
 
+- [EFlatPhrygianFlat4](ScaleEFlatPhrygianFlat4)
+- [EFlatPhrygian](ScaleEFlatPhrygian)
+- [EFlatDorianFlat2](ScaleEFlatDorianFlat2)

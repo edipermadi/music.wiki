@@ -15,3 +15,9 @@ F
 | SecondInversion | Bb,F,Ab | ![FNaturalMinorDoubleFlatFifth](ChordFNaturalMinorDoubleFlatFifthSecondInversion.png) |
 ## Scales
 
+- [FNaturalLocrian](ScaleFNaturalLocrian)
+- [FNaturalMinorLocrian](ScaleFNaturalMinorLocrian)
+- [FNaturalPhrygian](ScaleFNaturalPhrygian)
+- [FNaturalAeolian](ScaleFNaturalAeolian)
+- [FNaturalPhrygianDominant](ScaleFNaturalPhrygianDominant)
+- [FNaturalMelodicMajor](ScaleFNaturalMelodicMajor)

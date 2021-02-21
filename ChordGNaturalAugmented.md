@@ -15,4 +15,7 @@ G
 | SecondInversion | D#,G,B | ![GNaturalAugmented](ChordGNaturalAugmentedSecondInversion.png) |
 ## Scales
 
+- [GNaturalHarmonicMinor](ScaleGNaturalHarmonicMinor)
+- [GNaturalMelodicMinor](ScaleGNaturalMelodicMinor)
+- [GNaturalLydianMinor](ScaleGNaturalLydianMinor)
 - [GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonic)

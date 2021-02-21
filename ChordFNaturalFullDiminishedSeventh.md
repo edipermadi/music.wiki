@@ -16,3 +16,6 @@ F
 | ThirdInversion | Ebb,F,Ab,Cb | ![FNaturalFullDiminishedSeventh](ChordFNaturalFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor)
+- [FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor)
+- [FNaturalIonianAugmented](ScaleFNaturalIonianAugmented)

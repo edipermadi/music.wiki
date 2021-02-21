@@ -15,3 +15,5 @@ Eb
 | SecondInversion | B,Eb,F | ![EFlatSuspendedSecondSharpFifth](ChordEFlatSuspendedSecondSharpFifthSecondInversion.png) |
 ## Scales
 
+- [EFlatHarmonicMinor](ScaleEFlatHarmonicMinor)
+- [EFlatMelodicMinor](ScaleEFlatMelodicMinor)

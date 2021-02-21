@@ -16,3 +16,7 @@ Db
 | ThirdInversion | C,Db,Gb,Ab | ![DFlatMajorSeventhSuspendedFourth](ChordDFlatMajorSeventhSuspendedFourthThirdInversion.png) |
 ## Scales
 
+- [DFlatUltralocrian](ScaleDFlatUltralocrian)
+- [DFlatLocrianDoubleFlat7](ScaleDFlatLocrianDoubleFlat7)
+- [DFlatSuperLocrian](ScaleDFlatSuperLocrian)
+- [DFlatLocrian](ScaleDFlatLocrian)

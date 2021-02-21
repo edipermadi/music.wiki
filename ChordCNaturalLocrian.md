@@ -15,3 +15,8 @@ C
 | SecondInversion | Gb,C,Db | ![CNaturalLocrian](ChordCNaturalLocrianSecondInversion.png) |
 ## Scales
 
+- [CNaturalUltralocrian](ScaleCNaturalUltralocrian)
+- [CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7)
+- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian)
+- [CNaturalLocrian](ScaleCNaturalLocrian)
+- [CNaturalLocrianSharp6](ScaleCNaturalLocrianSharp6)

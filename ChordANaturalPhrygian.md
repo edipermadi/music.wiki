@@ -15,3 +15,6 @@ A
 | SecondInversion | E,A,Bb | ![ANaturalPhrygian](ChordANaturalPhrygianSecondInversion.png) |
 ## Scales
 
+- [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2)
+- [ANaturalMixolydian](ScaleANaturalMixolydian)
+- [ANaturalLydianDominant](ScaleANaturalLydianDominant)

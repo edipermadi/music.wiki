@@ -16,3 +16,7 @@ E
 | ThirdInversion | D,E,G,A | ![ENaturalMinorSeventhDoubleFlatFifth](ChordENaturalMinorSeventhDoubleFlatFifthThirdInversion.png) |
 ## Scales
 
+- [ENaturalMixolydian](ScaleENaturalMixolydian)
+- [ENaturalLydianDominant](ScaleENaturalLydianDominant)
+- [ENaturalIonian](ScaleENaturalIonian)
+- [ENaturalLydian](ScaleENaturalLydian)

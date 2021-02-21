@@ -15,3 +15,7 @@ E
 | SecondInversion | B,E,F# | ![ENaturalSuspendedSecond](ChordENaturalSuspendedSecondSecondInversion.png) |
 ## Scales
 
+- [ENaturalLydian](ScaleENaturalLydian)
+- [ENaturalAeolianHarmonic](ScaleENaturalAeolianHarmonic)
+- [ENaturalLydianAugmented](ScaleENaturalLydianAugmented)
+- [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2)

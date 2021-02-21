@@ -16,3 +16,4 @@ A
 | ThirdInversion | G#,A,D,E# | ![ANaturalMajorSeventhSuspendedFourthSharpFifth](ChordANaturalMajorSeventhSuspendedFourthSharpFifthThirdInversion.png) |
 ## Scales
 
+- [ANaturalIonianAugmented](ScaleANaturalIonianAugmented)

@@ -16,3 +16,4 @@ Ab
 | ThirdInversion | Gb,Ab,C,Ebb | ![AFlatDominantSeventhFlatFifth](ChordAFlatDominantSeventhFlatFifthThirdInversion.png) |
 ## Scales
 
+- [AFlatMinorLocrian](ScaleAFlatMinorLocrian)

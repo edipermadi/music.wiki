@@ -16,3 +16,7 @@ Ab
 | ThirdInversion | G,Ab,C,E | ![AFlatAugmentedMajorSeventh](ChordAFlatAugmentedMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4)
+- [AFlatPhrygianDominant](ScaleAFlatPhrygianDominant)
+- [AFlatMelodicMajor](ScaleAFlatMelodicMajor)
+- [AFlatHarmonicMajor](ScaleAFlatHarmonicMajor)

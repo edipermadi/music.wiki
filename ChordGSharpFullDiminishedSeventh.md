@@ -16,3 +16,4 @@ G#
 | ThirdInversion | F,G#,B,D | ![GSharpFullDiminishedSeventh](ChordGSharpFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [GSharpIonianAugmented](ScaleGSharpIonianAugmented)

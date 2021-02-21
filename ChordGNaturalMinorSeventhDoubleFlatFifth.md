@@ -16,3 +16,11 @@ G
 | ThirdInversion | F,G,Bb,C | ![GNaturalMinorSeventhDoubleFlatFifth](ChordGNaturalMinorSeventhDoubleFlatFifthThirdInversion.png) |
 ## Scales
 
+- [GNaturalPhrygian](ScaleGNaturalPhrygian)
+- [GNaturalAeolian](ScaleGNaturalAeolian)
+- [GNaturalPhrygianDominant](ScaleGNaturalPhrygianDominant)
+- [GNaturalMelodicMajor](ScaleGNaturalMelodicMajor)
+- [GNaturalDorianFlat2](ScaleGNaturalDorianFlat2)
+- [GNaturalDorian](ScaleGNaturalDorian)
+- [GNaturalMixolydianFlat2](ScaleGNaturalMixolydianFlat2)
+- [GNaturalMixolydian](ScaleGNaturalMixolydian)

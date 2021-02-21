@@ -16,3 +16,9 @@ A
 | ThirdInversion | G,A,C,Eb | ![ANaturalHalfDiminishedSeventh](ChordANaturalHalfDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [ANaturalDorianFlat2](ScaleANaturalDorianFlat2)
+- [ANaturalDorian](ScaleANaturalDorian)
+- [ANaturalLydianDiminished](ScaleANaturalLydianDiminished)
+- [ANaturalMelodicMinor](ScaleANaturalMelodicMinor)
+- [ANaturalLydianMinor](ScaleANaturalLydianMinor)
+- [ANaturalAeolianHarmonic](ScaleANaturalAeolianHarmonic)

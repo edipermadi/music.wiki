@@ -15,3 +15,10 @@ C
 | SecondInversion | Gb,C,E | ![CNaturalMajorFlatFifth](ChordCNaturalMajorFlatFifthSecondInversion.png) |
 ## Scales
 
+- [CNaturalUltralocrian](ScaleCNaturalUltralocrian)
+- [CNaturalSuperLocrian](ScaleCNaturalSuperLocrian)
+- [CNaturalLydianDominant](ScaleCNaturalLydianDominant)
+- [CNaturalLydian](ScaleCNaturalLydian)
+- [CNaturalAeolianHarmonic](ScaleCNaturalAeolianHarmonic)
+- [CNaturalLydianAugmented](ScaleCNaturalLydianAugmented)
+- [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2)

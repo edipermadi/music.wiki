@@ -15,3 +15,4 @@ Eb
 | SecondInversion | B,Eb,Ab | ![EFlatSuspendedFourthSharpFifth](ChordEFlatSuspendedFourthSharpFifthSecondInversion.png) |
 ## Scales
 
+- [EFlatHarmonicMinor](ScaleEFlatHarmonicMinor)

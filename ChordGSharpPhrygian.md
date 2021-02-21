@@ -15,3 +15,4 @@ G#
 | SecondInversion | D#,G#,A | ![GSharpPhrygian](ChordGSharpPhrygianSecondInversion.png) |
 ## Scales
 
+- [GSharpLydianAugmented2](ScaleGSharpLydianAugmented2)

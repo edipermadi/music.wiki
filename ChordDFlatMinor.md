@@ -18,3 +18,4 @@ Db
 - [DFlatUltralocrian](ScaleDFlatUltralocrian)
 - [DFlatSuperLocrian](ScaleDFlatSuperLocrian)
 - [DFlatPhrygianFlat4](ScaleDFlatPhrygianFlat4)
+- [DFlatPhrygianDominant](ScaleDFlatPhrygianDominant)

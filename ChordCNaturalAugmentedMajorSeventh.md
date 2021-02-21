@@ -16,3 +16,7 @@ C
 | ThirdInversion | B,C,E,G# | ![CNaturalAugmentedMajorSeventh](ChordCNaturalAugmentedMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [CNaturalHarmonicMajor](ScaleCNaturalHarmonicMajor)
+- [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented)
+- [CNaturalLydianAugmented](ScaleCNaturalLydianAugmented)
+- [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2)

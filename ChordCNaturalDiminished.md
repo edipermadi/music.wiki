@@ -22,3 +22,7 @@ C
 - [CNaturalMinorLocrian](ScaleCNaturalMinorLocrian)
 - [CNaturalLocrianSharp6](ScaleCNaturalLocrianSharp6)
 - [CNaturalDorianFlat5](ScaleCNaturalDorianFlat5)
+- [CNaturalLydianDiminished](ScaleCNaturalLydianDiminished)
+- [CNaturalLydianMinor](ScaleCNaturalLydianMinor)
+- [CNaturalAeolianHarmonic](ScaleCNaturalAeolianHarmonic)
+- [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2)

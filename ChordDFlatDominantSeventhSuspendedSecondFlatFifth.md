@@ -16,3 +16,7 @@ Db
 | ThirdInversion | Cbb,Db,Eb,Ab | ![DFlatDominantSeventhSuspendedSecondFlatFifth](ChordDFlatDominantSeventhSuspendedSecondFlatFifthThirdInversion.png) |
 ## Scales
 
+- [DFlatSuperLocrian](ScaleDFlatSuperLocrian)
+- [DFlatLocrian](ScaleDFlatLocrian)
+- [DFlatPhrygianFlat4](ScaleDFlatPhrygianFlat4)
+- [DFlatPhrygian](ScaleDFlatPhrygian)

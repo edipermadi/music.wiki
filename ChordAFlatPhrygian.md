@@ -15,3 +15,5 @@ Ab
 | SecondInversion | Eb,Ab,Bbb | ![AFlatPhrygian](ChordAFlatPhrygianSecondInversion.png) |
 ## Scales
 
+- [AFlatUltralocrian](ScaleAFlatUltralocrian)
+- [AFlatLocrianDoubleFlat7](ScaleAFlatLocrianDoubleFlat7)

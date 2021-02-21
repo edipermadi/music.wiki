@@ -17,3 +17,7 @@ Eb
 
 - [EFlatUltralocrian](ScaleEFlatUltralocrian)
 - [EFlatLocrianDoubleFlat7](ScaleEFlatLocrianDoubleFlat7)
+- [EFlatLocrianSharp6](ScaleEFlatLocrianSharp6)
+- [EFlatDorianFlat5](ScaleEFlatDorianFlat5)
+- [EFlatLydianDiminished](ScaleEFlatLydianDiminished)
+- [EFlatLydianMinor](ScaleEFlatLydianMinor)

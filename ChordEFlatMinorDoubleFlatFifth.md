@@ -15,3 +15,8 @@ Eb
 | SecondInversion | Ab,Eb,Gb | ![EFlatMinorDoubleFlatFifth](ChordEFlatMinorDoubleFlatFifthSecondInversion.png) |
 ## Scales
 
+- [EFlatUltralocrian](ScaleEFlatUltralocrian)
+- [EFlatLocrianDoubleFlat7](ScaleEFlatLocrianDoubleFlat7)
+- [EFlatSuperLocrian](ScaleEFlatSuperLocrian)
+- [EFlatLocrian](ScaleEFlatLocrian)
+- [EFlatMinorLocrian](ScaleEFlatMinorLocrian)

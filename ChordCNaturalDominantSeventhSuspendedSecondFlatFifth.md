@@ -16,3 +16,11 @@ C
 | ThirdInversion | Bbb,C,D,G | ![CNaturalDominantSeventhSuspendedSecondFlatFifth](ChordCNaturalDominantSeventhSuspendedSecondFlatFifthThirdInversion.png) |
 ## Scales
 
+- [CNaturalDorian](ScaleCNaturalDorian)
+- [CNaturalMixolydian](ScaleCNaturalMixolydian)
+- [CNaturalLydianDiminished](ScaleCNaturalLydianDiminished)
+- [CNaturalLydianDominant](ScaleCNaturalLydianDominant)
+- [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor)
+- [CNaturalIonian](ScaleCNaturalIonian)
+- [CNaturalLydianMinor](ScaleCNaturalLydianMinor)
+- [CNaturalLydian](ScaleCNaturalLydian)

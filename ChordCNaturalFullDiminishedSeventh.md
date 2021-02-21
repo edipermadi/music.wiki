@@ -16,3 +16,11 @@ C
 | ThirdInversion | Bbb,C,Eb,Gb | ![CNaturalFullDiminishedSeventh](ChordCNaturalFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [CNaturalUltralocrian](ScaleCNaturalUltralocrian)
+- [CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7)
+- [CNaturalLocrianSharp6](ScaleCNaturalLocrianSharp6)
+- [CNaturalDorianFlat5](ScaleCNaturalDorianFlat5)
+- [CNaturalLydianDiminished](ScaleCNaturalLydianDiminished)
+- [CNaturalLydianMinor](ScaleCNaturalLydianMinor)
+- [CNaturalAeolianHarmonic](ScaleCNaturalAeolianHarmonic)
+- [CNaturalLydianAugmented2](ScaleCNaturalLydianAugmented2)

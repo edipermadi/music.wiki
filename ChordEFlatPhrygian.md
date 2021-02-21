@@ -15,3 +15,5 @@ Eb
 | SecondInversion | Bb,Eb,Fb | ![EFlatPhrygian](ChordEFlatPhrygianSecondInversion.png) |
 ## Scales
 
+- [EFlatSuperLocrian](ScaleEFlatSuperLocrian)
+- [EFlatPhrygianFlat4](ScaleEFlatPhrygianFlat4)

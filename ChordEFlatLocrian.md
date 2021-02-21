@@ -15,3 +15,4 @@ Eb
 | SecondInversion | Bbb,Eb,Fb | ![EFlatLocrian](ChordEFlatLocrianSecondInversion.png) |
 ## Scales
 
+- [EFlatUltralocrian](ScaleEFlatUltralocrian)

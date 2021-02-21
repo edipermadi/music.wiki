@@ -15,3 +15,6 @@ Db
 | SecondInversion | Abb,Db,Fb | ![DFlatDiminished](ChordDFlatDiminishedSecondInversion.png) |
 ## Scales
 
+- [DFlatPhrygianFlat4](ScaleDFlatPhrygianFlat4)
+- [DFlatPhrygianDominant](ScaleDFlatPhrygianDominant)
+- [DFlatMixolydianFlat2](ScaleDFlatMixolydianFlat2)

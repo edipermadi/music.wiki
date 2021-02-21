@@ -16,3 +16,7 @@ F
 | ThirdInversion | E#,F,A,C# | ![FNaturalAugmentedAugmentedSeventh](ChordFNaturalAugmentedAugmentedSeventhThirdInversion.png) |
 ## Scales
 
+- [FNaturalLocrianDoubleFlat7](ScaleFNaturalLocrianDoubleFlat7)
+- [FNaturalLocrianSharp6](ScaleFNaturalLocrianSharp6)
+- [FNaturalDorianFlat2](ScaleFNaturalDorianFlat2)
+- [FNaturalMixolydianFlat2](ScaleFNaturalMixolydianFlat2)

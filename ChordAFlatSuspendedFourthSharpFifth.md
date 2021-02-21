@@ -15,3 +15,7 @@ Ab
 | SecondInversion | E,Ab,Db | ![AFlatSuspendedFourthSharpFifth](ChordAFlatSuspendedFourthSharpFifthSecondInversion.png) |
 ## Scales
 
+- [AFlatUltralocrian](ScaleAFlatUltralocrian)
+- [AFlatSuperLocrian](ScaleAFlatSuperLocrian)
+- [AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4)
+- [AFlatPhrygianDominant](ScaleAFlatPhrygianDominant)

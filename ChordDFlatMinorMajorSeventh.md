@@ -16,3 +16,7 @@ Db
 | ThirdInversion | C,Db,Fb,Ab | ![DFlatMinorMajorSeventh](ChordDFlatMinorMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [DFlatUltralocrian](ScaleDFlatUltralocrian)
+- [DFlatSuperLocrian](ScaleDFlatSuperLocrian)
+- [DFlatPhrygianFlat4](ScaleDFlatPhrygianFlat4)
+- [DFlatPhrygianDominant](ScaleDFlatPhrygianDominant)

@@ -16,3 +16,5 @@ Gb
 | ThirdInversion | F,Gb,Bbb,Db | ![GFlatMinorMajorSeventh](ChordGFlatMinorMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [GFlatLocrianDoubleFlat7](ScaleGFlatLocrianDoubleFlat7)
+- [GFlatLocrianSharp6](ScaleGFlatLocrianSharp6)

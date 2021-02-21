@@ -16,3 +16,4 @@ Bb
 | ThirdInversion | Ab,Bb,D,Fb | ![BFlatDominantSeventhFlatFifth](ChordBFlatDominantSeventhFlatFifthThirdInversion.png) |
 ## Scales
 
+- [BFlatMelodicMajor](ScaleBFlatMelodicMajor)

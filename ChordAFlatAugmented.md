@@ -15,6 +15,9 @@ Ab
 | SecondInversion | E,Ab,C | ![AFlatAugmented](ChordAFlatAugmentedSecondInversion.png) |
 ## Scales
 
+- [AFlatUltralocrian](ScaleAFlatUltralocrian)
+- [AFlatSuperLocrian](ScaleAFlatSuperLocrian)
+- [AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4)
 - [AFlatPhrygianDominant](ScaleAFlatPhrygianDominant)
 - [AFlatMelodicMajor](ScaleAFlatMelodicMajor)
 - [AFlatHarmonicMajor](ScaleAFlatHarmonicMajor)

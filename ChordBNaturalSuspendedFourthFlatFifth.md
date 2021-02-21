@@ -15,3 +15,6 @@ B
 | SecondInversion | F,B,E | ![BNaturalSuspendedFourthFlatFifth](ChordBNaturalSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 
+- [BNaturalHarmonicMajor](ScaleBNaturalHarmonicMajor)
+- [BNaturalIonian](ScaleBNaturalIonian)
+- [BNaturalIonianAugmented](ScaleBNaturalIonianAugmented)

@@ -15,6 +15,7 @@ E
 | SecondInversion | B,E,G# | ![ENaturalMajor](ChordENaturalMajorSecondInversion.png) |
 ## Scales
 
+- [ENaturalHarmonicMajor](ScaleENaturalHarmonicMajor)
 - [ENaturalIonianAugmented](ScaleENaturalIonianAugmented)
 - [ENaturalLydianAugmented](ScaleENaturalLydianAugmented)
 - [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2)

@@ -15,3 +15,4 @@ A
 | SecondInversion | F#,A,C# | ![ANaturalMajorDoubleSharpFifth](ChordANaturalMajorDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [ANaturalLocrianSharp6](ScaleANaturalLocrianSharp6)

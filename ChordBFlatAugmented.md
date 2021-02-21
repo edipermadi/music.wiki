@@ -15,5 +15,7 @@ Bb
 | SecondInversion | F#,Bb,D | ![BFlatAugmented](ChordBFlatAugmentedSecondInversion.png) |
 ## Scales
 
+- [BFlatMinorLocrian](ScaleBFlatMinorLocrian)
+- [BFlatDorianFlat5](ScaleBFlatDorianFlat5)
 - [BFlatLydianDiminished](ScaleBFlatLydianDiminished)
 - [BFlatLydianDominant](ScaleBFlatLydianDominant)

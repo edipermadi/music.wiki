@@ -16,3 +16,9 @@ C
 | ThirdInversion | Bb,C,E,G | ![CNaturalDominantSeventh](ChordCNaturalDominantSeventhThirdInversion.png) |
 ## Scales
 
+- [CNaturalPhrygianFlat4](ScaleCNaturalPhrygianFlat4)
+- [CNaturalPhrygianDominant](ScaleCNaturalPhrygianDominant)
+- [CNaturalMelodicMajor](ScaleCNaturalMelodicMajor)
+- [CNaturalMixolydianFlat2](ScaleCNaturalMixolydianFlat2)
+- [CNaturalMixolydian](ScaleCNaturalMixolydian)
+- [CNaturalLydianDominant](ScaleCNaturalLydianDominant)

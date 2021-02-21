@@ -15,3 +15,9 @@ G
 | SecondInversion | Eb,G,Bb | ![GNaturalMinorSharpFifth](ChordGNaturalMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [GNaturalPhrygianFlat4](ScaleGNaturalPhrygianFlat4)
+- [GNaturalPhrygian](ScaleGNaturalPhrygian)
+- [GNaturalAeolian](ScaleGNaturalAeolian)
+- [GNaturalDorianFlat2](ScaleGNaturalDorianFlat2)
+- [GNaturalDorian](ScaleGNaturalDorian)
+- [GNaturalLydianDiminished](ScaleGNaturalLydianDiminished)

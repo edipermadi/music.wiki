@@ -16,3 +16,7 @@ C
 | ThirdInversion | B,C,Eb,G | ![CNaturalMinorMajorSeventh](ChordCNaturalMinorMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [CNaturalHarmonicMinor](ScaleCNaturalHarmonicMinor)
+- [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor)
+- [CNaturalLydianMinor](ScaleCNaturalLydianMinor)
+- [CNaturalAeolianHarmonic](ScaleCNaturalAeolianHarmonic)

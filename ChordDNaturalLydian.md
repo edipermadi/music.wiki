@@ -15,3 +15,5 @@ D
 | SecondInversion | A,D,G# | ![DNaturalLydian](ChordDNaturalLydianSecondInversion.png) |
 ## Scales
 
+- [DNaturalIonianAugmented](ScaleDNaturalIonianAugmented)
+- [DNaturalLydianAugmented](ScaleDNaturalLydianAugmented)

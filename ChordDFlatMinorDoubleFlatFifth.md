@@ -15,3 +15,5 @@ Db
 | SecondInversion | Gb,Db,Fb | ![DFlatMinorDoubleFlatFifth](ChordDFlatMinorDoubleFlatFifthSecondInversion.png) |
 ## Scales
 
+- [DFlatUltralocrian](ScaleDFlatUltralocrian)
+- [DFlatSuperLocrian](ScaleDFlatSuperLocrian)

@@ -16,3 +16,5 @@ Ab
 | ThirdInversion | G,Ab,Cb,Ebb | ![AFlatDiminishedMajorSeventh](ChordAFlatDiminishedMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [AFlatHarmonicMinor](ScaleAFlatHarmonicMinor)
+- [AFlatHarmonicMajor](ScaleAFlatHarmonicMajor)

@@ -15,3 +15,5 @@ F#
 | SecondInversion | C,F#,A# | ![FSharpMajorFlatFifth](ChordFSharpMajorFlatFifthSecondInversion.png) |
 ## Scales
 
+- [FSharpLydianDiminished](ScaleFSharpLydianDiminished)
+- [FSharpLydianDominant](ScaleFSharpLydianDominant)

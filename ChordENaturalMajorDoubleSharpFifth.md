@@ -15,3 +15,4 @@ E
 | SecondInversion | C#,E,G# | ![ENaturalMajorDoubleSharpFifth](ChordENaturalMajorDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)

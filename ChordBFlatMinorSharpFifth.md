@@ -15,3 +15,6 @@ Bb
 | SecondInversion | Gb,Bb,Db | ![BFlatMinorSharpFifth](ChordBFlatMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [BFlatSuperLocrian](ScaleBFlatSuperLocrian)
+- [BFlatLocrian](ScaleBFlatLocrian)
+- [BFlatLocrianSharp6](ScaleBFlatLocrianSharp6)

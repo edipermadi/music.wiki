@@ -15,3 +15,8 @@ Ab
 | SecondInversion | Ebb,Ab,C | ![AFlatMajorFlatFifth](ChordAFlatMajorFlatFifthSecondInversion.png) |
 ## Scales
 
+- [AFlatMinorLocrian](ScaleAFlatMinorLocrian)
+- [AFlatAeolian](ScaleAFlatAeolian)
+- [AFlatMelodicMajor](ScaleAFlatMelodicMajor)
+- [AFlatHarmonicMinor](ScaleAFlatHarmonicMinor)
+- [AFlatHarmonicMajor](ScaleAFlatHarmonicMajor)

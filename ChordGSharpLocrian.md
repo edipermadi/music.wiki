@@ -15,3 +15,5 @@ G#
 | SecondInversion | D,G#,A | ![GSharpLocrian](ChordGSharpLocrianSecondInversion.png) |
 ## Scales
 
+- [GSharpIonianAugmented](ScaleGSharpIonianAugmented)
+- [GSharpLydianAugmented](ScaleGSharpLydianAugmented)

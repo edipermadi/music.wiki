@@ -15,3 +15,7 @@ Bb
 | SecondInversion | F,Bb,E | ![BFlatLydian](ChordBFlatLydianSecondInversion.png) |
 ## Scales
 
+- [BFlatPhrygianDominant](ScaleBFlatPhrygianDominant)
+- [BFlatMelodicMajor](ScaleBFlatMelodicMajor)
+- [BFlatMixolydianFlat2](ScaleBFlatMixolydianFlat2)
+- [BFlatMixolydian](ScaleBFlatMixolydian)

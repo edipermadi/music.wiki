@@ -15,3 +15,7 @@ A
 | SecondInversion | Eb,A,B | ![ANaturalSuspendedSecondFlatFifth](ChordANaturalSuspendedSecondFlatFifthSecondInversion.png) |
 ## Scales
 
+- [ANaturalMelodicMinor](ScaleANaturalMelodicMinor)
+- [ANaturalLydianMinor](ScaleANaturalLydianMinor)
+- [ANaturalAeolianHarmonic](ScaleANaturalAeolianHarmonic)
+- [ANaturalLydianAugmented2](ScaleANaturalLydianAugmented2)

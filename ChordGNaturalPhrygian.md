@@ -15,3 +15,7 @@ G
 | SecondInversion | D,G,Ab | ![GNaturalPhrygian](ChordGNaturalPhrygianSecondInversion.png) |
 ## Scales
 
+- [GNaturalAeolian](ScaleGNaturalAeolian)
+- [GNaturalMelodicMajor](ScaleGNaturalMelodicMajor)
+- [GNaturalHarmonicMinor](ScaleGNaturalHarmonicMinor)
+- [GNaturalHarmonicMajor](ScaleGNaturalHarmonicMajor)

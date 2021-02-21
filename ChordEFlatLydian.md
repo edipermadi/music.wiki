@@ -15,3 +15,8 @@ Eb
 | SecondInversion | Bb,Eb,A | ![EFlatLydian](ChordEFlatLydianSecondInversion.png) |
 ## Scales
 
+- [EFlatLocrianSharp6](ScaleEFlatLocrianSharp6)
+- [EFlatDorianFlat5](ScaleEFlatDorianFlat5)
+- [EFlatDorianFlat2](ScaleEFlatDorianFlat2)
+- [EFlatDorian](ScaleEFlatDorian)
+- [EFlatLydianDiminished](ScaleEFlatLydianDiminished)

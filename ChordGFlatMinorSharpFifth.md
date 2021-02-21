@@ -15,3 +15,4 @@ Gb
 | SecondInversion | Ebb,Gb,Bbb | ![GFlatMinorSharpFifth](ChordGFlatMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [GFlatDorianFlat5](ScaleGFlatDorianFlat5)

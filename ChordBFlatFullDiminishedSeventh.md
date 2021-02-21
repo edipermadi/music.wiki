@@ -16,3 +16,6 @@ Bb
 | ThirdInversion | Abb,Bb,Db,Fb | ![BFlatFullDiminishedSeventh](ChordBFlatFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [BFlatPhrygianFlat4](ScaleBFlatPhrygianFlat4)
+- [BFlatPhrygianDominant](ScaleBFlatPhrygianDominant)
+- [BFlatMixolydianFlat2](ScaleBFlatMixolydianFlat2)

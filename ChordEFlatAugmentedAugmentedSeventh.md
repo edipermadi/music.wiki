@@ -16,3 +16,6 @@ Eb
 | ThirdInversion | D#,Eb,G,B | ![EFlatAugmentedAugmentedSeventh](ChordEFlatAugmentedAugmentedSeventhThirdInversion.png) |
 ## Scales
 
+- [EFlatHarmonicMinor](ScaleEFlatHarmonicMinor)
+- [EFlatMelodicMinor](ScaleEFlatMelodicMinor)
+- [EFlatLydianMinor](ScaleEFlatLydianMinor)

@@ -16,3 +16,9 @@ E
 | ThirdInversion | D##,E,G#,B# | ![ENaturalAugmentedAugmentedSeventh](ChordENaturalAugmentedAugmentedSeventhThirdInversion.png) |
 ## Scales
 
+- [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)
+- [ENaturalMelodicMajor](ScaleENaturalMelodicMajor)
+- [ENaturalHarmonicMajor](ScaleENaturalHarmonicMajor)
+- [ENaturalIonianAugmented](ScaleENaturalIonianAugmented)
+- [ENaturalLydianAugmented](ScaleENaturalLydianAugmented)
+- [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2)

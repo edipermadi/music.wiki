@@ -15,3 +15,10 @@ Bb
 | SecondInversion | F#,Bb,C | ![BFlatSuspendedSecondSharpFifth](ChordBFlatSuspendedSecondSharpFifthSecondInversion.png) |
 ## Scales
 
+- [BFlatSuperLocrian](ScaleBFlatSuperLocrian)
+- [BFlatLocrian](ScaleBFlatLocrian)
+- [BFlatMinorLocrian](ScaleBFlatMinorLocrian)
+- [BFlatLocrianSharp6](ScaleBFlatLocrianSharp6)
+- [BFlatDorianFlat5](ScaleBFlatDorianFlat5)
+- [BFlatLydianDiminished](ScaleBFlatLydianDiminished)
+- [BFlatLydianDominant](ScaleBFlatLydianDominant)

@@ -15,3 +15,7 @@ E
 | SecondInversion | Bb,E,F | ![ENaturalLocrian](ChordENaturalLocrianSecondInversion.png) |
 ## Scales
 
+- [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)
+- [ENaturalMelodicMajor](ScaleENaturalMelodicMajor)
+- [ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2)
+- [ENaturalMixolydian](ScaleENaturalMixolydian)

@@ -16,3 +16,6 @@ Ab
 | ThirdInversion | Gb,Ab,Bb,Eb | ![AFlatDominantSeventhSuspendedSecond](ChordAFlatDominantSeventhSuspendedSecondThirdInversion.png) |
 ## Scales
 
+- [AFlatSuperLocrian](ScaleAFlatSuperLocrian)
+- [AFlatLocrian](ScaleAFlatLocrian)
+- [AFlatMinorLocrian](ScaleAFlatMinorLocrian)

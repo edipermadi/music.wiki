@@ -16,3 +16,7 @@ F
 | ThirdInversion | E,F,Ab,C | ![FNaturalMinorMajorSeventh](ChordFNaturalMinorMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [FNaturalPhrygianDominant](ScaleFNaturalPhrygianDominant)
+- [FNaturalMelodicMajor](ScaleFNaturalMelodicMajor)
+- [FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor)
+- [FNaturalIonianAugmented](ScaleFNaturalIonianAugmented)

@@ -15,3 +15,11 @@ F
 | SecondInversion | Bb,F,G | ![FNaturalSuspendedSecondDoubleFlatFifth](ChordFNaturalSuspendedSecondDoubleFlatFifthSecondInversion.png) |
 ## Scales
 
+- [FNaturalPhrygian](ScaleFNaturalPhrygian)
+- [FNaturalAeolian](ScaleFNaturalAeolian)
+- [FNaturalPhrygianDominant](ScaleFNaturalPhrygianDominant)
+- [FNaturalMelodicMajor](ScaleFNaturalMelodicMajor)
+- [FNaturalDorianFlat2](ScaleFNaturalDorianFlat2)
+- [FNaturalDorian](ScaleFNaturalDorian)
+- [FNaturalMixolydianFlat2](ScaleFNaturalMixolydianFlat2)
+- [FNaturalMixolydian](ScaleFNaturalMixolydian)

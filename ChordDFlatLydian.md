@@ -15,3 +15,6 @@ Db
 | SecondInversion | Ab,Db,G | ![DFlatLydian](ChordDFlatLydianSecondInversion.png) |
 ## Scales
 
+- [DFlatPhrygianFlat4](ScaleDFlatPhrygianFlat4)
+- [DFlatPhrygian](ScaleDFlatPhrygian)
+- [DFlatPhrygianDominant](ScaleDFlatPhrygianDominant)

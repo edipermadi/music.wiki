@@ -15,3 +15,4 @@ E
 | SecondInversion | C#,E,A | ![ENaturalSuspendedFourthDoubleSharpFifth](ChordENaturalSuspendedFourthDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2)

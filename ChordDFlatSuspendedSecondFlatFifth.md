@@ -15,3 +15,6 @@ Db
 | SecondInversion | Abb,Db,Eb | ![DFlatSuspendedSecondFlatFifth](ChordDFlatSuspendedSecondFlatFifthSecondInversion.png) |
 ## Scales
 
+- [DFlatPhrygianFlat4](ScaleDFlatPhrygianFlat4)
+- [DFlatPhrygian](ScaleDFlatPhrygian)
+- [DFlatDorianFlat2](ScaleDFlatDorianFlat2)

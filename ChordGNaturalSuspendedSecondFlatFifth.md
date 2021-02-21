@@ -15,3 +15,5 @@ G
 | SecondInversion | Db,G,A | ![GNaturalSuspendedSecondFlatFifth](ChordGNaturalSuspendedSecondFlatFifthSecondInversion.png) |
 ## Scales
 
+- [GNaturalDorianFlat2](ScaleGNaturalDorianFlat2)
+- [GNaturalMixolydianFlat2](ScaleGNaturalMixolydianFlat2)

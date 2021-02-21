@@ -15,3 +15,4 @@ Eb
 | SecondInversion | Cb,Eb,Gb | ![EFlatMinorSharpFifth](ChordEFlatMinorSharpFifthSecondInversion.png) |
 ## Scales
 
+- [EFlatLydianMinor](ScaleEFlatLydianMinor)

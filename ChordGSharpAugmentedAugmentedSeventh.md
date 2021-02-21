@@ -16,3 +16,6 @@ G#
 | ThirdInversion | F###,G#,B#,D## | ![GSharpAugmentedAugmentedSeventh](ChordGSharpAugmentedAugmentedSeventhThirdInversion.png) |
 ## Scales
 
+- [GSharpIonianAugmented](ScaleGSharpIonianAugmented)
+- [GSharpLydianAugmented](ScaleGSharpLydianAugmented)
+- [GSharpLydianAugmented2](ScaleGSharpLydianAugmented2)

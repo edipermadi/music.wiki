@@ -15,3 +15,8 @@ B
 | SecondInversion | F#,B,C | ![BNaturalPhrygian](ChordBNaturalPhrygianSecondInversion.png) |
 ## Scales
 
+- [BNaturalLydianMinor](ScaleBNaturalLydianMinor)
+- [BNaturalLydian](ScaleBNaturalLydian)
+- [BNaturalAeolianHarmonic](ScaleBNaturalAeolianHarmonic)
+- [BNaturalLydianAugmented](ScaleBNaturalLydianAugmented)
+- [BNaturalLydianAugmented2](ScaleBNaturalLydianAugmented2)

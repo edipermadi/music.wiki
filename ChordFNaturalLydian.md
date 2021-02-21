@@ -15,3 +15,8 @@ F
 | SecondInversion | C,F,B | ![FNaturalLydian](ChordFNaturalLydianSecondInversion.png) |
 ## Scales
 
+- [FNaturalHarmonicMinor](ScaleFNaturalHarmonicMinor)
+- [FNaturalHarmonicMajor](ScaleFNaturalHarmonicMajor)
+- [FNaturalMelodicMinor](ScaleFNaturalMelodicMinor)
+- [FNaturalIonian](ScaleFNaturalIonian)
+- [FNaturalIonianAugmented](ScaleFNaturalIonianAugmented)

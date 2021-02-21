@@ -15,3 +15,6 @@ D
 | SecondInversion | Ab,D,Eb | ![DNaturalLocrian](ChordDNaturalLocrianSecondInversion.png) |
 ## Scales
 
+- [DNaturalMinorLocrian](ScaleDNaturalMinorLocrian)
+- [DNaturalAeolian](ScaleDNaturalAeolian)
+- [DNaturalHarmonicMinor](ScaleDNaturalHarmonicMinor)

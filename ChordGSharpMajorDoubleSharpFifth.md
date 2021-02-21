@@ -15,3 +15,4 @@ G#
 | SecondInversion | E#,G#,B# | ![GSharpMajorDoubleSharpFifth](ChordGSharpMajorDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [GSharpIonianAugmented](ScaleGSharpIonianAugmented)

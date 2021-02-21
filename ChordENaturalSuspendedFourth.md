@@ -15,3 +15,9 @@ E
 | SecondInversion | B,E,A | ![ENaturalSuspendedFourth](ChordENaturalSuspendedFourthSecondInversion.png) |
 ## Scales
 
+- [ENaturalIonian](ScaleENaturalIonian)
+- [ENaturalLydian](ScaleENaturalLydian)
+- [ENaturalAeolianHarmonic](ScaleENaturalAeolianHarmonic)
+- [ENaturalIonianAugmented](ScaleENaturalIonianAugmented)
+- [ENaturalLydianAugmented](ScaleENaturalLydianAugmented)
+- [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2)

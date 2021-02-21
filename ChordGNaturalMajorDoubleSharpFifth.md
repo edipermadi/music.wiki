@@ -15,3 +15,7 @@ G
 | SecondInversion | E,G,B | ![GNaturalMajorDoubleSharpFifth](ChordGNaturalMajorDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [GNaturalHarmonicMajor](ScaleGNaturalHarmonicMajor)
+- [GNaturalIonian](ScaleGNaturalIonian)
+- [GNaturalLydian](ScaleGNaturalLydian)
+- [GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonic)

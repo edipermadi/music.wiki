@@ -16,3 +16,5 @@ F#
 | ThirdInversion | E##,F#,A#,C## | ![FSharpAugmentedAugmentedSeventh](ChordFSharpAugmentedAugmentedSeventhThirdInversion.png) |
 ## Scales
 
+- [FSharpLydianDiminished](ScaleFSharpLydianDiminished)
+- [FSharpLydianDominant](ScaleFSharpLydianDominant)

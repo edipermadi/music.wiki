@@ -22,3 +22,5 @@ A
 - [ANaturalLydianDiminished](ScaleANaturalLydianDiminished)
 - [ANaturalMelodicMinor](ScaleANaturalMelodicMinor)
 - [ANaturalLydianMinor](ScaleANaturalLydianMinor)
+- [ANaturalAeolianHarmonic](ScaleANaturalAeolianHarmonic)
+- [ANaturalLydianAugmented2](ScaleANaturalLydianAugmented2)

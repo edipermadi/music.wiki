@@ -16,3 +16,5 @@ F
 | ThirdInversion | E,F,Bb,D | ![FNaturalMajorSeventhSuspendedFourthDoubleSharpFifth](ChordFNaturalMajorSeventhSuspendedFourthDoubleSharpFifthThirdInversion.png) |
 ## Scales
 
+- [FNaturalMelodicMajor](ScaleFNaturalMelodicMajor)
+- [FNaturalMixolydian](ScaleFNaturalMixolydian)

@@ -15,3 +15,5 @@ F#
 | SecondInversion | C##,F#,A# | ![FSharpAugmented](ChordFSharpAugmentedSecondInversion.png) |
 ## Scales
 
+- [FSharpLydianDiminished](ScaleFSharpLydianDiminished)
+- [FSharpLydianDominant](ScaleFSharpLydianDominant)

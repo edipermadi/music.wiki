@@ -16,3 +16,4 @@ A
 | ThirdInversion | G#,A,C,Eb | ![ANaturalDiminishedMajorSeventh](ChordANaturalDiminishedMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [ANaturalLydianAugmented2](ScaleANaturalLydianAugmented2)

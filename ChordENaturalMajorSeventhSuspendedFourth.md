@@ -16,3 +16,5 @@ E
 | ThirdInversion | D#,E,A,B | ![ENaturalMajorSeventhSuspendedFourth](ChordENaturalMajorSeventhSuspendedFourthThirdInversion.png) |
 ## Scales
 
+- [ENaturalAeolianHarmonic](ScaleENaturalAeolianHarmonic)
+- [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2)

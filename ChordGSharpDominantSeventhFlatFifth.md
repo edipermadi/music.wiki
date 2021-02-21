@@ -16,3 +16,4 @@ G#
 | ThirdInversion | F#,G#,B#,D | ![GSharpDominantSeventhFlatFifth](ChordGSharpDominantSeventhFlatFifthThirdInversion.png) |
 ## Scales
 
+- [GSharpLydianAugmented](ScaleGSharpLydianAugmented)

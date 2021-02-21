@@ -16,3 +16,7 @@ A
 | ThirdInversion | G,A,D,E | ![ANaturalDominantSeventhSuspendedFourth](ChordANaturalDominantSeventhSuspendedFourthThirdInversion.png) |
 ## Scales
 
+- [ANaturalMixolydian](ScaleANaturalMixolydian)
+- [ANaturalLydianDominant](ScaleANaturalLydianDominant)
+- [ANaturalIonian](ScaleANaturalIonian)
+- [ANaturalLydian](ScaleANaturalLydian)

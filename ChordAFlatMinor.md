@@ -15,3 +15,4 @@ Ab
 | SecondInversion | Eb,Ab,Cb | ![AFlatMinor](ChordAFlatMinorSecondInversion.png) |
 ## Scales
 
+- [AFlatHarmonicMinor](ScaleAFlatHarmonicMinor)

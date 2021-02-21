@@ -16,3 +16,6 @@ Ab
 | ThirdInversion | G,Ab,Bb,Eb | ![AFlatMajorSeventhSuspendedSecond](ChordAFlatMajorSeventhSuspendedSecondThirdInversion.png) |
 ## Scales
 
+- [AFlatPhrygianFlat4](ScaleAFlatPhrygianFlat4)
+- [AFlatPhrygian](ScaleAFlatPhrygian)
+- [AFlatAeolian](ScaleAFlatAeolian)

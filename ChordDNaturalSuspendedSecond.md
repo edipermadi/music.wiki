@@ -15,3 +15,9 @@ D
 | SecondInversion | A,D,E | ![DNaturalSuspendedSecond](ChordDNaturalSuspendedSecondSecondInversion.png) |
 ## Scales
 
+- [DNaturalMixolydian](ScaleDNaturalMixolydian)
+- [DNaturalLydianDominant](ScaleDNaturalLydianDominant)
+- [DNaturalIonian](ScaleDNaturalIonian)
+- [DNaturalLydian](ScaleDNaturalLydian)
+- [DNaturalIonianAugmented](ScaleDNaturalIonianAugmented)
+- [DNaturalLydianAugmented](ScaleDNaturalLydianAugmented)

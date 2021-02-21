@@ -17,3 +17,4 @@ Gb
 
 - [GFlatUltralocrian](ScaleGFlatUltralocrian)
 - [GFlatLocrianDoubleFlat7](ScaleGFlatLocrianDoubleFlat7)
+- [GFlatLocrianSharp6](ScaleGFlatLocrianSharp6)

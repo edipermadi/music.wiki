@@ -16,3 +16,5 @@ E
 | ThirdInversion | Db,E,G,Bb | ![ENaturalFullDiminishedSeventh](ChordENaturalFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)
+- [ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2)

@@ -16,3 +16,7 @@ G
 | ThirdInversion | F##,G,B,D# | ![GNaturalAugmentedAugmentedSeventh](ChordGNaturalAugmentedAugmentedSeventhThirdInversion.png) |
 ## Scales
 
+- [GNaturalHarmonicMinor](ScaleGNaturalHarmonicMinor)
+- [GNaturalMelodicMinor](ScaleGNaturalMelodicMinor)
+- [GNaturalLydianMinor](ScaleGNaturalLydianMinor)
+- [GNaturalAeolianHarmonic](ScaleGNaturalAeolianHarmonic)

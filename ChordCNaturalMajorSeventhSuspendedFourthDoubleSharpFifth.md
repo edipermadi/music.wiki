@@ -16,3 +16,6 @@ C
 | ThirdInversion | B,C,F,A | ![CNaturalMajorSeventhSuspendedFourthDoubleSharpFifth](ChordCNaturalMajorSeventhSuspendedFourthDoubleSharpFifthThirdInversion.png) |
 ## Scales
 
+- [CNaturalMelodicMinor](ScaleCNaturalMelodicMinor)
+- [CNaturalIonian](ScaleCNaturalIonian)
+- [CNaturalIonianAugmented](ScaleCNaturalIonianAugmented)

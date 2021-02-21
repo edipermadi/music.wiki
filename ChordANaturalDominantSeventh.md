@@ -16,3 +16,4 @@ A
 | ThirdInversion | G,A,C#,E | ![ANaturalDominantSeventh](ChordANaturalDominantSeventhThirdInversion.png) |
 ## Scales
 
+- [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2)

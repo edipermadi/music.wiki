@@ -16,3 +16,7 @@ Eb
 | ThirdInversion | Db,Eb,Gb,Ab | ![EFlatMinorSeventhDoubleFlatFifth](ChordEFlatMinorSeventhDoubleFlatFifthThirdInversion.png) |
 ## Scales
 
+- [EFlatUltralocrian](ScaleEFlatUltralocrian)
+- [EFlatLocrianDoubleFlat7](ScaleEFlatLocrianDoubleFlat7)
+- [EFlatSuperLocrian](ScaleEFlatSuperLocrian)
+- [EFlatLocrian](ScaleEFlatLocrian)

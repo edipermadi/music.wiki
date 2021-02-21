@@ -15,3 +15,8 @@ C
 | SecondInversion | Gb,C,F | ![CNaturalSuspendedFourthFlatFifth](ChordCNaturalSuspendedFourthFlatFifthSecondInversion.png) |
 ## Scales
 
+- [CNaturalLocrianDoubleFlat7](ScaleCNaturalLocrianDoubleFlat7)
+- [CNaturalLocrian](ScaleCNaturalLocrian)
+- [CNaturalMinorLocrian](ScaleCNaturalMinorLocrian)
+- [CNaturalLocrianSharp6](ScaleCNaturalLocrianSharp6)
+- [CNaturalDorianFlat5](ScaleCNaturalDorianFlat5)
