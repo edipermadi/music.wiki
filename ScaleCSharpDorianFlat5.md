@@ -32,6 +32,7 @@ C#
 | C# | [C#sus2b5](ChordCSharpSuspendedSecondFlatFifth) | ![C#sus2b5](ChordCSharpSuspendedSecondFlatFifthRootPosition.png) |
 | C# | [C#sus4b5](ChordCSharpSuspendedFourthFlatFifth) | ![C#sus4b5](ChordCSharpSuspendedFourthFlatFifthRootPosition.png) |
 | C# | [C#sus4##5](ChordCSharpSuspendedFourthDoubleSharpFifth) | ![C#sus4##5](ChordCSharpSuspendedFourthDoubleSharpFifthRootPosition.png) |
+| C# | [C#Q](ChordCSharpQuartal) | ![C#Q](ChordCSharpQuartalRootPosition.png) |
 | C# | [C#o7](ChordCSharpFullDiminishedSeventh) | ![C#o7](ChordCSharpFullDiminishedSeventhRootPosition.png) |
 | C# | [C#ø7](ChordCSharpHalfDiminishedSeventh) | ![C#ø7](ChordCSharpHalfDiminishedSeventhRootPosition.png) |
 | C# | [C#m7bb5](ChordCSharpMinorSeventhDoubleFlatFifth) | ![C#m7bb5](ChordCSharpMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -71,6 +72,7 @@ C#
 | F# | [F#sus4](ChordFSharpSuspendedFourth) | ![F#sus4](ChordFSharpSuspendedFourthRootPosition.png) |
 | F# | [F#sus4##5](ChordFSharpSuspendedFourthDoubleSharpFifth) | ![F#sus4##5](ChordFSharpSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | F# | [F#phryg](ChordFSharpPhrygian) | ![F#phryg](ChordFSharpPhrygianRootPosition.png) |
+| F# | [F#Q](ChordFSharpQuartal) | ![F#Q](ChordFSharpQuartalRootPosition.png) |
 | F# | [F#7sus4](ChordFSharpDominantSeventhSuspendedFourth) | ![F#7sus4](ChordFSharpDominantSeventhSuspendedFourthRootPosition.png) |
 | F# | [F#7](ChordFSharpDominantSeventh) | ![F#7](ChordFSharpDominantSeventhRootPosition.png) |
 ### G
@@ -111,6 +113,7 @@ C#
 | B | [Bsus2#5](ChordBNaturalSuspendedSecondSharpFifth) | ![Bsus2#5](ChordBNaturalSuspendedSecondSharpFifthRootPosition.png) |
 | B | [Bsus4](ChordBNaturalSuspendedFourth) | ![Bsus4](ChordBNaturalSuspendedFourthRootPosition.png) |
 | B | [Bsus4#5](ChordBNaturalSuspendedFourthSharpFifth) | ![Bsus4#5](ChordBNaturalSuspendedFourthSharpFifthRootPosition.png) |
+| B | [BQ+](ChordBNaturalTypeQuartalAugmented) | ![BQ+](ChordBNaturalTypeQuartalAugmentedRootPosition.png) |
 | B | [BM7(sus2)](ChordBNaturalMajorSeventhSuspendedSecond) | ![BM7(sus2)](ChordBNaturalMajorSeventhSuspendedSecondRootPosition.png) |
 | B | [BM7(sus4)](ChordBNaturalMajorSeventhSuspendedFourth) | ![BM7(sus4)](ChordBNaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | B | [BM7(sus4)#5](ChordBNaturalMajorSeventhSuspendedFourthSharpFifth) | ![BM7(sus4)#5](ChordBNaturalMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |

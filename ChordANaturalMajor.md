@@ -15,4 +15,5 @@ A
 | SecondInversion | E,A,C# | ![ANaturalMajor](ChordANaturalMajorSecondInversion.png) |
 ## Scales
 
+- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian)
 - [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2)

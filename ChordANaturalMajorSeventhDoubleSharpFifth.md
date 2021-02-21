@@ -16,3 +16,5 @@ A
 | ThirdInversion | G#,A,C#,F# | ![ANaturalMajorSeventhDoubleSharpFifth](ChordANaturalMajorSeventhDoubleSharpFifthThirdInversion.png) |
 ## Scales
 
+- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian)
+- [BDoubleFlatLocrianDoubleFlat7](ScaleBDoubleFlatLocrianDoubleFlat7)

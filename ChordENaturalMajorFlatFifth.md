@@ -15,5 +15,7 @@ E
 | SecondInversion | Bb,E,G# | ![ENaturalMajorFlatFifth](ChordENaturalMajorFlatFifthSecondInversion.png) |
 ## Scales
 
+- [FFlatSuperLocrian](ScaleFFlatSuperLocrian)
+- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4)
 - [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)
 - [ENaturalMelodicMajor](ScaleENaturalMelodicMajor)

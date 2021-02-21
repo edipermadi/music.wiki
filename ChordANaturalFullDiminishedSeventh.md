@@ -16,6 +16,8 @@ A
 | ThirdInversion | Gb,A,C,Eb | ![ANaturalFullDiminishedSeventh](ChordANaturalFullDiminishedSeventhThirdInversion.png) |
 ## Scales
 
+- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian)
+- [BDoubleFlatLocrianDoubleFlat7](ScaleBDoubleFlatLocrianDoubleFlat7)
 - [ANaturalLocrianSharp6](ScaleANaturalLocrianSharp6)
 - [ANaturalDorianFlat5](ScaleANaturalDorianFlat5)
 - [ANaturalLydianDiminished](ScaleANaturalLydianDiminished)

@@ -15,6 +15,8 @@ A
 | SecondInversion | Eb,A,C | ![ANaturalDiminished](ChordANaturalDiminishedSecondInversion.png) |
 ## Scales
 
+- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian)
+- [BDoubleFlatLocrianDoubleFlat7](ScaleBDoubleFlatLocrianDoubleFlat7)
 - [ANaturalLocrianSharp6](ScaleANaturalLocrianSharp6)
 - [ANaturalDorianFlat5](ScaleANaturalDorianFlat5)
 - [ANaturalDorianFlat2](ScaleANaturalDorianFlat2)

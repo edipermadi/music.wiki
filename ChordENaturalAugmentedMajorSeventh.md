@@ -16,4 +16,7 @@ E
 | ThirdInversion | D#,E,G#,B# | ![ENaturalAugmentedMajorSeventh](ChordENaturalAugmentedMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [FFlatUltralocrian](ScaleFFlatUltralocrian)
+- [FFlatSuperLocrian](ScaleFFlatSuperLocrian)
+- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4)
 - [ENaturalLydianAugmented2](ScaleENaturalLydianAugmented2)

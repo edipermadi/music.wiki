@@ -33,6 +33,7 @@ A
 | A | [Asus2#5](ChordANaturalSuspendedSecondSharpFifth) | ![Asus2#5](ChordANaturalSuspendedSecondSharpFifthRootPosition.png) |
 | A | [Asus4](ChordANaturalSuspendedFourth) | ![Asus4](ChordANaturalSuspendedFourthRootPosition.png) |
 | A | [Asus4#5](ChordANaturalSuspendedFourthSharpFifth) | ![Asus4#5](ChordANaturalSuspendedFourthSharpFifthRootPosition.png) |
+| A | [AQ+](ChordANaturalTypeQuartalAugmented) | ![AQ+](ChordANaturalTypeQuartalAugmentedRootPosition.png) |
 | A | [AM7(sus2)](ChordANaturalMajorSeventhSuspendedSecond) | ![AM7(sus2)](ChordANaturalMajorSeventhSuspendedSecondRootPosition.png) |
 | A | [AM7(sus4)](ChordANaturalMajorSeventhSuspendedFourth) | ![AM7(sus4)](ChordANaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | A | [AM7(sus4)#5](ChordANaturalMajorSeventhSuspendedFourthSharpFifth) | ![AM7(sus4)#5](ChordANaturalMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
@@ -49,6 +50,7 @@ A
 | B | [Bsus2b5](ChordBNaturalSuspendedSecondFlatFifth) | ![Bsus2b5](ChordBNaturalSuspendedSecondFlatFifthRootPosition.png) |
 | B | [Bsus4b5](ChordBNaturalSuspendedFourthFlatFifth) | ![Bsus4b5](ChordBNaturalSuspendedFourthFlatFifthRootPosition.png) |
 | B | [Bsus4##5](ChordBNaturalSuspendedFourthDoubleSharpFifth) | ![Bsus4##5](ChordBNaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
+| B | [BQ](ChordBNaturalQuartal) | ![BQ](ChordBNaturalQuartalRootPosition.png) |
 | B | [Bo7](ChordBNaturalFullDiminishedSeventh) | ![Bo7](ChordBNaturalFullDiminishedSeventhRootPosition.png) |
 | B | [Bø7](ChordBNaturalHalfDiminishedSeventh) | ![Bø7](ChordBNaturalHalfDiminishedSeventhRootPosition.png) |
 | B | [Bm7bb5](ChordBNaturalMinorSeventhDoubleFlatFifth) | ![Bm7bb5](ChordBNaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -88,6 +90,7 @@ A
 | E | [Esus4](ChordENaturalSuspendedFourth) | ![Esus4](ChordENaturalSuspendedFourthRootPosition.png) |
 | E | [Esus4##5](ChordENaturalSuspendedFourthDoubleSharpFifth) | ![Esus4##5](ChordENaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | E | [Ephryg](ChordENaturalPhrygian) | ![Ephryg](ChordENaturalPhrygianRootPosition.png) |
+| E | [EQ](ChordENaturalQuartal) | ![EQ](ChordENaturalQuartalRootPosition.png) |
 | E | [E7sus4](ChordENaturalDominantSeventhSuspendedFourth) | ![E7sus4](ChordENaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | E | [E7](ChordENaturalDominantSeventh) | ![E7](ChordENaturalDominantSeventhRootPosition.png) |
 ### F

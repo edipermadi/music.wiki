@@ -16,3 +16,4 @@ E
 | ThirdInversion | D#,E,G,Bb | ![ENaturalDiminishedMajorSeventh](ChordENaturalDiminishedMajorSeventhThirdInversion.png) |
 ## Scales
 
+- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4)

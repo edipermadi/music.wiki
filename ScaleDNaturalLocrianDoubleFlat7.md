@@ -45,6 +45,7 @@ D
 | Eb | [Ebsus2#5](ChordEFlatSuspendedSecondSharpFifth) | ![Ebsus2#5](ChordEFlatSuspendedSecondSharpFifthRootPosition.png) |
 | Eb | [Ebsus4](ChordEFlatSuspendedFourth) | ![Ebsus4](ChordEFlatSuspendedFourthRootPosition.png) |
 | Eb | [Ebsus4#5](ChordEFlatSuspendedFourthSharpFifth) | ![Ebsus4#5](ChordEFlatSuspendedFourthSharpFifthRootPosition.png) |
+| Eb | [EbQ+](ChordEFlatTypeQuartalAugmented) | ![EbQ+](ChordEFlatTypeQuartalAugmentedRootPosition.png) |
 | Eb | [EbM7(sus2)](ChordEFlatMajorSeventhSuspendedSecond) | ![EbM7(sus2)](ChordEFlatMajorSeventhSuspendedSecondRootPosition.png) |
 | Eb | [EbM7(sus4)](ChordEFlatMajorSeventhSuspendedFourth) | ![EbM7(sus4)](ChordEFlatMajorSeventhSuspendedFourthRootPosition.png) |
 | Eb | [EbM7(sus4)#5](ChordEFlatMajorSeventhSuspendedFourthSharpFifth) | ![EbM7(sus4)#5](ChordEFlatMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
@@ -61,6 +62,7 @@ D
 | F | [Fsus2b5](ChordFNaturalSuspendedSecondFlatFifth) | ![Fsus2b5](ChordFNaturalSuspendedSecondFlatFifthRootPosition.png) |
 | F | [Fsus4b5](ChordFNaturalSuspendedFourthFlatFifth) | ![Fsus4b5](ChordFNaturalSuspendedFourthFlatFifthRootPosition.png) |
 | F | [Fsus4##5](ChordFNaturalSuspendedFourthDoubleSharpFifth) | ![Fsus4##5](ChordFNaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
+| F | [FQ](ChordFNaturalQuartal) | ![FQ](ChordFNaturalQuartalRootPosition.png) |
 | F | [Fo7](ChordFNaturalFullDiminishedSeventh) | ![Fo7](ChordFNaturalFullDiminishedSeventhRootPosition.png) |
 | F | [Fø7](ChordFNaturalHalfDiminishedSeventh) | ![Fø7](ChordFNaturalHalfDiminishedSeventhRootPosition.png) |
 | F | [Fm7bb5](ChordFNaturalMinorSeventhDoubleFlatFifth) | ![Fm7bb5](ChordFNaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -100,20 +102,21 @@ D
 | Bb | [Bbsus4](ChordBFlatSuspendedFourth) | ![Bbsus4](ChordBFlatSuspendedFourthRootPosition.png) |
 | Bb | [Bbsus4##5](ChordBFlatSuspendedFourthDoubleSharpFifth) | ![Bbsus4##5](ChordBFlatSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | Bb | [Bbphryg](ChordBFlatPhrygian) | ![Bbphryg](ChordBFlatPhrygianRootPosition.png) |
+| Bb | [BbQ](ChordBFlatQuartal) | ![BbQ](ChordBFlatQuartalRootPosition.png) |
 | Bb | [Bb7sus4](ChordBFlatDominantSeventhSuspendedFourth) | ![Bb7sus4](ChordBFlatDominantSeventhSuspendedFourthRootPosition.png) |
 | Bb | [Bb7](ChordBFlatDominantSeventh) | ![Bb7](ChordBFlatDominantSeventhRootPosition.png) |
 ### Cb
 
 | Root | Name | Illustration |
 |------|------|--------------|
-| Cb | [Cbo](ChordCFlatDiminished) | ![Cbo](ChordCFlatDiminishedRootPosition.png) |
-| Cb | [Cbm#5](ChordCFlatMinorSharpFifth) | ![Cbm#5](ChordCFlatMinorSharpFifthRootPosition.png) |
-| Cb | [CbMb5](ChordCFlatMajorFlatFifth) | ![CbMb5](ChordCFlatMajorFlatFifthRootPosition.png) |
-| Cb | [CbM##5](ChordCFlatMajorDoubleSharpFifth) | ![CbM##5](ChordCFlatMajorDoubleSharpFifthRootPosition.png) |
-| Cb | [Cb+](ChordCFlatAugmented) | ![Cb+](ChordCFlatAugmentedRootPosition.png) |
-| Cb | [Cbo7](ChordCFlatFullDiminishedSeventh) | ![Cbo7](ChordCFlatFullDiminishedSeventhRootPosition.png) |
-| Cb | [CboM7](ChordCFlatDiminishedMajorSeventh) | ![CboM7](ChordCFlatDiminishedMajorSeventhRootPosition.png) |
-| Cb | [CbM7b5](ChordCFlatMajorSeventhFlatFifth) | ![CbM7b5](ChordCFlatMajorSeventhFlatFifthRootPosition.png) |
-| Cb | [CbM7##5](ChordCDoubleFlatMajorSeventhDoubleSharpFifth) | ![CbM7##5](ChordCDoubleFlatMajorSeventhDoubleSharpFifthRootPosition.png) |
-| Cb | [Cb+(M7)](ChordCFlatAugmentedMajorSeventh) | ![Cb+(M7)](ChordCFlatAugmentedMajorSeventhRootPosition.png) |
-| Cb | [Cb+7](ChordCFlatAugmentedAugmentedSeventh) | ![Cb+7](ChordCFlatAugmentedAugmentedSeventhRootPosition.png) |
+| Cb | [Bo](ChordBNaturalDiminished) | ![Bo](ChordBNaturalDiminishedRootPosition.png) |
+| Cb | [Bm#5](ChordBNaturalMinorSharpFifth) | ![Bm#5](ChordBNaturalMinorSharpFifthRootPosition.png) |
+| Cb | [BMb5](ChordBNaturalMajorFlatFifth) | ![BMb5](ChordBNaturalMajorFlatFifthRootPosition.png) |
+| Cb | [BM##5](ChordBNaturalMajorDoubleSharpFifth) | ![BM##5](ChordBNaturalMajorDoubleSharpFifthRootPosition.png) |
+| Cb | [B+](ChordBNaturalAugmented) | ![B+](ChordBNaturalAugmentedRootPosition.png) |
+| Cb | [Bo7](ChordBNaturalFullDiminishedSeventh) | ![Bo7](ChordBNaturalFullDiminishedSeventhRootPosition.png) |
+| Cb | [BoM7](ChordBNaturalDiminishedMajorSeventh) | ![BoM7](ChordBNaturalDiminishedMajorSeventhRootPosition.png) |
+| Cb | [BM7b5](ChordBNaturalMajorSeventhFlatFifth) | ![BM7b5](ChordBNaturalMajorSeventhFlatFifthRootPosition.png) |
+| Cb | [BM7##5](ChordBNaturalMajorSeventhDoubleSharpFifth) | ![BM7##5](ChordBNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
+| Cb | [B+(M7)](ChordBNaturalAugmentedMajorSeventh) | ![B+(M7)](ChordBNaturalAugmentedMajorSeventhRootPosition.png) |
+| Cb | [B+7](ChordBNaturalAugmentedAugmentedSeventh) | ![B+7](ChordBNaturalAugmentedAugmentedSeventhRootPosition.png) |

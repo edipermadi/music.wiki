@@ -15,6 +15,7 @@ E
 | SecondInversion | Bb,E,G | ![ENaturalDiminished](ChordENaturalDiminishedSecondInversion.png) |
 ## Scales
 
+- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4)
 - [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)
 - [ENaturalMelodicMajor](ScaleENaturalMelodicMajor)
 - [ENaturalMixolydianFlat2](ScaleENaturalMixolydianFlat2)

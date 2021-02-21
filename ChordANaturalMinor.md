@@ -15,6 +15,7 @@ A
 | SecondInversion | E,A,C | ![ANaturalMinor](ChordANaturalMinorSecondInversion.png) |
 ## Scales
 
+- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian)
 - [ANaturalMixolydianFlat2](ScaleANaturalMixolydianFlat2)
 - [ANaturalMixolydian](ScaleANaturalMixolydian)
 - [ANaturalLydianDominant](ScaleANaturalLydianDominant)

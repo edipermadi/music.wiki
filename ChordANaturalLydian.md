@@ -15,5 +15,6 @@ A
 | SecondInversion | E,A,D# | ![ANaturalLydian](ChordANaturalLydianSecondInversion.png) |
 ## Scales
 
+- [BDoubleFlatUltralocrian](ScaleBDoubleFlatUltralocrian)
 - [ANaturalAeolianHarmonic](ScaleANaturalAeolianHarmonic)
 - [ANaturalLydianAugmented2](ScaleANaturalLydianAugmented2)

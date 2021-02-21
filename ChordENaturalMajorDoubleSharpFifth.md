@@ -15,4 +15,7 @@ E
 | SecondInversion | C#,E,G# | ![ENaturalMajorDoubleSharpFifth](ChordENaturalMajorDoubleSharpFifthSecondInversion.png) |
 ## Scales
 
+- [FFlatUltralocrian](ScaleFFlatUltralocrian)
+- [FFlatSuperLocrian](ScaleFFlatSuperLocrian)
+- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4)
 - [ENaturalPhrygianDominant](ScaleENaturalPhrygianDominant)

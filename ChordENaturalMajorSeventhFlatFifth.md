@@ -16,3 +16,5 @@ E
 | ThirdInversion | D#,E,G#,Bb | ![ENaturalMajorSeventhFlatFifth](ChordENaturalMajorSeventhFlatFifthThirdInversion.png) |
 ## Scales
 
+- [FFlatSuperLocrian](ScaleFFlatSuperLocrian)
+- [FFlatPhrygianFlat4](ScaleFFlatPhrygianFlat4)
