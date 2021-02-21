@@ -54,6 +54,7 @@ Gb
 | Root | Name | Illustration |
 |------|------|--------------|
 | Bb | [BbM](ChordBFlatMajor) | ![BbM](ChordBFlatMajorRootPosition.png) |
+| Bb | [BbMadd4](ChordBFlatMajorAddFourth) | ![BbMadd4](ChordBFlatMajorAddFourthRootPosition.png) |
 | Bb | [Bb+](ChordBFlatAugmented) | ![Bb+](ChordBFlatAugmentedRootPosition.png) |
 | Bb | [Bbsus2bb5](ChordBFlatSuspendedSecondDoubleFlatFifth) | ![Bbsus2bb5](ChordBFlatSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Bb | [Bbsus2](ChordBFlatSuspendedSecond) | ![Bbsus2](ChordBFlatSuspendedSecondRootPosition.png) |
@@ -115,6 +116,7 @@ Gb
 |------|------|--------------|
 | F | [FM](ChordFNaturalMajor) | ![FM](ChordFNaturalMajorRootPosition.png) |
 | F | [FM##5](ChordFNaturalMajorDoubleSharpFifth) | ![FM##5](ChordFNaturalMajorDoubleSharpFifthRootPosition.png) |
+| F | [FMadd4](ChordFNaturalMajorAddFourth) | ![FMadd4](ChordFNaturalMajorAddFourthRootPosition.png) |
 | F | [Fsus4](ChordFNaturalSuspendedFourth) | ![Fsus4](ChordFNaturalSuspendedFourthRootPosition.png) |
 | F | [Fsus4##5](ChordFNaturalSuspendedFourthDoubleSharpFifth) | ![Fsus4##5](ChordFNaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | F | [Fphryg](ChordFNaturalPhrygian) | ![Fphryg](ChordFNaturalPhrygianRootPosition.png) |

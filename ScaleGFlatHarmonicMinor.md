@@ -87,6 +87,7 @@ Gb
 | Root | Name | Illustration |
 |------|------|--------------|
 | Db | [DbM](ChordDFlatMajor) | ![DbM](ChordDFlatMajorRootPosition.png) |
+| Db | [DbMadd4](ChordDFlatMajorAddFourth) | ![DbMadd4](ChordDFlatMajorAddFourthRootPosition.png) |
 | Db | [Db+](ChordDFlatAugmented) | ![Db+](ChordDFlatAugmentedRootPosition.png) |
 | Db | [Dbsus4](ChordDFlatSuspendedFourth) | ![Dbsus4](ChordDFlatSuspendedFourthRootPosition.png) |
 | Db | [Dbsus4#5](ChordDFlatSuspendedFourthSharpFifth) | ![Dbsus4#5](ChordDFlatSuspendedFourthSharpFifthRootPosition.png) |

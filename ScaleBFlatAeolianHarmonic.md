@@ -116,6 +116,7 @@ Bb
 | Root | Name | Illustration |
 |------|------|--------------|
 | A | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajorRootPosition.png) |
+| A | [AMadd4](ChordANaturalMajorAddFourth) | ![AMadd4](ChordANaturalMajorAddFourthRootPosition.png) |
 | A | [A+](ChordANaturalAugmented) | ![A+](ChordANaturalAugmentedRootPosition.png) |
 | A | [Asus4](ChordANaturalSuspendedFourth) | ![Asus4](ChordANaturalSuspendedFourthRootPosition.png) |
 | A | [Asus4#5](ChordANaturalSuspendedFourthSharpFifth) | ![Asus4#5](ChordANaturalSuspendedFourthSharpFifthRootPosition.png) |

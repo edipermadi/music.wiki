@@ -99,6 +99,7 @@ G#
 | Root | Name | Illustration |
 |------|------|--------------|
 | E | [EM](ChordENaturalMajor) | ![EM](ChordENaturalMajorRootPosition.png) |
+| E | [EMadd4](ChordENaturalMajorAddFourth) | ![EMadd4](ChordENaturalMajorAddFourthRootPosition.png) |
 | E | [E+](ChordENaturalAugmented) | ![E+](ChordENaturalAugmentedRootPosition.png) |
 | E | [Esus4](ChordENaturalSuspendedFourth) | ![Esus4](ChordENaturalSuspendedFourthRootPosition.png) |
 | E | [Esus4#5](ChordENaturalSuspendedFourthSharpFifth) | ![Esus4#5](ChordENaturalSuspendedFourthSharpFifthRootPosition.png) |

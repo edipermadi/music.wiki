@@ -112,6 +112,7 @@ F
 | Root | Name | Illustration |
 |------|------|--------------|
 | Eb | [EbM](ChordEFlatMajor) | ![EbM](ChordEFlatMajorRootPosition.png) |
+| Eb | [EbMadd4](ChordEFlatMajorAddFourth) | ![EbMadd4](ChordEFlatMajorAddFourthRootPosition.png) |
 | Eb | [Eb+](ChordEFlatAugmented) | ![Eb+](ChordEFlatAugmentedRootPosition.png) |
 | Eb | [Ebsus2bb5](ChordEFlatSuspendedSecondDoubleFlatFifth) | ![Ebsus2bb5](ChordEFlatSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Eb | [Ebsus2](ChordEFlatSuspendedSecond) | ![Ebsus2](ChordEFlatSuspendedSecondRootPosition.png) |

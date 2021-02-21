@@ -70,6 +70,7 @@ Gb
 | Root | Name | Illustration |
 |------|------|--------------|
 | Cb | [BM](ChordBNaturalMajor) | ![BM](ChordBNaturalMajorRootPosition.png) |
+| Cb | [BMadd4](ChordBNaturalMajorAddFourth) | ![BMadd4](ChordBNaturalMajorAddFourthRootPosition.png) |
 | Cb | [B+](ChordBNaturalAugmented) | ![B+](ChordBNaturalAugmentedRootPosition.png) |
 | Cb | [Bsus4](ChordBNaturalSuspendedFourth) | ![Bsus4](ChordBNaturalSuspendedFourthRootPosition.png) |
 | Cb | [Bsus4#5](ChordBNaturalSuspendedFourthSharpFifth) | ![Bsus4#5](ChordBNaturalSuspendedFourthSharpFifthRootPosition.png) |

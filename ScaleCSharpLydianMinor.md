@@ -43,6 +43,7 @@ C#
 |------|------|--------------|
 | D# | [D#M](ChordDSharpMajor) | ![D#M](ChordDSharpMajorRootPosition.png) |
 | D# | [D#M##5](ChordDSharpMajorDoubleSharpFifth) | ![D#M##5](ChordDSharpMajorDoubleSharpFifthRootPosition.png) |
+| D# | [D#Madd4](ChordDSharpMajorAddFourth) | ![D#Madd4](ChordDSharpMajorAddFourthRootPosition.png) |
 | D# | [D#sus4](ChordDSharpSuspendedFourth) | ![D#sus4](ChordDSharpSuspendedFourthRootPosition.png) |
 | D# | [D#sus4##5](ChordDSharpSuspendedFourthDoubleSharpFifth) | ![D#sus4##5](ChordDSharpSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | D# | [D#phryg](ChordDSharpPhrygian) | ![D#phryg](ChordDSharpPhrygianRootPosition.png) |
@@ -81,6 +82,7 @@ C#
 | Root | Name | Illustration |
 |------|------|--------------|
 | G# | [G#M](ChordGSharpMajor) | ![G#M](ChordGSharpMajorRootPosition.png) |
+| G# | [G#Madd4](ChordGSharpMajorAddFourth) | ![G#Madd4](ChordGSharpMajorAddFourthRootPosition.png) |
 | G# | [G#+](ChordGSharpAugmented) | ![G#+](ChordGSharpAugmentedRootPosition.png) |
 | G# | [G#sus2bb5](ChordGSharpSuspendedSecondDoubleFlatFifth) | ![G#sus2bb5](ChordGSharpSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | G# | [G#sus2](ChordGSharpSuspendedSecond) | ![G#sus2](ChordGSharpSuspendedSecondRootPosition.png) |

@@ -99,6 +99,7 @@ A
 | Root | Name | Illustration |
 |------|------|--------------|
 | F | [FM](ChordFNaturalMajor) | ![FM](ChordFNaturalMajorRootPosition.png) |
+| F | [FMadd4](ChordFNaturalMajorAddFourth) | ![FMadd4](ChordFNaturalMajorAddFourthRootPosition.png) |
 | F | [F+](ChordFNaturalAugmented) | ![F+](ChordFNaturalAugmentedRootPosition.png) |
 | F | [Fsus4](ChordFNaturalSuspendedFourth) | ![Fsus4](ChordFNaturalSuspendedFourthRootPosition.png) |
 | F | [Fsus4#5](ChordFNaturalSuspendedFourthSharpFifth) | ![Fsus4#5](ChordFNaturalSuspendedFourthSharpFifthRootPosition.png) |

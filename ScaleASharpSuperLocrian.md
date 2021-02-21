@@ -96,6 +96,7 @@ A#
 | Root | Name | Illustration |
 |------|------|--------------|
 | F# | [F#M](ChordFSharpMajor) | ![F#M](ChordFSharpMajorRootPosition.png) |
+| F# | [F#Madd4](ChordFSharpMajorAddFourth) | ![F#Madd4](ChordFSharpMajorAddFourthRootPosition.png) |
 | F# | [F#+](ChordFSharpAugmented) | ![F#+](ChordFSharpAugmentedRootPosition.png) |
 | F# | [F#sus2bb5](ChordFSharpSuspendedSecondDoubleFlatFifth) | ![F#sus2bb5](ChordFSharpSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | F# | [F#sus2](ChordFSharpSuspendedSecond) | ![F#sus2](ChordFSharpSuspendedSecondRootPosition.png) |

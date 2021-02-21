@@ -57,6 +57,7 @@ F#
 | Root | Name | Illustration |
 |------|------|--------------|
 | A# | [A#M](ChordASharpMajor) | ![A#M](ChordASharpMajorRootPosition.png) |
+| A# | [A#Madd4](ChordASharpMajorAddFourth) | ![A#Madd4](ChordASharpMajorAddFourthRootPosition.png) |
 | A# | [A#+](ChordASharpAugmented) | ![A#+](ChordASharpAugmentedRootPosition.png) |
 | A# | [A#sus4](ChordASharpSuspendedFourth) | ![A#sus4](ChordASharpSuspendedFourthRootPosition.png) |
 | A# | [A#sus4#5](ChordASharpSuspendedFourthSharpFifth) | ![A#sus4#5](ChordASharpSuspendedFourthSharpFifthRootPosition.png) |

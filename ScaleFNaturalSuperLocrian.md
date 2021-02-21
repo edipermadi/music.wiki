@@ -96,6 +96,7 @@ F
 | Root | Name | Illustration |
 |------|------|--------------|
 | Db | [DbM](ChordDFlatMajor) | ![DbM](ChordDFlatMajorRootPosition.png) |
+| Db | [DbMadd4](ChordDFlatMajorAddFourth) | ![DbMadd4](ChordDFlatMajorAddFourthRootPosition.png) |
 | Db | [Db+](ChordDFlatAugmented) | ![Db+](ChordDFlatAugmentedRootPosition.png) |
 | Db | [Dbsus2bb5](ChordDFlatSuspendedSecondDoubleFlatFifth) | ![Dbsus2bb5](ChordDFlatSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Db | [Dbsus2](ChordDFlatSuspendedSecond) | ![Dbsus2](ChordDFlatSuspendedSecondRootPosition.png) |

@@ -116,6 +116,7 @@ C
 | Root | Name | Illustration |
 |------|------|--------------|
 | B | [BM](ChordBNaturalMajor) | ![BM](ChordBNaturalMajorRootPosition.png) |
+| B | [BMadd4](ChordBNaturalMajorAddFourth) | ![BMadd4](ChordBNaturalMajorAddFourthRootPosition.png) |
 | B | [B+](ChordBNaturalAugmented) | ![B+](ChordBNaturalAugmentedRootPosition.png) |
 | B | [Bsus4](ChordBNaturalSuspendedFourth) | ![Bsus4](ChordBNaturalSuspendedFourthRootPosition.png) |
 | B | [Bsus4#5](ChordBNaturalSuspendedFourthSharpFifth) | ![Bsus4#5](ChordBNaturalSuspendedFourthSharpFifthRootPosition.png) |

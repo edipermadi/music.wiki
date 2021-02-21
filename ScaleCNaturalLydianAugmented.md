@@ -54,6 +54,7 @@ C
 | Root | Name | Illustration |
 |------|------|--------------|
 | E | [EM](ChordENaturalMajor) | ![EM](ChordENaturalMajorRootPosition.png) |
+| E | [EMadd4](ChordENaturalMajorAddFourth) | ![EMadd4](ChordENaturalMajorAddFourthRootPosition.png) |
 | E | [E+](ChordENaturalAugmented) | ![E+](ChordENaturalAugmentedRootPosition.png) |
 | E | [Esus2bb5](ChordENaturalSuspendedSecondDoubleFlatFifth) | ![Esus2bb5](ChordENaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | E | [Esus2](ChordENaturalSuspendedSecond) | ![Esus2](ChordENaturalSuspendedSecondRootPosition.png) |

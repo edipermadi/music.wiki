@@ -116,6 +116,7 @@ A
 | Root | Name | Illustration |
 |------|------|--------------|
 | G# | [G#M](ChordGSharpMajor) | ![G#M](ChordGSharpMajorRootPosition.png) |
+| G# | [G#Madd4](ChordGSharpMajorAddFourth) | ![G#Madd4](ChordGSharpMajorAddFourthRootPosition.png) |
 | G# | [G#+](ChordGSharpAugmented) | ![G#+](ChordGSharpAugmentedRootPosition.png) |
 | G# | [G#sus4](ChordGSharpSuspendedFourth) | ![G#sus4](ChordGSharpSuspendedFourthRootPosition.png) |
 | G# | [G#sus4#5](ChordGSharpSuspendedFourthSharpFifth) | ![G#sus4#5](ChordGSharpSuspendedFourthSharpFifthRootPosition.png) |

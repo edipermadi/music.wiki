@@ -99,6 +99,7 @@ Ab
 | Root | Name | Illustration |
 |------|------|--------------|
 | Fb | [EM](ChordENaturalMajor) | ![EM](ChordENaturalMajorRootPosition.png) |
+| Fb | [EMadd4](ChordENaturalMajorAddFourth) | ![EMadd4](ChordENaturalMajorAddFourthRootPosition.png) |
 | Fb | [E+](ChordENaturalAugmented) | ![E+](ChordENaturalAugmentedRootPosition.png) |
 | Fb | [Esus4](ChordENaturalSuspendedFourth) | ![Esus4](ChordENaturalSuspendedFourthRootPosition.png) |
 | Fb | [Esus4#5](ChordENaturalSuspendedFourthSharpFifth) | ![Esus4#5](ChordENaturalSuspendedFourthSharpFifthRootPosition.png) |

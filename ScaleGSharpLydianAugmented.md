@@ -54,6 +54,7 @@ G#
 | Root | Name | Illustration |
 |------|------|--------------|
 | B# | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajorRootPosition.png) |
+| B# | [CMadd4](ChordCNaturalMajorAddFourth) | ![CMadd4](ChordCNaturalMajorAddFourthRootPosition.png) |
 | B# | [C+](ChordCNaturalAugmented) | ![C+](ChordCNaturalAugmentedRootPosition.png) |
 | B# | [Csus2bb5](ChordCNaturalSuspendedSecondDoubleFlatFifth) | ![Csus2bb5](ChordCNaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | B# | [Csus2](ChordCNaturalSuspendedSecond) | ![Csus2](ChordCNaturalSuspendedSecondRootPosition.png) |

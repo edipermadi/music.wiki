@@ -27,6 +27,7 @@ D#
 | Root | Name | Illustration |
 |------|------|--------------|
 | D# | [D#M](ChordDSharpMajor) | ![D#M](ChordDSharpMajorRootPosition.png) |
+| D# | [D#Madd4](ChordDSharpMajorAddFourth) | ![D#Madd4](ChordDSharpMajorAddFourthRootPosition.png) |
 | D# | [D#+](ChordDSharpAugmented) | ![D#+](ChordDSharpAugmentedRootPosition.png) |
 | D# | [D#sus4](ChordDSharpSuspendedFourth) | ![D#sus4](ChordDSharpSuspendedFourthRootPosition.png) |
 | D# | [D#sus4#5](ChordDSharpSuspendedFourthSharpFifth) | ![D#sus4#5](ChordDSharpSuspendedFourthSharpFifthRootPosition.png) |

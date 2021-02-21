@@ -70,6 +70,7 @@ Db
 | Root | Name | Illustration |
 |------|------|--------------|
 | Gb | [GbM](ChordGFlatMajor) | ![GbM](ChordGFlatMajorRootPosition.png) |
+| Gb | [GbMadd4](ChordGFlatMajorAddFourth) | ![GbMadd4](ChordGFlatMajorAddFourthRootPosition.png) |
 | Gb | [Gb+](ChordGFlatAugmented) | ![Gb+](ChordGFlatAugmentedRootPosition.png) |
 | Gb | [Gbsus4](ChordGFlatSuspendedFourth) | ![Gbsus4](ChordGFlatSuspendedFourthRootPosition.png) |
 | Gb | [Gbsus4#5](ChordGFlatSuspendedFourthSharpFifth) | ![Gbsus4#5](ChordGFlatSuspendedFourthSharpFifthRootPosition.png) |

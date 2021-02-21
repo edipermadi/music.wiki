@@ -70,6 +70,7 @@ C#
 | Root | Name | Illustration |
 |------|------|--------------|
 | F# | [F#M](ChordFSharpMajor) | ![F#M](ChordFSharpMajorRootPosition.png) |
+| F# | [F#Madd4](ChordFSharpMajorAddFourth) | ![F#Madd4](ChordFSharpMajorAddFourthRootPosition.png) |
 | F# | [F#+](ChordFSharpAugmented) | ![F#+](ChordFSharpAugmentedRootPosition.png) |
 | F# | [F#sus4](ChordFSharpSuspendedFourth) | ![F#sus4](ChordFSharpSuspendedFourthRootPosition.png) |
 | F# | [F#sus4#5](ChordFSharpSuspendedFourthSharpFifth) | ![F#sus4#5](ChordFSharpSuspendedFourthSharpFifthRootPosition.png) |
