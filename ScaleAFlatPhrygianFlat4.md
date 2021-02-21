@@ -44,6 +44,7 @@ Ab
 | Bbb | [Asus2b5](ChordANaturalSuspendedSecondFlatFifth) | ![Asus2b5](ChordANaturalSuspendedSecondFlatFifthRootPosition.png) |
 | Bbb | [Asus2](ChordANaturalSuspendedSecond) | ![Asus2](ChordANaturalSuspendedSecondRootPosition.png) |
 | Bbb | [Alyd](ChordANaturalLydian) | ![Alyd](ChordANaturalLydianRootPosition.png) |
+| Bbb | [Alyd(M7)](ChordANaturalTypeLydianMajorSeventh) | ![Alyd(M7)](ChordANaturalTypeLydianMajorSeventhRootPosition.png) |
 | Bbb | [Ao7](ChordANaturalFullDiminishedSeventh) | ![Ao7](ChordANaturalFullDiminishedSeventhRootPosition.png) |
 | Bbb | [Am(M7)](ChordANaturalMinorMajorSeventh) | ![Am(M7)](ChordANaturalMinorMajorSeventhRootPosition.png) |
 | Bbb | [A7sus2b5](ChordANaturalDominantSeventhSuspendedSecondFlatFifth) | ![A7sus2b5](ChordANaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |

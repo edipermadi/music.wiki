@@ -103,6 +103,7 @@ A#
 | F## | [Gsus2b5](ChordGNaturalSuspendedSecondFlatFifth) | ![Gsus2b5](ChordGNaturalSuspendedSecondFlatFifthRootPosition.png) |
 | F## | [Gsus2](ChordGNaturalSuspendedSecond) | ![Gsus2](ChordGNaturalSuspendedSecondRootPosition.png) |
 | F## | [Glyd](ChordGNaturalLydian) | ![Glyd](ChordGNaturalLydianRootPosition.png) |
+| F## | [Glyd(M7)](ChordGNaturalTypeLydianMajorSeventh) | ![Glyd(M7)](ChordGNaturalTypeLydianMajorSeventhRootPosition.png) |
 | F## | [Go7](ChordGNaturalFullDiminishedSeventh) | ![Go7](ChordGNaturalFullDiminishedSeventhRootPosition.png) |
 | F## | [Gm(M7)](ChordGNaturalMinorMajorSeventh) | ![Gm(M7)](ChordGNaturalMinorMajorSeventhRootPosition.png) |
 | F## | [G7sus2b5](ChordGNaturalDominantSeventhSuspendedSecondFlatFifth) | ![G7sus2b5](ChordGNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |

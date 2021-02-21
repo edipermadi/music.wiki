@@ -103,6 +103,7 @@ Gb
 | Eb | [Ebsus2b5](ChordEFlatSuspendedSecondFlatFifth) | ![Ebsus2b5](ChordEFlatSuspendedSecondFlatFifthRootPosition.png) |
 | Eb | [Ebsus2](ChordEFlatSuspendedSecond) | ![Ebsus2](ChordEFlatSuspendedSecondRootPosition.png) |
 | Eb | [Eblyd](ChordEFlatLydian) | ![Eblyd](ChordEFlatLydianRootPosition.png) |
+| Eb | [Eblyd(M7)](ChordEFlatTypeLydianMajorSeventh) | ![Eblyd(M7)](ChordEFlatTypeLydianMajorSeventhRootPosition.png) |
 | Eb | [Ebo7](ChordEFlatFullDiminishedSeventh) | ![Ebo7](ChordEFlatFullDiminishedSeventhRootPosition.png) |
 | Eb | [Ebm(M7)](ChordEFlatMinorMajorSeventh) | ![Ebm(M7)](ChordEFlatMinorMajorSeventhRootPosition.png) |
 | Eb | [Eb7sus2b5](ChordEFlatDominantSeventhSuspendedSecondFlatFifth) | ![Eb7sus2b5](ChordEFlatDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |

@@ -32,6 +32,7 @@ A
 | A | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajorRootPosition.png) |
 | A | [AM##5](ChordANaturalMajorDoubleSharpFifth) | ![AM##5](ChordANaturalMajorDoubleSharpFifthRootPosition.png) |
 | A | [Alyd](ChordANaturalLydian) | ![Alyd](ChordANaturalLydianRootPosition.png) |
+| A | [Alyd(M7)](ChordANaturalTypeLydianMajorSeventh) | ![Alyd(M7)](ChordANaturalTypeLydianMajorSeventhRootPosition.png) |
 | A | [Ao7](ChordANaturalFullDiminishedSeventh) | ![Ao7](ChordANaturalFullDiminishedSeventhRootPosition.png) |
 | A | [Am(M7)](ChordANaturalMinorMajorSeventh) | ![Am(M7)](ChordANaturalMinorMajorSeventhRootPosition.png) |
 | A | [AoM7](ChordANaturalDiminishedMajorSeventh) | ![AoM7](ChordANaturalDiminishedMajorSeventhRootPosition.png) |

@@ -115,6 +115,7 @@ G
 | F | [Fsus2b5](ChordFNaturalSuspendedSecondFlatFifth) | ![Fsus2b5](ChordFNaturalSuspendedSecondFlatFifthRootPosition.png) |
 | F | [Fsus2](ChordFNaturalSuspendedSecond) | ![Fsus2](ChordFNaturalSuspendedSecondRootPosition.png) |
 | F | [Flyd](ChordFNaturalLydian) | ![Flyd](ChordFNaturalLydianRootPosition.png) |
+| F | [Flyd(M7)](ChordFNaturalTypeLydianMajorSeventh) | ![Flyd(M7)](ChordFNaturalTypeLydianMajorSeventhRootPosition.png) |
 | F | [Fo7](ChordFNaturalFullDiminishedSeventh) | ![Fo7](ChordFNaturalFullDiminishedSeventhRootPosition.png) |
 | F | [Fm(M7)](ChordFNaturalMinorMajorSeventh) | ![Fm(M7)](ChordFNaturalMinorMajorSeventhRootPosition.png) |
 | F | [F7sus2b5](ChordFNaturalDominantSeventhSuspendedSecondFlatFifth) | ![F7sus2b5](ChordFNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |

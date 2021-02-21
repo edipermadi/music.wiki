@@ -112,6 +112,7 @@ C#
 | A | [Asus2b5](ChordANaturalSuspendedSecondFlatFifth) | ![Asus2b5](ChordANaturalSuspendedSecondFlatFifthRootPosition.png) |
 | A | [Asus2](ChordANaturalSuspendedSecond) | ![Asus2](ChordANaturalSuspendedSecondRootPosition.png) |
 | A | [Alyd](ChordANaturalLydian) | ![Alyd](ChordANaturalLydianRootPosition.png) |
+| A | [Alyd(M7)](ChordANaturalTypeLydianMajorSeventh) | ![Alyd(M7)](ChordANaturalTypeLydianMajorSeventhRootPosition.png) |
 | A | [A7sus2b5](ChordANaturalDominantSeventhSuspendedSecondFlatFifth) | ![A7sus2b5](ChordANaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | A | [AM7b5](ChordANaturalMajorSeventhFlatFifth) | ![AM7b5](ChordANaturalMajorSeventhFlatFifthRootPosition.png) |
 | A | [AM7(sus2)](ChordANaturalMajorSeventhSuspendedSecond) | ![AM7(sus2)](ChordANaturalMajorSeventhSuspendedSecondRootPosition.png) |

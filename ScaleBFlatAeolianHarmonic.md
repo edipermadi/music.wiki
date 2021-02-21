@@ -32,6 +32,7 @@ Bb
 | Bb | [BbM](ChordBFlatMajor) | ![BbM](ChordBFlatMajorRootPosition.png) |
 | Bb | [BbM##5](ChordBFlatMajorDoubleSharpFifth) | ![BbM##5](ChordBFlatMajorDoubleSharpFifthRootPosition.png) |
 | Bb | [Bblyd](ChordBFlatLydian) | ![Bblyd](ChordBFlatLydianRootPosition.png) |
+| Bb | [Bblyd(M7)](ChordBFlatTypeLydianMajorSeventh) | ![Bblyd(M7)](ChordBFlatTypeLydianMajorSeventhRootPosition.png) |
 | Bb | [Bbo7](ChordBFlatFullDiminishedSeventh) | ![Bbo7](ChordBFlatFullDiminishedSeventhRootPosition.png) |
 | Bb | [Bbm(M7)](ChordBFlatMinorMajorSeventh) | ![Bbm(M7)](ChordBFlatMinorMajorSeventhRootPosition.png) |
 | Bb | [BboM7](ChordBFlatDiminishedMajorSeventh) | ![BboM7](ChordBFlatDiminishedMajorSeventhRootPosition.png) |

@@ -80,6 +80,7 @@ A#
 | D# | [D#sus2b5](ChordDSharpSuspendedSecondFlatFifth) | ![D#sus2b5](ChordDSharpSuspendedSecondFlatFifthRootPosition.png) |
 | D# | [D#sus2](ChordDSharpSuspendedSecond) | ![D#sus2](ChordDSharpSuspendedSecondRootPosition.png) |
 | D# | [D#lyd](ChordDSharpLydian) | ![D#lyd](ChordDSharpLydianRootPosition.png) |
+| D# | [D#lyd(M7)](ChordDSharpTypeLydianMajorSeventh) | ![D#lyd(M7)](ChordDSharpTypeLydianMajorSeventhRootPosition.png) |
 | D# | [D#7sus2b5](ChordDSharpDominantSeventhSuspendedSecondFlatFifth) | ![D#7sus2b5](ChordDSharpDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | D# | [D#M7b5](ChordDSharpMajorSeventhFlatFifth) | ![D#M7b5](ChordDSharpMajorSeventhFlatFifthRootPosition.png) |
 | D# | [D#M7(sus2)](ChordDSharpMajorSeventhSuspendedSecond) | ![D#M7(sus2)](ChordDSharpMajorSeventhSuspendedSecondRootPosition.png) |

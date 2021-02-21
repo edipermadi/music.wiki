@@ -63,6 +63,7 @@ Db
 | Fb | [Esus2b5](ChordENaturalSuspendedSecondFlatFifth) | ![Esus2b5](ChordENaturalSuspendedSecondFlatFifthRootPosition.png) |
 | Fb | [Esus2](ChordENaturalSuspendedSecond) | ![Esus2](ChordENaturalSuspendedSecondRootPosition.png) |
 | Fb | [Elyd](ChordENaturalLydian) | ![Elyd](ChordENaturalLydianRootPosition.png) |
+| Fb | [Elyd(M7)](ChordENaturalTypeLydianMajorSeventh) | ![Elyd(M7)](ChordENaturalTypeLydianMajorSeventhRootPosition.png) |
 | Fb | [E7sus2b5](ChordENaturalDominantSeventhSuspendedSecondFlatFifth) | ![E7sus2b5](ChordENaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Fb | [EM7b5](ChordENaturalMajorSeventhFlatFifth) | ![EM7b5](ChordENaturalMajorSeventhFlatFifthRootPosition.png) |
 | Fb | [EM7(sus2)](ChordENaturalMajorSeventhSuspendedSecond) | ![EM7(sus2)](ChordENaturalMajorSeventhSuspendedSecondRootPosition.png) |

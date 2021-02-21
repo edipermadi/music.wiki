@@ -105,6 +105,7 @@ E
 | C | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajorRootPosition.png) |
 | C | [CM##5](ChordCNaturalMajorDoubleSharpFifth) | ![CM##5](ChordCNaturalMajorDoubleSharpFifthRootPosition.png) |
 | C | [Clyd](ChordCNaturalLydian) | ![Clyd](ChordCNaturalLydianRootPosition.png) |
+| C | [Clyd(M7)](ChordCNaturalTypeLydianMajorSeventh) | ![Clyd(M7)](ChordCNaturalTypeLydianMajorSeventhRootPosition.png) |
 | C | [Co7](ChordCNaturalFullDiminishedSeventh) | ![Co7](ChordCNaturalFullDiminishedSeventhRootPosition.png) |
 | C | [Cm(M7)](ChordCNaturalMinorMajorSeventh) | ![Cm(M7)](ChordCNaturalMinorMajorSeventhRootPosition.png) |
 | C | [CoM7](ChordCNaturalDiminishedMajorSeventh) | ![CoM7](ChordCNaturalDiminishedMajorSeventhRootPosition.png) |

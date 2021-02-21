@@ -59,6 +59,7 @@ D
 | F | [FM](ChordFNaturalMajor) | ![FM](ChordFNaturalMajorRootPosition.png) |
 | F | [FM##5](ChordFNaturalMajorDoubleSharpFifth) | ![FM##5](ChordFNaturalMajorDoubleSharpFifthRootPosition.png) |
 | F | [Flyd](ChordFNaturalLydian) | ![Flyd](ChordFNaturalLydianRootPosition.png) |
+| F | [Flyd(M7)](ChordFNaturalTypeLydianMajorSeventh) | ![Flyd(M7)](ChordFNaturalTypeLydianMajorSeventhRootPosition.png) |
 | F | [Fo7](ChordFNaturalFullDiminishedSeventh) | ![Fo7](ChordFNaturalFullDiminishedSeventhRootPosition.png) |
 | F | [Fm(M7)](ChordFNaturalMinorMajorSeventh) | ![Fm(M7)](ChordFNaturalMinorMajorSeventhRootPosition.png) |
 | F | [FoM7](ChordFNaturalDiminishedMajorSeventh) | ![FoM7](ChordFNaturalDiminishedMajorSeventhRootPosition.png) |

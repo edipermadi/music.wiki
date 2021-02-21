@@ -127,6 +127,7 @@ Ab
 | Gb | [Gbsus2b5](ChordGFlatSuspendedSecondFlatFifth) | ![Gbsus2b5](ChordGFlatSuspendedSecondFlatFifthRootPosition.png) |
 | Gb | [Gbsus2](ChordGFlatSuspendedSecond) | ![Gbsus2](ChordGFlatSuspendedSecondRootPosition.png) |
 | Gb | [Gblyd](ChordGFlatLydian) | ![Gblyd](ChordGFlatLydianRootPosition.png) |
+| Gb | [Gblyd(M7)](ChordGFlatTypeLydianMajorSeventh) | ![Gblyd(M7)](ChordGFlatTypeLydianMajorSeventhRootPosition.png) |
 | Gb | [Gb7sus2b5](ChordGFlatDominantSeventhSuspendedSecondFlatFifth) | ![Gb7sus2b5](ChordGFlatDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Gb | [GbM7b5](ChordGFlatMajorSeventhFlatFifth) | ![GbM7b5](ChordGFlatMajorSeventhFlatFifthRootPosition.png) |
 | Gb | [GbM7(sus2)](ChordGFlatMajorSeventhSuspendedSecond) | ![GbM7(sus2)](ChordGFlatMajorSeventhSuspendedSecondRootPosition.png) |

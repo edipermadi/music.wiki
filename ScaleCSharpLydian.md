@@ -32,6 +32,7 @@ C#
 | C# | [C#sus2b5](ChordCSharpSuspendedSecondFlatFifth) | ![C#sus2b5](ChordCSharpSuspendedSecondFlatFifthRootPosition.png) |
 | C# | [C#sus2](ChordCSharpSuspendedSecond) | ![C#sus2](ChordCSharpSuspendedSecondRootPosition.png) |
 | C# | [C#lyd](ChordCSharpLydian) | ![C#lyd](ChordCSharpLydianRootPosition.png) |
+| C# | [C#lyd(M7)](ChordCSharpTypeLydianMajorSeventh) | ![C#lyd(M7)](ChordCSharpTypeLydianMajorSeventhRootPosition.png) |
 | C# | [C#7sus2b5](ChordCSharpDominantSeventhSuspendedSecondFlatFifth) | ![C#7sus2b5](ChordCSharpDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | C# | [C#M7b5](ChordCSharpMajorSeventhFlatFifth) | ![C#M7b5](ChordCSharpMajorSeventhFlatFifthRootPosition.png) |
 | C# | [C#M7(sus2)](ChordCSharpMajorSeventhSuspendedSecond) | ![C#M7(sus2)](ChordCSharpMajorSeventhSuspendedSecondRootPosition.png) |
