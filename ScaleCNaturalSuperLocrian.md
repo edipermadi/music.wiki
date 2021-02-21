@@ -45,7 +45,7 @@ C
 | Db | [Dbsus2](ChordDFlatSuspendedSecond) | ![Dbsus2](ChordDFlatSuspendedSecondRootPosition.png) |
 | Db | [Dbsus4](ChordDFlatSuspendedFourth) | ![Dbsus4](ChordDFlatSuspendedFourthRootPosition.png) |
 | Db | [Dbsus4##5](ChordDFlatSuspendedFourthDoubleSharpFifth) | ![Dbsus4##5](ChordDFlatSuspendedFourthDoubleSharpFifthRootPosition.png) |
-| Db | [DbQ+](ChordDFlatTypeQuartalAugmented) | ![DbQ+](ChordDFlatTypeQuartalAugmentedRootPosition.png) |
+| Db | [DbQ+](ChordDFlatQuartalAugmented) | ![DbQ+](ChordDFlatQuartalAugmentedRootPosition.png) |
 | Db | [Dbm(M7)](ChordDFlatMinorMajorSeventh) | ![Dbm(M7)](ChordDFlatMinorMajorSeventhRootPosition.png) |
 | Db | [Db7sus2b5](ChordDFlatDominantSeventhSuspendedSecondFlatFifth) | ![Db7sus2b5](ChordDFlatDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Db | [DbM7(sus2)](ChordDFlatMajorSeventhSuspendedSecond) | ![DbM7(sus2)](ChordDFlatMajorSeventhSuspendedSecondRootPosition.png) |

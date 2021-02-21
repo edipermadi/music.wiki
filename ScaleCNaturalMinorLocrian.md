@@ -61,7 +61,7 @@ C
 | Eb | [Ebsus2](ChordEFlatSuspendedSecond) | ![Ebsus2](ChordEFlatSuspendedSecondRootPosition.png) |
 | Eb | [Ebsus4](ChordEFlatSuspendedFourth) | ![Ebsus4](ChordEFlatSuspendedFourthRootPosition.png) |
 | Eb | [Ebsus4##5](ChordEFlatSuspendedFourthDoubleSharpFifth) | ![Ebsus4##5](ChordEFlatSuspendedFourthDoubleSharpFifthRootPosition.png) |
-| Eb | [EbQ+](ChordEFlatTypeQuartalAugmented) | ![EbQ+](ChordEFlatTypeQuartalAugmentedRootPosition.png) |
+| Eb | [EbQ+](ChordEFlatQuartalAugmented) | ![EbQ+](ChordEFlatQuartalAugmentedRootPosition.png) |
 | Eb | [Ebm(M7)](ChordEFlatMinorMajorSeventh) | ![Ebm(M7)](ChordEFlatMinorMajorSeventhRootPosition.png) |
 | Eb | [Eb7sus2b5](ChordEFlatDominantSeventhSuspendedSecondFlatFifth) | ![Eb7sus2b5](ChordEFlatDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Eb | [EbM7(sus2)](ChordEFlatMajorSeventhSuspendedSecond) | ![EbM7(sus2)](ChordEFlatMajorSeventhSuspendedSecondRootPosition.png) |

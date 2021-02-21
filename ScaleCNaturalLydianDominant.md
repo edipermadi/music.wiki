@@ -91,7 +91,7 @@ C
 | G | [Gsus2](ChordGNaturalSuspendedSecond) | ![Gsus2](ChordGNaturalSuspendedSecondRootPosition.png) |
 | G | [Gsus4](ChordGNaturalSuspendedFourth) | ![Gsus4](ChordGNaturalSuspendedFourthRootPosition.png) |
 | G | [Gsus4##5](ChordGNaturalSuspendedFourthDoubleSharpFifth) | ![Gsus4##5](ChordGNaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
-| G | [GQ+](ChordGNaturalTypeQuartalAugmented) | ![GQ+](ChordGNaturalTypeQuartalAugmentedRootPosition.png) |
+| G | [GQ+](ChordGNaturalQuartalAugmented) | ![GQ+](ChordGNaturalQuartalAugmentedRootPosition.png) |
 | G | [Gm(M7)](ChordGNaturalMinorMajorSeventh) | ![Gm(M7)](ChordGNaturalMinorMajorSeventhRootPosition.png) |
 | G | [G7sus2b5](ChordGNaturalDominantSeventhSuspendedSecondFlatFifth) | ![G7sus2b5](ChordGNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | G | [GM7(sus2)](ChordGNaturalMajorSeventhSuspendedSecond) | ![GM7(sus2)](ChordGNaturalMajorSeventhSuspendedSecondRootPosition.png) |

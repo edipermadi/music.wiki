@@ -61,7 +61,7 @@ Db
 | Fb | [Esus2](ChordENaturalSuspendedSecond) | ![Esus2](ChordENaturalSuspendedSecondRootPosition.png) |
 | Fb | [Esus4](ChordENaturalSuspendedFourth) | ![Esus4](ChordENaturalSuspendedFourthRootPosition.png) |
 | Fb | [Esus4##5](ChordENaturalSuspendedFourthDoubleSharpFifth) | ![Esus4##5](ChordENaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
-| Fb | [EQ+](ChordENaturalTypeQuartalAugmented) | ![EQ+](ChordENaturalTypeQuartalAugmentedRootPosition.png) |
+| Fb | [EQ+](ChordENaturalQuartalAugmented) | ![EQ+](ChordENaturalQuartalAugmentedRootPosition.png) |
 | Fb | [Em(M7)](ChordENaturalMinorMajorSeventh) | ![Em(M7)](ChordENaturalMinorMajorSeventhRootPosition.png) |
 | Fb | [E7sus2b5](ChordENaturalDominantSeventhSuspendedSecondFlatFifth) | ![E7sus2b5](ChordENaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Fb | [EM7(sus2)](ChordENaturalMajorSeventhSuspendedSecond) | ![EM7(sus2)](ChordENaturalMajorSeventhSuspendedSecondRootPosition.png) |

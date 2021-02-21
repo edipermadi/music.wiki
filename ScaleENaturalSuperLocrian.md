@@ -45,7 +45,7 @@ E
 | F | [Fsus2](ChordFNaturalSuspendedSecond) | ![Fsus2](ChordFNaturalSuspendedSecondRootPosition.png) |
 | F | [Fsus4](ChordFNaturalSuspendedFourth) | ![Fsus4](ChordFNaturalSuspendedFourthRootPosition.png) |
 | F | [Fsus4##5](ChordFNaturalSuspendedFourthDoubleSharpFifth) | ![Fsus4##5](ChordFNaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
-| F | [FQ+](ChordFNaturalTypeQuartalAugmented) | ![FQ+](ChordFNaturalTypeQuartalAugmentedRootPosition.png) |
+| F | [FQ+](ChordFNaturalQuartalAugmented) | ![FQ+](ChordFNaturalQuartalAugmentedRootPosition.png) |
 | F | [Fm(M7)](ChordFNaturalMinorMajorSeventh) | ![Fm(M7)](ChordFNaturalMinorMajorSeventhRootPosition.png) |
 | F | [F7sus2b5](ChordFNaturalDominantSeventhSuspendedSecondFlatFifth) | ![F7sus2b5](ChordFNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | F | [FM7(sus2)](ChordFNaturalMajorSeventhSuspendedSecond) | ![FM7(sus2)](ChordFNaturalMajorSeventhSuspendedSecondRootPosition.png) |

@@ -25,10 +25,10 @@
 | 131 | [Aphryg](ChordANaturalPhrygian) | A, Bb, E | ![ANaturalPhrygian](ChordANaturalPhrygianRootPosition.png) |
 | 2179 | [Aphryg+7](ChordANaturalPhrygianAddSeventh) | A, Bb, E, G# | ![ANaturalPhrygianAddSeventh](ChordANaturalPhrygianAddSeventhRootPosition.png) |
 | 193 | [Alyd](ChordANaturalLydian) | A, D#, E | ![ANaturalLydian](ChordANaturalLydianRootPosition.png) |
-| 2241 | [Alyd(M7)](ChordANaturalTypeLydianMajorSeventh) | A, D#, E, G# | ![ANaturalTypeLydianMajorSeventh](ChordANaturalTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Alyd(M7)](ChordANaturalLydianMajorSeventh) | A, D#, E, G# | ![ANaturalLydianMajorSeventh](ChordANaturalLydianMajorSeventhRootPosition.png) |
 | 67 | [Aloc](ChordANaturalLocrian) | A, Bb, Eb | ![ANaturalLocrian](ChordANaturalLocrianRootPosition.png) |
 | 1057 | [AQ](ChordANaturalQuartal) | A, D, G | ![ANaturalQuartal](ChordANaturalQuartalRootPosition.png) |
-| 2081 | [AQ+](ChordANaturalTypeQuartalAugmented) | A, D, G# | ![ANaturalTypeQuartalAugmented](ChordANaturalTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [AQ+](ChordANaturalQuartalAugmented) | A, D, G# | ![ANaturalQuartalAugmented](ChordANaturalQuartalAugmentedRootPosition.png) |
 | 585 | [Ao7](ChordANaturalFullDiminishedSeventh) | A, C, Eb, Gb | ![ANaturalFullDiminishedSeventh](ChordANaturalFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Aø7](ChordANaturalHalfDiminishedSeventh) | A, C, Eb, G | ![ANaturalHalfDiminishedSeventh](ChordANaturalHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Am7bb5](ChordANaturalMinorSeventhDoubleFlatFifth) | A, C, D, G | ![ANaturalMinorSeventhDoubleFlatFifth](ChordANaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -69,10 +69,10 @@
 | 131 | [Bbphryg](ChordBFlatPhrygian) | Bb, Cb, F | ![BFlatPhrygian](ChordBFlatPhrygianRootPosition.png) |
 | 2179 | [Bbphryg+7](ChordBFlatPhrygianAddSeventh) | Bb, Cb, F, A | ![BFlatPhrygianAddSeventh](ChordBFlatPhrygianAddSeventhRootPosition.png) |
 | 193 | [Bblyd](ChordBFlatLydian) | Bb, E, F | ![BFlatLydian](ChordBFlatLydianRootPosition.png) |
-| 2241 | [Bblyd(M7)](ChordBFlatTypeLydianMajorSeventh) | Bb, E, F, A | ![BFlatTypeLydianMajorSeventh](ChordBFlatTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Bblyd(M7)](ChordBFlatLydianMajorSeventh) | Bb, E, F, A | ![BFlatLydianMajorSeventh](ChordBFlatLydianMajorSeventhRootPosition.png) |
 | 67 | [Bbloc](ChordBFlatLocrian) | Bb, Cb, Fb | ![BFlatLocrian](ChordBFlatLocrianRootPosition.png) |
 | 1057 | [BbQ](ChordBFlatQuartal) | Bb, Eb, Ab | ![BFlatQuartal](ChordBFlatQuartalRootPosition.png) |
-| 2081 | [BbQ+](ChordBFlatTypeQuartalAugmented) | Bb, Eb, A | ![BFlatTypeQuartalAugmented](ChordBFlatTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [BbQ+](ChordBFlatQuartalAugmented) | Bb, Eb, A | ![BFlatQuartalAugmented](ChordBFlatQuartalAugmentedRootPosition.png) |
 | 585 | [Bbo7](ChordBFlatFullDiminishedSeventh) | Bb, Db, Fb, Abb | ![BFlatFullDiminishedSeventh](ChordBFlatFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Bbø7](ChordBFlatHalfDiminishedSeventh) | Bb, Db, Fb, Ab | ![BFlatHalfDiminishedSeventh](ChordBFlatHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Bbm7bb5](ChordBFlatMinorSeventhDoubleFlatFifth) | Bb, Db, Eb, Ab | ![BFlatMinorSeventhDoubleFlatFifth](ChordBFlatMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -113,10 +113,10 @@
 | 131 | [Bphryg](ChordBNaturalPhrygian) | B, C, F# | ![BNaturalPhrygian](ChordBNaturalPhrygianRootPosition.png) |
 | 2179 | [Bphryg+7](ChordBNaturalPhrygianAddSeventh) | B, C, F#, A# | ![BNaturalPhrygianAddSeventh](ChordBNaturalPhrygianAddSeventhRootPosition.png) |
 | 193 | [Blyd](ChordBNaturalLydian) | B, E#, F# | ![BNaturalLydian](ChordBNaturalLydianRootPosition.png) |
-| 2241 | [Blyd(M7)](ChordBNaturalTypeLydianMajorSeventh) | B, E#, F#, A# | ![BNaturalTypeLydianMajorSeventh](ChordBNaturalTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Blyd(M7)](ChordBNaturalLydianMajorSeventh) | B, E#, F#, A# | ![BNaturalLydianMajorSeventh](ChordBNaturalLydianMajorSeventhRootPosition.png) |
 | 67 | [Bloc](ChordBNaturalLocrian) | B, C, F | ![BNaturalLocrian](ChordBNaturalLocrianRootPosition.png) |
 | 1057 | [BQ](ChordBNaturalQuartal) | B, E, A | ![BNaturalQuartal](ChordBNaturalQuartalRootPosition.png) |
-| 2081 | [BQ+](ChordBNaturalTypeQuartalAugmented) | B, E, A# | ![BNaturalTypeQuartalAugmented](ChordBNaturalTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [BQ+](ChordBNaturalQuartalAugmented) | B, E, A# | ![BNaturalQuartalAugmented](ChordBNaturalQuartalAugmentedRootPosition.png) |
 | 585 | [Bo7](ChordBNaturalFullDiminishedSeventh) | B, D, F, Ab | ![BNaturalFullDiminishedSeventh](ChordBNaturalFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Bø7](ChordBNaturalHalfDiminishedSeventh) | B, D, F, A | ![BNaturalHalfDiminishedSeventh](ChordBNaturalHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Bm7bb5](ChordBNaturalMinorSeventhDoubleFlatFifth) | B, D, E, A | ![BNaturalMinorSeventhDoubleFlatFifth](ChordBNaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -157,10 +157,10 @@
 | 131 | [Cphryg](ChordCNaturalPhrygian) | C, Db, G | ![CNaturalPhrygian](ChordCNaturalPhrygianRootPosition.png) |
 | 2179 | [Cphryg+7](ChordCNaturalPhrygianAddSeventh) | C, Db, G, B | ![CNaturalPhrygianAddSeventh](ChordCNaturalPhrygianAddSeventhRootPosition.png) |
 | 193 | [Clyd](ChordCNaturalLydian) | C, F#, G | ![CNaturalLydian](ChordCNaturalLydianRootPosition.png) |
-| 2241 | [Clyd(M7)](ChordCNaturalTypeLydianMajorSeventh) | C, F#, G, B | ![CNaturalTypeLydianMajorSeventh](ChordCNaturalTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Clyd(M7)](ChordCNaturalLydianMajorSeventh) | C, F#, G, B | ![CNaturalLydianMajorSeventh](ChordCNaturalLydianMajorSeventhRootPosition.png) |
 | 67 | [Cloc](ChordCNaturalLocrian) | C, Db, Gb | ![CNaturalLocrian](ChordCNaturalLocrianRootPosition.png) |
 | 1057 | [CQ](ChordCNaturalQuartal) | C, F, Bb | ![CNaturalQuartal](ChordCNaturalQuartalRootPosition.png) |
-| 2081 | [CQ+](ChordCNaturalTypeQuartalAugmented) | C, F, B | ![CNaturalTypeQuartalAugmented](ChordCNaturalTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [CQ+](ChordCNaturalQuartalAugmented) | C, F, B | ![CNaturalQuartalAugmented](ChordCNaturalQuartalAugmentedRootPosition.png) |
 | 585 | [Co7](ChordCNaturalFullDiminishedSeventh) | C, Eb, Gb, Bbb | ![CNaturalFullDiminishedSeventh](ChordCNaturalFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Cø7](ChordCNaturalHalfDiminishedSeventh) | C, Eb, Gb, Bb | ![CNaturalHalfDiminishedSeventh](ChordCNaturalHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Cm7bb5](ChordCNaturalMinorSeventhDoubleFlatFifth) | C, Eb, F, Bb | ![CNaturalMinorSeventhDoubleFlatFifth](ChordCNaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -201,10 +201,10 @@
 | 131 | [C#phryg](ChordCSharpPhrygian) | C#, D, G# | ![CSharpPhrygian](ChordCSharpPhrygianRootPosition.png) |
 | 2179 | [C#phryg+7](ChordCSharpPhrygianAddSeventh) | C#, D, G#, B# | ![CSharpPhrygianAddSeventh](ChordCSharpPhrygianAddSeventhRootPosition.png) |
 | 193 | [C#lyd](ChordCSharpLydian) | C#, F##, G# | ![CSharpLydian](ChordCSharpLydianRootPosition.png) |
-| 2241 | [C#lyd(M7)](ChordCSharpTypeLydianMajorSeventh) | C#, F##, G#, B# | ![CSharpTypeLydianMajorSeventh](ChordCSharpTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [C#lyd(M7)](ChordCSharpLydianMajorSeventh) | C#, F##, G#, B# | ![CSharpLydianMajorSeventh](ChordCSharpLydianMajorSeventhRootPosition.png) |
 | 67 | [C#loc](ChordCSharpLocrian) | C#, D, G | ![CSharpLocrian](ChordCSharpLocrianRootPosition.png) |
 | 1057 | [C#Q](ChordCSharpQuartal) | C#, F#, B | ![CSharpQuartal](ChordCSharpQuartalRootPosition.png) |
-| 2081 | [C#Q+](ChordCSharpTypeQuartalAugmented) | C#, F#, B# | ![CSharpTypeQuartalAugmented](ChordCSharpTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [C#Q+](ChordCSharpQuartalAugmented) | C#, F#, B# | ![CSharpQuartalAugmented](ChordCSharpQuartalAugmentedRootPosition.png) |
 | 585 | [C#o7](ChordCSharpFullDiminishedSeventh) | C#, E, G, Bb | ![CSharpFullDiminishedSeventh](ChordCSharpFullDiminishedSeventhRootPosition.png) |
 | 1097 | [C#ø7](ChordCSharpHalfDiminishedSeventh) | C#, E, G, B | ![CSharpHalfDiminishedSeventh](ChordCSharpHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [C#m7bb5](ChordCSharpMinorSeventhDoubleFlatFifth) | C#, E, F#, B | ![CSharpMinorSeventhDoubleFlatFifth](ChordCSharpMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -245,10 +245,10 @@
 | 131 | [Dphryg](ChordDNaturalPhrygian) | D, Eb, A | ![DNaturalPhrygian](ChordDNaturalPhrygianRootPosition.png) |
 | 2179 | [Dphryg+7](ChordDNaturalPhrygianAddSeventh) | D, Eb, A, C# | ![DNaturalPhrygianAddSeventh](ChordDNaturalPhrygianAddSeventhRootPosition.png) |
 | 193 | [Dlyd](ChordDNaturalLydian) | D, G#, A | ![DNaturalLydian](ChordDNaturalLydianRootPosition.png) |
-| 2241 | [Dlyd(M7)](ChordDNaturalTypeLydianMajorSeventh) | D, G#, A, C# | ![DNaturalTypeLydianMajorSeventh](ChordDNaturalTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Dlyd(M7)](ChordDNaturalLydianMajorSeventh) | D, G#, A, C# | ![DNaturalLydianMajorSeventh](ChordDNaturalLydianMajorSeventhRootPosition.png) |
 | 67 | [Dloc](ChordDNaturalLocrian) | D, Eb, Ab | ![DNaturalLocrian](ChordDNaturalLocrianRootPosition.png) |
 | 1057 | [DQ](ChordDNaturalQuartal) | D, G, C | ![DNaturalQuartal](ChordDNaturalQuartalRootPosition.png) |
-| 2081 | [DQ+](ChordDNaturalTypeQuartalAugmented) | D, G, C# | ![DNaturalTypeQuartalAugmented](ChordDNaturalTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [DQ+](ChordDNaturalQuartalAugmented) | D, G, C# | ![DNaturalQuartalAugmented](ChordDNaturalQuartalAugmentedRootPosition.png) |
 | 585 | [Do7](ChordDNaturalFullDiminishedSeventh) | D, F, Ab, Cb | ![DNaturalFullDiminishedSeventh](ChordDNaturalFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Dø7](ChordDNaturalHalfDiminishedSeventh) | D, F, Ab, C | ![DNaturalHalfDiminishedSeventh](ChordDNaturalHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Dm7bb5](ChordDNaturalMinorSeventhDoubleFlatFifth) | D, F, G, C | ![DNaturalMinorSeventhDoubleFlatFifth](ChordDNaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -289,10 +289,10 @@
 | 131 | [D#phryg](ChordDSharpPhrygian) | D#, E, A# | ![DSharpPhrygian](ChordDSharpPhrygianRootPosition.png) |
 | 2179 | [D#phryg+7](ChordDSharpPhrygianAddSeventh) | D#, E, A#, C## | ![DSharpPhrygianAddSeventh](ChordDSharpPhrygianAddSeventhRootPosition.png) |
 | 193 | [D#lyd](ChordDSharpLydian) | D#, G##, A# | ![DSharpLydian](ChordDSharpLydianRootPosition.png) |
-| 2241 | [D#lyd(M7)](ChordDSharpTypeLydianMajorSeventh) | D#, G##, A#, C## | ![DSharpTypeLydianMajorSeventh](ChordDSharpTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [D#lyd(M7)](ChordDSharpLydianMajorSeventh) | D#, G##, A#, C## | ![DSharpLydianMajorSeventh](ChordDSharpLydianMajorSeventhRootPosition.png) |
 | 67 | [D#loc](ChordDSharpLocrian) | D#, E, A | ![DSharpLocrian](ChordDSharpLocrianRootPosition.png) |
 | 1057 | [D#Q](ChordDSharpQuartal) | D#, G#, C# | ![DSharpQuartal](ChordDSharpQuartalRootPosition.png) |
-| 2081 | [D#Q+](ChordDSharpTypeQuartalAugmented) | D#, G#, C## | ![DSharpTypeQuartalAugmented](ChordDSharpTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [D#Q+](ChordDSharpQuartalAugmented) | D#, G#, C## | ![DSharpQuartalAugmented](ChordDSharpQuartalAugmentedRootPosition.png) |
 | 585 | [D#o7](ChordDSharpFullDiminishedSeventh) | D#, F#, A, C | ![DSharpFullDiminishedSeventh](ChordDSharpFullDiminishedSeventhRootPosition.png) |
 | 1097 | [D#ø7](ChordDSharpHalfDiminishedSeventh) | D#, F#, A, C# | ![DSharpHalfDiminishedSeventh](ChordDSharpHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [D#m7bb5](ChordDSharpMinorSeventhDoubleFlatFifth) | D#, F#, G#, C# | ![DSharpMinorSeventhDoubleFlatFifth](ChordDSharpMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -333,10 +333,10 @@
 | 131 | [Dbphryg](ChordDFlatPhrygian) | Db, Ebb, Ab | ![DFlatPhrygian](ChordDFlatPhrygianRootPosition.png) |
 | 2179 | [Dbphryg+7](ChordDFlatPhrygianAddSeventh) | Db, Ebb, Ab, C | ![DFlatPhrygianAddSeventh](ChordDFlatPhrygianAddSeventhRootPosition.png) |
 | 193 | [Dblyd](ChordDFlatLydian) | Db, G, Ab | ![DFlatLydian](ChordDFlatLydianRootPosition.png) |
-| 2241 | [Dblyd(M7)](ChordDFlatTypeLydianMajorSeventh) | Db, G, Ab, C | ![DFlatTypeLydianMajorSeventh](ChordDFlatTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Dblyd(M7)](ChordDFlatLydianMajorSeventh) | Db, G, Ab, C | ![DFlatLydianMajorSeventh](ChordDFlatLydianMajorSeventhRootPosition.png) |
 | 67 | [Dbloc](ChordDFlatLocrian) | Db, Ebb, Abb | ![DFlatLocrian](ChordDFlatLocrianRootPosition.png) |
 | 1057 | [DbQ](ChordDFlatQuartal) | Db, Gb, Cb | ![DFlatQuartal](ChordDFlatQuartalRootPosition.png) |
-| 2081 | [DbQ+](ChordDFlatTypeQuartalAugmented) | Db, Gb, C | ![DFlatTypeQuartalAugmented](ChordDFlatTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [DbQ+](ChordDFlatQuartalAugmented) | Db, Gb, C | ![DFlatQuartalAugmented](ChordDFlatQuartalAugmentedRootPosition.png) |
 | 585 | [Dbo7](ChordDFlatFullDiminishedSeventh) | Db, Fb, Abb, Cbb | ![DFlatFullDiminishedSeventh](ChordDFlatFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Dbø7](ChordDFlatHalfDiminishedSeventh) | Db, Fb, Abb, Cb | ![DFlatHalfDiminishedSeventh](ChordDFlatHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Dbm7bb5](ChordDFlatMinorSeventhDoubleFlatFifth) | Db, Fb, Gb, Cb | ![DFlatMinorSeventhDoubleFlatFifth](ChordDFlatMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -377,10 +377,10 @@
 | 131 | [Ephryg](ChordENaturalPhrygian) | E, F, B | ![ENaturalPhrygian](ChordENaturalPhrygianRootPosition.png) |
 | 2179 | [Ephryg+7](ChordENaturalPhrygianAddSeventh) | E, F, B, D# | ![ENaturalPhrygianAddSeventh](ChordENaturalPhrygianAddSeventhRootPosition.png) |
 | 193 | [Elyd](ChordENaturalLydian) | E, A#, B | ![ENaturalLydian](ChordENaturalLydianRootPosition.png) |
-| 2241 | [Elyd(M7)](ChordENaturalTypeLydianMajorSeventh) | E, A#, B, D# | ![ENaturalTypeLydianMajorSeventh](ChordENaturalTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Elyd(M7)](ChordENaturalLydianMajorSeventh) | E, A#, B, D# | ![ENaturalLydianMajorSeventh](ChordENaturalLydianMajorSeventhRootPosition.png) |
 | 67 | [Eloc](ChordENaturalLocrian) | E, F, Bb | ![ENaturalLocrian](ChordENaturalLocrianRootPosition.png) |
 | 1057 | [EQ](ChordENaturalQuartal) | E, A, D | ![ENaturalQuartal](ChordENaturalQuartalRootPosition.png) |
-| 2081 | [EQ+](ChordENaturalTypeQuartalAugmented) | E, A, D# | ![ENaturalTypeQuartalAugmented](ChordENaturalTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [EQ+](ChordENaturalQuartalAugmented) | E, A, D# | ![ENaturalQuartalAugmented](ChordENaturalQuartalAugmentedRootPosition.png) |
 | 585 | [Eo7](ChordENaturalFullDiminishedSeventh) | E, G, Bb, Db | ![ENaturalFullDiminishedSeventh](ChordENaturalFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Eø7](ChordENaturalHalfDiminishedSeventh) | E, G, Bb, D | ![ENaturalHalfDiminishedSeventh](ChordENaturalHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Em7bb5](ChordENaturalMinorSeventhDoubleFlatFifth) | E, G, A, D | ![ENaturalMinorSeventhDoubleFlatFifth](ChordENaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -421,10 +421,10 @@
 | 131 | [Fphryg](ChordFNaturalPhrygian) | F, Gb, C | ![FNaturalPhrygian](ChordFNaturalPhrygianRootPosition.png) |
 | 2179 | [Fphryg+7](ChordFNaturalPhrygianAddSeventh) | F, Gb, C, E | ![FNaturalPhrygianAddSeventh](ChordFNaturalPhrygianAddSeventhRootPosition.png) |
 | 193 | [Flyd](ChordFNaturalLydian) | F, B, C | ![FNaturalLydian](ChordFNaturalLydianRootPosition.png) |
-| 2241 | [Flyd(M7)](ChordFNaturalTypeLydianMajorSeventh) | F, B, C, E | ![FNaturalTypeLydianMajorSeventh](ChordFNaturalTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Flyd(M7)](ChordFNaturalLydianMajorSeventh) | F, B, C, E | ![FNaturalLydianMajorSeventh](ChordFNaturalLydianMajorSeventhRootPosition.png) |
 | 67 | [Floc](ChordFNaturalLocrian) | F, Gb, Cb | ![FNaturalLocrian](ChordFNaturalLocrianRootPosition.png) |
 | 1057 | [FQ](ChordFNaturalQuartal) | F, Bb, Eb | ![FNaturalQuartal](ChordFNaturalQuartalRootPosition.png) |
-| 2081 | [FQ+](ChordFNaturalTypeQuartalAugmented) | F, Bb, E | ![FNaturalTypeQuartalAugmented](ChordFNaturalTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [FQ+](ChordFNaturalQuartalAugmented) | F, Bb, E | ![FNaturalQuartalAugmented](ChordFNaturalQuartalAugmentedRootPosition.png) |
 | 585 | [Fo7](ChordFNaturalFullDiminishedSeventh) | F, Ab, Cb, Ebb | ![FNaturalFullDiminishedSeventh](ChordFNaturalFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Fø7](ChordFNaturalHalfDiminishedSeventh) | F, Ab, Cb, Eb | ![FNaturalHalfDiminishedSeventh](ChordFNaturalHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Fm7bb5](ChordFNaturalMinorSeventhDoubleFlatFifth) | F, Ab, Bb, Eb | ![FNaturalMinorSeventhDoubleFlatFifth](ChordFNaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -465,10 +465,10 @@
 | 131 | [Ebphryg](ChordEFlatPhrygian) | Eb, Fb, Bb | ![EFlatPhrygian](ChordEFlatPhrygianRootPosition.png) |
 | 2179 | [Ebphryg+7](ChordEFlatPhrygianAddSeventh) | Eb, Fb, Bb, D | ![EFlatPhrygianAddSeventh](ChordEFlatPhrygianAddSeventhRootPosition.png) |
 | 193 | [Eblyd](ChordEFlatLydian) | Eb, A, Bb | ![EFlatLydian](ChordEFlatLydianRootPosition.png) |
-| 2241 | [Eblyd(M7)](ChordEFlatTypeLydianMajorSeventh) | Eb, A, Bb, D | ![EFlatTypeLydianMajorSeventh](ChordEFlatTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Eblyd(M7)](ChordEFlatLydianMajorSeventh) | Eb, A, Bb, D | ![EFlatLydianMajorSeventh](ChordEFlatLydianMajorSeventhRootPosition.png) |
 | 67 | [Ebloc](ChordEFlatLocrian) | Eb, Fb, Bbb | ![EFlatLocrian](ChordEFlatLocrianRootPosition.png) |
 | 1057 | [EbQ](ChordEFlatQuartal) | Eb, Ab, Db | ![EFlatQuartal](ChordEFlatQuartalRootPosition.png) |
-| 2081 | [EbQ+](ChordEFlatTypeQuartalAugmented) | Eb, Ab, D | ![EFlatTypeQuartalAugmented](ChordEFlatTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [EbQ+](ChordEFlatQuartalAugmented) | Eb, Ab, D | ![EFlatQuartalAugmented](ChordEFlatQuartalAugmentedRootPosition.png) |
 | 585 | [Ebo7](ChordEFlatFullDiminishedSeventh) | Eb, Gb, Bbb, Dbb | ![EFlatFullDiminishedSeventh](ChordEFlatFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Ebø7](ChordEFlatHalfDiminishedSeventh) | Eb, Gb, Bbb, Db | ![EFlatHalfDiminishedSeventh](ChordEFlatHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Ebm7bb5](ChordEFlatMinorSeventhDoubleFlatFifth) | Eb, Gb, Ab, Db | ![EFlatMinorSeventhDoubleFlatFifth](ChordEFlatMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -509,10 +509,10 @@
 | 131 | [F#phryg](ChordFSharpPhrygian) | F#, G, C# | ![FSharpPhrygian](ChordFSharpPhrygianRootPosition.png) |
 | 2179 | [F#phryg+7](ChordFSharpPhrygianAddSeventh) | F#, G, C#, E# | ![FSharpPhrygianAddSeventh](ChordFSharpPhrygianAddSeventhRootPosition.png) |
 | 193 | [F#lyd](ChordFSharpLydian) | F#, B#, C# | ![FSharpLydian](ChordFSharpLydianRootPosition.png) |
-| 2241 | [F#lyd(M7)](ChordFSharpTypeLydianMajorSeventh) | F#, B#, C#, E# | ![FSharpTypeLydianMajorSeventh](ChordFSharpTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [F#lyd(M7)](ChordFSharpLydianMajorSeventh) | F#, B#, C#, E# | ![FSharpLydianMajorSeventh](ChordFSharpLydianMajorSeventhRootPosition.png) |
 | 67 | [F#loc](ChordFSharpLocrian) | F#, G, C | ![FSharpLocrian](ChordFSharpLocrianRootPosition.png) |
 | 1057 | [F#Q](ChordFSharpQuartal) | F#, B, E | ![FSharpQuartal](ChordFSharpQuartalRootPosition.png) |
-| 2081 | [F#Q+](ChordFSharpTypeQuartalAugmented) | F#, B, E# | ![FSharpTypeQuartalAugmented](ChordFSharpTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [F#Q+](ChordFSharpQuartalAugmented) | F#, B, E# | ![FSharpQuartalAugmented](ChordFSharpQuartalAugmentedRootPosition.png) |
 | 585 | [F#o7](ChordFSharpFullDiminishedSeventh) | F#, A, C, Eb | ![FSharpFullDiminishedSeventh](ChordFSharpFullDiminishedSeventhRootPosition.png) |
 | 1097 | [F#ø7](ChordFSharpHalfDiminishedSeventh) | F#, A, C, E | ![FSharpHalfDiminishedSeventh](ChordFSharpHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [F#m7bb5](ChordFSharpMinorSeventhDoubleFlatFifth) | F#, A, B, E | ![FSharpMinorSeventhDoubleFlatFifth](ChordFSharpMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -553,10 +553,10 @@
 | 131 | [Gphryg](ChordGNaturalPhrygian) | G, Ab, D | ![GNaturalPhrygian](ChordGNaturalPhrygianRootPosition.png) |
 | 2179 | [Gphryg+7](ChordGNaturalPhrygianAddSeventh) | G, Ab, D, F# | ![GNaturalPhrygianAddSeventh](ChordGNaturalPhrygianAddSeventhRootPosition.png) |
 | 193 | [Glyd](ChordGNaturalLydian) | G, C#, D | ![GNaturalLydian](ChordGNaturalLydianRootPosition.png) |
-| 2241 | [Glyd(M7)](ChordGNaturalTypeLydianMajorSeventh) | G, C#, D, F# | ![GNaturalTypeLydianMajorSeventh](ChordGNaturalTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Glyd(M7)](ChordGNaturalLydianMajorSeventh) | G, C#, D, F# | ![GNaturalLydianMajorSeventh](ChordGNaturalLydianMajorSeventhRootPosition.png) |
 | 67 | [Gloc](ChordGNaturalLocrian) | G, Ab, Db | ![GNaturalLocrian](ChordGNaturalLocrianRootPosition.png) |
 | 1057 | [GQ](ChordGNaturalQuartal) | G, C, F | ![GNaturalQuartal](ChordGNaturalQuartalRootPosition.png) |
-| 2081 | [GQ+](ChordGNaturalTypeQuartalAugmented) | G, C, F# | ![GNaturalTypeQuartalAugmented](ChordGNaturalTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [GQ+](ChordGNaturalQuartalAugmented) | G, C, F# | ![GNaturalQuartalAugmented](ChordGNaturalQuartalAugmentedRootPosition.png) |
 | 585 | [Go7](ChordGNaturalFullDiminishedSeventh) | G, Bb, Db, Fb | ![GNaturalFullDiminishedSeventh](ChordGNaturalFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Gø7](ChordGNaturalHalfDiminishedSeventh) | G, Bb, Db, F | ![GNaturalHalfDiminishedSeventh](ChordGNaturalHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Gm7bb5](ChordGNaturalMinorSeventhDoubleFlatFifth) | G, Bb, C, F | ![GNaturalMinorSeventhDoubleFlatFifth](ChordGNaturalMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -597,10 +597,10 @@
 | 131 | [G#phryg](ChordGSharpPhrygian) | G#, A, D# | ![GSharpPhrygian](ChordGSharpPhrygianRootPosition.png) |
 | 2179 | [G#phryg+7](ChordGSharpPhrygianAddSeventh) | G#, A, D#, F## | ![GSharpPhrygianAddSeventh](ChordGSharpPhrygianAddSeventhRootPosition.png) |
 | 193 | [G#lyd](ChordGSharpLydian) | G#, C##, D# | ![GSharpLydian](ChordGSharpLydianRootPosition.png) |
-| 2241 | [G#lyd(M7)](ChordGSharpTypeLydianMajorSeventh) | G#, C##, D#, F## | ![GSharpTypeLydianMajorSeventh](ChordGSharpTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [G#lyd(M7)](ChordGSharpLydianMajorSeventh) | G#, C##, D#, F## | ![GSharpLydianMajorSeventh](ChordGSharpLydianMajorSeventhRootPosition.png) |
 | 67 | [G#loc](ChordGSharpLocrian) | G#, A, D | ![GSharpLocrian](ChordGSharpLocrianRootPosition.png) |
 | 1057 | [G#Q](ChordGSharpQuartal) | G#, C#, F# | ![GSharpQuartal](ChordGSharpQuartalRootPosition.png) |
-| 2081 | [G#Q+](ChordGSharpTypeQuartalAugmented) | G#, C#, F## | ![GSharpTypeQuartalAugmented](ChordGSharpTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [G#Q+](ChordGSharpQuartalAugmented) | G#, C#, F## | ![GSharpQuartalAugmented](ChordGSharpQuartalAugmentedRootPosition.png) |
 | 585 | [G#o7](ChordGSharpFullDiminishedSeventh) | G#, B, D, F | ![GSharpFullDiminishedSeventh](ChordGSharpFullDiminishedSeventhRootPosition.png) |
 | 1097 | [G#ø7](ChordGSharpHalfDiminishedSeventh) | G#, B, D, F# | ![GSharpHalfDiminishedSeventh](ChordGSharpHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [G#m7bb5](ChordGSharpMinorSeventhDoubleFlatFifth) | G#, B, C#, F# | ![GSharpMinorSeventhDoubleFlatFifth](ChordGSharpMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -641,10 +641,10 @@
 | 131 | [Gbphryg](ChordGFlatPhrygian) | Gb, Abb, Db | ![GFlatPhrygian](ChordGFlatPhrygianRootPosition.png) |
 | 2179 | [Gbphryg+7](ChordGFlatPhrygianAddSeventh) | Gb, Abb, Db, F | ![GFlatPhrygianAddSeventh](ChordGFlatPhrygianAddSeventhRootPosition.png) |
 | 193 | [Gblyd](ChordGFlatLydian) | Gb, C, Db | ![GFlatLydian](ChordGFlatLydianRootPosition.png) |
-| 2241 | [Gblyd(M7)](ChordGFlatTypeLydianMajorSeventh) | Gb, C, Db, F | ![GFlatTypeLydianMajorSeventh](ChordGFlatTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Gblyd(M7)](ChordGFlatLydianMajorSeventh) | Gb, C, Db, F | ![GFlatLydianMajorSeventh](ChordGFlatLydianMajorSeventhRootPosition.png) |
 | 67 | [Gbloc](ChordGFlatLocrian) | Gb, Abb, Dbb | ![GFlatLocrian](ChordGFlatLocrianRootPosition.png) |
 | 1057 | [GbQ](ChordGFlatQuartal) | Gb, Cb, Fb | ![GFlatQuartal](ChordGFlatQuartalRootPosition.png) |
-| 2081 | [GbQ+](ChordGFlatTypeQuartalAugmented) | Gb, Cb, F | ![GFlatTypeQuartalAugmented](ChordGFlatTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [GbQ+](ChordGFlatQuartalAugmented) | Gb, Cb, F | ![GFlatQuartalAugmented](ChordGFlatQuartalAugmentedRootPosition.png) |
 | 585 | [Gbo7](ChordGFlatFullDiminishedSeventh) | Gb, Bbb, Dbb, Fbb | ![GFlatFullDiminishedSeventh](ChordGFlatFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Gbø7](ChordGFlatHalfDiminishedSeventh) | Gb, Bbb, Dbb, Fb | ![GFlatHalfDiminishedSeventh](ChordGFlatHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Gbm7bb5](ChordGFlatMinorSeventhDoubleFlatFifth) | Gb, Bbb, Cb, Fb | ![GFlatMinorSeventhDoubleFlatFifth](ChordGFlatMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -685,10 +685,10 @@
 | 131 | [A#phryg](ChordASharpPhrygian) | A#, B, E# | ![ASharpPhrygian](ChordASharpPhrygianRootPosition.png) |
 | 2179 | [A#phryg+7](ChordASharpPhrygianAddSeventh) | A#, B, E#, G## | ![ASharpPhrygianAddSeventh](ChordASharpPhrygianAddSeventhRootPosition.png) |
 | 193 | [A#lyd](ChordASharpLydian) | A#, D##, E# | ![ASharpLydian](ChordASharpLydianRootPosition.png) |
-| 2241 | [A#lyd(M7)](ChordASharpTypeLydianMajorSeventh) | A#, D##, E#, G## | ![ASharpTypeLydianMajorSeventh](ChordASharpTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [A#lyd(M7)](ChordASharpLydianMajorSeventh) | A#, D##, E#, G## | ![ASharpLydianMajorSeventh](ChordASharpLydianMajorSeventhRootPosition.png) |
 | 67 | [A#loc](ChordASharpLocrian) | A#, B, E | ![ASharpLocrian](ChordASharpLocrianRootPosition.png) |
 | 1057 | [A#Q](ChordASharpQuartal) | A#, D#, G# | ![ASharpQuartal](ChordASharpQuartalRootPosition.png) |
-| 2081 | [A#Q+](ChordASharpTypeQuartalAugmented) | A#, D#, G## | ![ASharpTypeQuartalAugmented](ChordASharpTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [A#Q+](ChordASharpQuartalAugmented) | A#, D#, G## | ![ASharpQuartalAugmented](ChordASharpQuartalAugmentedRootPosition.png) |
 | 585 | [A#o7](ChordASharpFullDiminishedSeventh) | A#, C#, E, G | ![ASharpFullDiminishedSeventh](ChordASharpFullDiminishedSeventhRootPosition.png) |
 | 1097 | [A#ø7](ChordASharpHalfDiminishedSeventh) | A#, C#, E, G# | ![ASharpHalfDiminishedSeventh](ChordASharpHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [A#m7bb5](ChordASharpMinorSeventhDoubleFlatFifth) | A#, C#, D#, G# | ![ASharpMinorSeventhDoubleFlatFifth](ChordASharpMinorSeventhDoubleFlatFifthRootPosition.png) |
@@ -729,10 +729,10 @@
 | 131 | [Abphryg](ChordAFlatPhrygian) | Ab, Bbb, Eb | ![AFlatPhrygian](ChordAFlatPhrygianRootPosition.png) |
 | 2179 | [Abphryg+7](ChordAFlatPhrygianAddSeventh) | Ab, Bbb, Eb, G | ![AFlatPhrygianAddSeventh](ChordAFlatPhrygianAddSeventhRootPosition.png) |
 | 193 | [Ablyd](ChordAFlatLydian) | Ab, D, Eb | ![AFlatLydian](ChordAFlatLydianRootPosition.png) |
-| 2241 | [Ablyd(M7)](ChordAFlatTypeLydianMajorSeventh) | Ab, D, Eb, G | ![AFlatTypeLydianMajorSeventh](ChordAFlatTypeLydianMajorSeventhRootPosition.png) |
+| 2241 | [Ablyd(M7)](ChordAFlatLydianMajorSeventh) | Ab, D, Eb, G | ![AFlatLydianMajorSeventh](ChordAFlatLydianMajorSeventhRootPosition.png) |
 | 67 | [Abloc](ChordAFlatLocrian) | Ab, Bbb, Ebb | ![AFlatLocrian](ChordAFlatLocrianRootPosition.png) |
 | 1057 | [AbQ](ChordAFlatQuartal) | Ab, Db, Gb | ![AFlatQuartal](ChordAFlatQuartalRootPosition.png) |
-| 2081 | [AbQ+](ChordAFlatTypeQuartalAugmented) | Ab, Db, G | ![AFlatTypeQuartalAugmented](ChordAFlatTypeQuartalAugmentedRootPosition.png) |
+| 2081 | [AbQ+](ChordAFlatQuartalAugmented) | Ab, Db, G | ![AFlatQuartalAugmented](ChordAFlatQuartalAugmentedRootPosition.png) |
 | 585 | [Abo7](ChordAFlatFullDiminishedSeventh) | Ab, Cb, Ebb, Gbb | ![AFlatFullDiminishedSeventh](ChordAFlatFullDiminishedSeventhRootPosition.png) |
 | 1097 | [Abø7](ChordAFlatHalfDiminishedSeventh) | Ab, Cb, Ebb, Gb | ![AFlatHalfDiminishedSeventh](ChordAFlatHalfDiminishedSeventhRootPosition.png) |
 | 1065 | [Abm7bb5](ChordAFlatMinorSeventhDoubleFlatFifth) | Ab, Cb, Db, Gb | ![AFlatMinorSeventhDoubleFlatFifth](ChordAFlatMinorSeventhDoubleFlatFifthRootPosition.png) |

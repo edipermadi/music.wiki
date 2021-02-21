@@ -104,7 +104,7 @@ E
 | C# | [C#sus2](ChordCSharpSuspendedSecond) | ![C#sus2](ChordCSharpSuspendedSecondRootPosition.png) |
 | C# | [C#sus4](ChordCSharpSuspendedFourth) | ![C#sus4](ChordCSharpSuspendedFourthRootPosition.png) |
 | C# | [C#sus4##5](ChordCSharpSuspendedFourthDoubleSharpFifth) | ![C#sus4##5](ChordCSharpSuspendedFourthDoubleSharpFifthRootPosition.png) |
-| C# | [C#Q+](ChordCSharpTypeQuartalAugmented) | ![C#Q+](ChordCSharpTypeQuartalAugmentedRootPosition.png) |
+| C# | [C#Q+](ChordCSharpQuartalAugmented) | ![C#Q+](ChordCSharpQuartalAugmentedRootPosition.png) |
 | C# | [C#m(M7)](ChordCSharpMinorMajorSeventh) | ![C#m(M7)](ChordCSharpMinorMajorSeventhRootPosition.png) |
 | C# | [C#7sus2b5](ChordCSharpDominantSeventhSuspendedSecondFlatFifth) | ![C#7sus2b5](ChordCSharpDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | C# | [C#M7(sus2)](ChordCSharpMajorSeventhSuspendedSecond) | ![C#M7(sus2)](ChordCSharpMajorSeventhSuspendedSecondRootPosition.png) |

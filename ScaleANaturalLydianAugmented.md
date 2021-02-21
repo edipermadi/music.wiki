@@ -104,7 +104,7 @@ A
 | F# | [F#sus2](ChordFSharpSuspendedSecond) | ![F#sus2](ChordFSharpSuspendedSecondRootPosition.png) |
 | F# | [F#sus4](ChordFSharpSuspendedFourth) | ![F#sus4](ChordFSharpSuspendedFourthRootPosition.png) |
 | F# | [F#sus4##5](ChordFSharpSuspendedFourthDoubleSharpFifth) | ![F#sus4##5](ChordFSharpSuspendedFourthDoubleSharpFifthRootPosition.png) |
-| F# | [F#Q+](ChordFSharpTypeQuartalAugmented) | ![F#Q+](ChordFSharpTypeQuartalAugmentedRootPosition.png) |
+| F# | [F#Q+](ChordFSharpQuartalAugmented) | ![F#Q+](ChordFSharpQuartalAugmentedRootPosition.png) |
 | F# | [F#m(M7)](ChordFSharpMinorMajorSeventh) | ![F#m(M7)](ChordFSharpMinorMajorSeventhRootPosition.png) |
 | F# | [F#7sus2b5](ChordFSharpDominantSeventhSuspendedSecondFlatFifth) | ![F#7sus2b5](ChordFSharpDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | F# | [F#M7(sus2)](ChordFSharpMajorSeventhSuspendedSecond) | ![F#M7(sus2)](ChordFSharpMajorSeventhSuspendedSecondRootPosition.png) |
