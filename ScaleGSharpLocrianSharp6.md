@@ -89,6 +89,7 @@ G#
 | D | [DMb5](ChordDNaturalMajorFlatFifth) | ![DMb5](ChordDNaturalMajorFlatFifthRootPosition.png) |
 | D | [DM](ChordDNaturalMajor) | ![DM](ChordDNaturalMajorRootPosition.png) |
 | D | [DM##5](ChordDNaturalMajorDoubleSharpFifth) | ![DM##5](ChordDNaturalMajorDoubleSharpFifthRootPosition.png) |
+| D | [DM(add(#4))](ChordDNaturalMajorAddSharpFourth) | ![DM(add(#4))](ChordDNaturalMajorAddSharpFourthRootPosition.png) |
 | D | [Dlyd](ChordDNaturalLydian) | ![Dlyd](ChordDNaturalLydianRootPosition.png) |
 | D | [Dlyd(M7)](ChordDNaturalLydianMajorSeventh) | ![Dlyd(M7)](ChordDNaturalLydianMajorSeventhRootPosition.png) |
 | D | [Do7](ChordDNaturalFullDiminishedSeventh) | ![Do7](ChordDNaturalFullDiminishedSeventhRootPosition.png) |

@@ -107,6 +107,7 @@ G#
 | E | [EMb5](ChordENaturalMajorFlatFifth) | ![EMb5](ChordENaturalMajorFlatFifthRootPosition.png) |
 | E | [EM](ChordENaturalMajor) | ![EM](ChordENaturalMajorRootPosition.png) |
 | E | [EM##5](ChordENaturalMajorDoubleSharpFifth) | ![EM##5](ChordENaturalMajorDoubleSharpFifthRootPosition.png) |
+| E | [EM(add(#4))](ChordENaturalMajorAddSharpFourth) | ![EM(add(#4))](ChordENaturalMajorAddSharpFourthRootPosition.png) |
 | E | [Elyd](ChordENaturalLydian) | ![Elyd](ChordENaturalLydianRootPosition.png) |
 | E | [Elyd(M7)](ChordENaturalLydianMajorSeventh) | ![Elyd(M7)](ChordENaturalLydianMajorSeventhRootPosition.png) |
 | E | [Eo7](ChordENaturalFullDiminishedSeventh) | ![Eo7](ChordENaturalFullDiminishedSeventhRootPosition.png) |

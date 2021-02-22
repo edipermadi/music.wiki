@@ -95,6 +95,7 @@ Gb
 | Dbb | [CMb5](ChordCNaturalMajorFlatFifth) | ![CMb5](ChordCNaturalMajorFlatFifthRootPosition.png) |
 | Dbb | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajorRootPosition.png) |
 | Dbb | [CM##5](ChordCNaturalMajorDoubleSharpFifth) | ![CM##5](ChordCNaturalMajorDoubleSharpFifthRootPosition.png) |
+| Dbb | [CM(add(#4))](ChordCNaturalMajorAddSharpFourth) | ![CM(add(#4))](ChordCNaturalMajorAddSharpFourthRootPosition.png) |
 | Dbb | [Csus2b5](ChordCNaturalSuspendedSecondFlatFifth) | ![Csus2b5](ChordCNaturalSuspendedSecondFlatFifthRootPosition.png) |
 | Dbb | [Csus2](ChordCNaturalSuspendedSecond) | ![Csus2](ChordCNaturalSuspendedSecondRootPosition.png) |
 | Dbb | [Clyd](ChordCNaturalLydian) | ![Clyd](ChordCNaturalLydianRootPosition.png) |

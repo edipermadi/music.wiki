@@ -119,6 +119,7 @@ Gb
 | Fbb | [EbMb5](ChordEFlatMajorFlatFifth) | ![EbMb5](ChordEFlatMajorFlatFifthRootPosition.png) |
 | Fbb | [EbM](ChordEFlatMajor) | ![EbM](ChordEFlatMajorRootPosition.png) |
 | Fbb | [EbM##5](ChordEFlatMajorDoubleSharpFifth) | ![EbM##5](ChordEFlatMajorDoubleSharpFifthRootPosition.png) |
+| Fbb | [EbM(add(#4))](ChordEFlatMajorAddSharpFourth) | ![EbM(add(#4))](ChordEFlatMajorAddSharpFourthRootPosition.png) |
 | Fbb | [Eblyd](ChordEFlatLydian) | ![Eblyd](ChordEFlatLydianRootPosition.png) |
 | Fbb | [Eblyd(M7)](ChordEFlatLydianMajorSeventh) | ![Eblyd(M7)](ChordEFlatLydianMajorSeventhRootPosition.png) |
 | Fbb | [Ebo7](ChordEFlatFullDiminishedSeventh) | ![Ebo7](ChordEFlatFullDiminishedSeventhRootPosition.png) |

@@ -114,6 +114,7 @@ Eb
 | Cb | [BMb5](ChordBNaturalMajorFlatFifth) | ![BMb5](ChordBNaturalMajorFlatFifthRootPosition.png) |
 | Cb | [BM](ChordBNaturalMajor) | ![BM](ChordBNaturalMajorRootPosition.png) |
 | Cb | [BM##5](ChordBNaturalMajorDoubleSharpFifth) | ![BM##5](ChordBNaturalMajorDoubleSharpFifthRootPosition.png) |
+| Cb | [BM(add(#4))](ChordBNaturalMajorAddSharpFourth) | ![BM(add(#4))](ChordBNaturalMajorAddSharpFourthRootPosition.png) |
 | Cb | [Bsus2b5](ChordBNaturalSuspendedSecondFlatFifth) | ![Bsus2b5](ChordBNaturalSuspendedSecondFlatFifthRootPosition.png) |
 | Cb | [Bsus2](ChordBNaturalSuspendedSecond) | ![Bsus2](ChordBNaturalSuspendedSecondRootPosition.png) |
 | Cb | [Blyd](ChordBNaturalLydian) | ![Blyd](ChordBNaturalLydianRootPosition.png) |

@@ -131,6 +131,7 @@ B
 | A | [AMb5](ChordANaturalMajorFlatFifth) | ![AMb5](ChordANaturalMajorFlatFifthRootPosition.png) |
 | A | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajorRootPosition.png) |
 | A | [AM##5](ChordANaturalMajorDoubleSharpFifth) | ![AM##5](ChordANaturalMajorDoubleSharpFifthRootPosition.png) |
+| A | [AM(add(#4))](ChordANaturalMajorAddSharpFourth) | ![AM(add(#4))](ChordANaturalMajorAddSharpFourthRootPosition.png) |
 | A | [Asus2b5](ChordANaturalSuspendedSecondFlatFifth) | ![Asus2b5](ChordANaturalSuspendedSecondFlatFifthRootPosition.png) |
 | A | [Asus2](ChordANaturalSuspendedSecond) | ![Asus2](ChordANaturalSuspendedSecondRootPosition.png) |
 | A | [Alyd](ChordANaturalLydian) | ![Alyd](ChordANaturalLydianRootPosition.png) |

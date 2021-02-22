@@ -62,6 +62,7 @@ Gb
 | Bbb | [AMb5](ChordANaturalMajorFlatFifth) | ![AMb5](ChordANaturalMajorFlatFifthRootPosition.png) |
 | Bbb | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajorRootPosition.png) |
 | Bbb | [AM##5](ChordANaturalMajorDoubleSharpFifth) | ![AM##5](ChordANaturalMajorDoubleSharpFifthRootPosition.png) |
+| Bbb | [AM(add(#4))](ChordANaturalMajorAddSharpFourth) | ![AM(add(#4))](ChordANaturalMajorAddSharpFourthRootPosition.png) |
 | Bbb | [Asus2b5](ChordANaturalSuspendedSecondFlatFifth) | ![Asus2b5](ChordANaturalSuspendedSecondFlatFifthRootPosition.png) |
 | Bbb | [Asus2](ChordANaturalSuspendedSecond) | ![Asus2](ChordANaturalSuspendedSecondRootPosition.png) |
 | Bbb | [Alyd](ChordANaturalLydian) | ![Alyd](ChordANaturalLydianRootPosition.png) |

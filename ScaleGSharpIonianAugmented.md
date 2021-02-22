@@ -76,6 +76,7 @@ G#
 | C# | [C#Mb5](ChordCSharpMajorFlatFifth) | ![C#Mb5](ChordCSharpMajorFlatFifthRootPosition.png) |
 | C# | [C#M](ChordCSharpMajor) | ![C#M](ChordCSharpMajorRootPosition.png) |
 | C# | [C#M##5](ChordCSharpMajorDoubleSharpFifth) | ![C#M##5](ChordCSharpMajorDoubleSharpFifthRootPosition.png) |
+| C# | [C#M(add(#4))](ChordCSharpMajorAddSharpFourth) | ![C#M(add(#4))](ChordCSharpMajorAddSharpFourthRootPosition.png) |
 | C# | [C#lyd](ChordCSharpLydian) | ![C#lyd](ChordCSharpLydianRootPosition.png) |
 | C# | [C#lyd(M7)](ChordCSharpLydianMajorSeventh) | ![C#lyd(M7)](ChordCSharpLydianMajorSeventhRootPosition.png) |
 | C# | [C#o7](ChordCSharpFullDiminishedSeventh) | ![C#o7](ChordCSharpFullDiminishedSeventhRootPosition.png) |

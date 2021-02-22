@@ -46,6 +46,7 @@ B
 | C | [CMb5](ChordCNaturalMajorFlatFifth) | ![CMb5](ChordCNaturalMajorFlatFifthRootPosition.png) |
 | C | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajorRootPosition.png) |
 | C | [CM##5](ChordCNaturalMajorDoubleSharpFifth) | ![CM##5](ChordCNaturalMajorDoubleSharpFifthRootPosition.png) |
+| C | [CM(add(#4))](ChordCNaturalMajorAddSharpFourth) | ![CM(add(#4))](ChordCNaturalMajorAddSharpFourthRootPosition.png) |
 | C | [Clyd](ChordCNaturalLydian) | ![Clyd](ChordCNaturalLydianRootPosition.png) |
 | C | [Clyd(M7)](ChordCNaturalLydianMajorSeventh) | ![Clyd(M7)](ChordCNaturalLydianMajorSeventhRootPosition.png) |
 | C | [Co7](ChordCNaturalFullDiminishedSeventh) | ![Co7](ChordCNaturalFullDiminishedSeventhRootPosition.png) |

@@ -60,6 +60,7 @@ Db
 | Fb | [EMb5](ChordENaturalMajorFlatFifth) | ![EMb5](ChordENaturalMajorFlatFifthRootPosition.png) |
 | Fb | [EM](ChordENaturalMajor) | ![EM](ChordENaturalMajorRootPosition.png) |
 | Fb | [EM##5](ChordENaturalMajorDoubleSharpFifth) | ![EM##5](ChordENaturalMajorDoubleSharpFifthRootPosition.png) |
+| Fb | [EM(add(#4))](ChordENaturalMajorAddSharpFourth) | ![EM(add(#4))](ChordENaturalMajorAddSharpFourthRootPosition.png) |
 | Fb | [Elyd](ChordENaturalLydian) | ![Elyd](ChordENaturalLydianRootPosition.png) |
 | Fb | [Elyd(M7)](ChordENaturalLydianMajorSeventh) | ![Elyd(M7)](ChordENaturalLydianMajorSeventhRootPosition.png) |
 | Fb | [Eo7](ChordENaturalFullDiminishedSeventh) | ![Eo7](ChordENaturalFullDiminishedSeventhRootPosition.png) |

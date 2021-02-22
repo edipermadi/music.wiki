@@ -81,6 +81,7 @@ C#
 | F# | [F#Mb5](ChordFSharpMajorFlatFifth) | ![F#Mb5](ChordFSharpMajorFlatFifthRootPosition.png) |
 | F# | [F#M](ChordFSharpMajor) | ![F#M](ChordFSharpMajorRootPosition.png) |
 | F# | [F#M##5](ChordFSharpMajorDoubleSharpFifth) | ![F#M##5](ChordFSharpMajorDoubleSharpFifthRootPosition.png) |
+| F# | [F#M(add(#4))](ChordFSharpMajorAddSharpFourth) | ![F#M(add(#4))](ChordFSharpMajorAddSharpFourthRootPosition.png) |
 | F# | [F#sus2b5](ChordFSharpSuspendedSecondFlatFifth) | ![F#sus2b5](ChordFSharpSuspendedSecondFlatFifthRootPosition.png) |
 | F# | [F#sus2](ChordFSharpSuspendedSecond) | ![F#sus2](ChordFSharpSuspendedSecondRootPosition.png) |
 | F# | [F#lyd](ChordFSharpLydian) | ![F#lyd](ChordFSharpLydianRootPosition.png) |

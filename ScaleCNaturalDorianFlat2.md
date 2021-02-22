@@ -56,6 +56,7 @@ C
 | Eb | [EbMb5](ChordEFlatMajorFlatFifth) | ![EbMb5](ChordEFlatMajorFlatFifthRootPosition.png) |
 | Eb | [EbM](ChordEFlatMajor) | ![EbM](ChordEFlatMajorRootPosition.png) |
 | Eb | [EbM##5](ChordEFlatMajorDoubleSharpFifth) | ![EbM##5](ChordEFlatMajorDoubleSharpFifthRootPosition.png) |
+| Eb | [EbM(add(#4))](ChordEFlatMajorAddSharpFourth) | ![EbM(add(#4))](ChordEFlatMajorAddSharpFourthRootPosition.png) |
 | Eb | [Ebsus2b5](ChordEFlatSuspendedSecondFlatFifth) | ![Ebsus2b5](ChordEFlatSuspendedSecondFlatFifthRootPosition.png) |
 | Eb | [Ebsus2](ChordEFlatSuspendedSecond) | ![Ebsus2](ChordEFlatSuspendedSecondRootPosition.png) |
 | Eb | [Eblyd](ChordEFlatLydian) | ![Eblyd](ChordEFlatLydianRootPosition.png) |

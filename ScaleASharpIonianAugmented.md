@@ -76,6 +76,7 @@ A#
 | D# | [D#Mb5](ChordDSharpMajorFlatFifth) | ![D#Mb5](ChordDSharpMajorFlatFifthRootPosition.png) |
 | D# | [D#M](ChordDSharpMajor) | ![D#M](ChordDSharpMajorRootPosition.png) |
 | D# | [D#M##5](ChordDSharpMajorDoubleSharpFifth) | ![D#M##5](ChordDSharpMajorDoubleSharpFifthRootPosition.png) |
+| D# | [D#M(add(#4))](ChordDSharpMajorAddSharpFourth) | ![D#M(add(#4))](ChordDSharpMajorAddSharpFourthRootPosition.png) |
 | D# | [D#lyd](ChordDSharpLydian) | ![D#lyd](ChordDSharpLydianRootPosition.png) |
 | D# | [D#lyd(M7)](ChordDSharpLydianMajorSeventh) | ![D#lyd(M7)](ChordDSharpLydianMajorSeventhRootPosition.png) |
 | D# | [D#o7](ChordDSharpFullDiminishedSeventh) | ![D#o7](ChordDSharpFullDiminishedSeventhRootPosition.png) |
