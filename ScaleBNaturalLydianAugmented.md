@@ -50,6 +50,7 @@ B
 | C# | [C#7sus2b5](ChordCSharpDominantSeventhSuspendedSecondFlatFifth) | ![C#7sus2b5](ChordCSharpDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | C# | [C#7sus2](ChordCSharpDominantSeventhSuspendedSecond) | ![C#7sus2](ChordCSharpDominantSeventhSuspendedSecondRootPosition.png) |
 | C# | [C#7](ChordCSharpDominantSeventh) | ![C#7](ChordCSharpDominantSeventhRootPosition.png) |
+| C# | [C#7add(#4)](ChordCSharpDominantSeventhAddSharpFourth) | ![C#7add(#4)](ChordCSharpDominantSeventhAddSharpFourthRootPosition.png) |
 ### D#
 
 | Root | Name | Illustration |

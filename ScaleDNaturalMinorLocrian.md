@@ -110,6 +110,7 @@ D
 | Bb | [Bb7sus2b5](ChordBFlatDominantSeventhSuspendedSecondFlatFifth) | ![Bb7sus2b5](ChordBFlatDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Bb | [Bb7sus2](ChordBFlatDominantSeventhSuspendedSecond) | ![Bb7sus2](ChordBFlatDominantSeventhSuspendedSecondRootPosition.png) |
 | Bb | [Bb7](ChordBFlatDominantSeventh) | ![Bb7](ChordBFlatDominantSeventhRootPosition.png) |
+| Bb | [Bb7add(#4)](ChordBFlatDominantSeventhAddSharpFourth) | ![Bb7add(#4)](ChordBFlatDominantSeventhAddSharpFourthRootPosition.png) |
 ### C
 
 | Root | Name | Illustration |

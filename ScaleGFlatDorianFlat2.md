@@ -64,6 +64,7 @@ Gb
 | Bbb | [A7sus2b5](ChordANaturalDominantSeventhSuspendedSecondFlatFifth) | ![A7sus2b5](ChordANaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Bbb | [A7sus2](ChordANaturalDominantSeventhSuspendedSecond) | ![A7sus2](ChordANaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | Bbb | [A7](ChordANaturalDominantSeventh) | ![A7](ChordANaturalDominantSeventhRootPosition.png) |
+| Bbb | [A7add(#4)](ChordANaturalDominantSeventhAddSharpFourth) | ![A7add(#4)](ChordANaturalDominantSeventhAddSharpFourthRootPosition.png) |
 ### Cb
 
 | Root | Name | Illustration |

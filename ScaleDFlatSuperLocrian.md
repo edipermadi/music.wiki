@@ -94,6 +94,7 @@ Db
 | Abb | [G7sus2b5](ChordGNaturalDominantSeventhSuspendedSecondFlatFifth) | ![G7sus2b5](ChordGNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Abb | [G7sus2](ChordGNaturalDominantSeventhSuspendedSecond) | ![G7sus2](ChordGNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | Abb | [G7](ChordGNaturalDominantSeventh) | ![G7](ChordGNaturalDominantSeventhRootPosition.png) |
+| Abb | [G7add(#4)](ChordGNaturalDominantSeventhAddSharpFourth) | ![G7add(#4)](ChordGNaturalDominantSeventhAddSharpFourthRootPosition.png) |
 ### Bbb
 
 | Root | Name | Illustration |

@@ -128,3 +128,4 @@ Eb
 | Db | [Db7sus2b5](ChordDFlatDominantSeventhSuspendedSecondFlatFifth) | ![Db7sus2b5](ChordDFlatDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Db | [Db7sus2](ChordDFlatDominantSeventhSuspendedSecond) | ![Db7sus2](ChordDFlatDominantSeventhSuspendedSecondRootPosition.png) |
 | Db | [Db7](ChordDFlatDominantSeventh) | ![Db7](ChordDFlatDominantSeventhRootPosition.png) |
+| Db | [Db7add(#4)](ChordDFlatDominantSeventhAddSharpFourth) | ![Db7add(#4)](ChordDFlatDominantSeventhAddSharpFourthRootPosition.png) |

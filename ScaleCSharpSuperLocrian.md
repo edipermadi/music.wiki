@@ -94,6 +94,7 @@ C#
 | G | [G7sus2b5](ChordGNaturalDominantSeventhSuspendedSecondFlatFifth) | ![G7sus2b5](ChordGNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | G | [G7sus2](ChordGNaturalDominantSeventhSuspendedSecond) | ![G7sus2](ChordGNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | G | [G7](ChordGNaturalDominantSeventh) | ![G7](ChordGNaturalDominantSeventhRootPosition.png) |
+| G | [G7add(#4)](ChordGNaturalDominantSeventhAddSharpFourth) | ![G7add(#4)](ChordGNaturalDominantSeventhAddSharpFourthRootPosition.png) |
 ### A
 
 | Root | Name | Illustration |

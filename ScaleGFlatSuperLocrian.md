@@ -94,6 +94,7 @@ Gb
 | Dbb | [C7sus2b5](ChordCNaturalDominantSeventhSuspendedSecondFlatFifth) | ![C7sus2b5](ChordCNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Dbb | [C7sus2](ChordCNaturalDominantSeventhSuspendedSecond) | ![C7sus2](ChordCNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | Dbb | [C7](ChordCNaturalDominantSeventh) | ![C7](ChordCNaturalDominantSeventhRootPosition.png) |
+| Dbb | [C7add(#4)](ChordCNaturalDominantSeventhAddSharpFourth) | ![C7add(#4)](ChordCNaturalDominantSeventhAddSharpFourthRootPosition.png) |
 ### Ebb
 
 | Root | Name | Illustration |

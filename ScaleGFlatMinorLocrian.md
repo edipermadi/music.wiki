@@ -110,6 +110,7 @@ Gb
 | Ebb | [D7sus2b5](ChordDNaturalDominantSeventhSuspendedSecondFlatFifth) | ![D7sus2b5](ChordDNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Ebb | [D7sus2](ChordDNaturalDominantSeventhSuspendedSecond) | ![D7sus2](ChordDNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | Ebb | [D7](ChordDNaturalDominantSeventh) | ![D7](ChordDNaturalDominantSeventhRootPosition.png) |
+| Ebb | [D7add(#4)](ChordDNaturalDominantSeventhAddSharpFourth) | ![D7add(#4)](ChordDNaturalDominantSeventhAddSharpFourthRootPosition.png) |
 ### Fb
 
 | Root | Name | Illustration |

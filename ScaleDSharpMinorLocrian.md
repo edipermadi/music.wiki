@@ -110,6 +110,7 @@ D#
 | B | [B7sus2b5](ChordBNaturalDominantSeventhSuspendedSecondFlatFifth) | ![B7sus2b5](ChordBNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | B | [B7sus2](ChordBNaturalDominantSeventhSuspendedSecond) | ![B7sus2](ChordBNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | B | [B7](ChordBNaturalDominantSeventh) | ![B7](ChordBNaturalDominantSeventhRootPosition.png) |
+| B | [B7add(#4)](ChordBNaturalDominantSeventhAddSharpFourth) | ![B7add(#4)](ChordBNaturalDominantSeventhAddSharpFourthRootPosition.png) |
 ### C#
 
 | Root | Name | Illustration |

@@ -50,6 +50,7 @@ A#
 | B# | [C7sus2b5](ChordCNaturalDominantSeventhSuspendedSecondFlatFifth) | ![C7sus2b5](ChordCNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | B# | [C7sus2](ChordCNaturalDominantSeventhSuspendedSecond) | ![C7sus2](ChordCNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | B# | [C7](ChordCNaturalDominantSeventh) | ![C7](ChordCNaturalDominantSeventhRootPosition.png) |
+| B# | [C7add(#4)](ChordCNaturalDominantSeventhAddSharpFourth) | ![C7add(#4)](ChordCNaturalDominantSeventhAddSharpFourthRootPosition.png) |
 ### C##
 
 | Root | Name | Illustration |

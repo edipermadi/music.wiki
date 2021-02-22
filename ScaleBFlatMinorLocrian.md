@@ -110,6 +110,7 @@ Bb
 | Gb | [Gb7sus2b5](ChordGFlatDominantSeventhSuspendedSecondFlatFifth) | ![Gb7sus2b5](ChordGFlatDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Gb | [Gb7sus2](ChordGFlatDominantSeventhSuspendedSecond) | ![Gb7sus2](ChordGFlatDominantSeventhSuspendedSecondRootPosition.png) |
 | Gb | [Gb7](ChordGFlatDominantSeventh) | ![Gb7](ChordGFlatDominantSeventhRootPosition.png) |
+| Gb | [Gb7add(#4)](ChordGFlatDominantSeventhAddSharpFourth) | ![Gb7add(#4)](ChordGFlatDominantSeventhAddSharpFourthRootPosition.png) |
 ### Ab
 
 | Root | Name | Illustration |

@@ -128,3 +128,4 @@ B
 | A | [A7sus2b5](ChordANaturalDominantSeventhSuspendedSecondFlatFifth) | ![A7sus2b5](ChordANaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | A | [A7sus2](ChordANaturalDominantSeventhSuspendedSecond) | ![A7sus2](ChordANaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | A | [A7](ChordANaturalDominantSeventh) | ![A7](ChordANaturalDominantSeventhRootPosition.png) |
+| A | [A7add(#4)](ChordANaturalDominantSeventhAddSharpFourth) | ![A7add(#4)](ChordANaturalDominantSeventhAddSharpFourthRootPosition.png) |

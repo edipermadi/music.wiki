@@ -81,6 +81,7 @@ C#
 | F# | [F#7sus2b5](ChordFSharpDominantSeventhSuspendedSecondFlatFifth) | ![F#7sus2b5](ChordFSharpDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | F# | [F#7sus2](ChordFSharpDominantSeventhSuspendedSecond) | ![F#7sus2](ChordFSharpDominantSeventhSuspendedSecondRootPosition.png) |
 | F# | [F#7](ChordFSharpDominantSeventh) | ![F#7](ChordFSharpDominantSeventhRootPosition.png) |
+| F# | [F#7add(#4)](ChordFSharpDominantSeventhAddSharpFourth) | ![F#7add(#4)](ChordFSharpDominantSeventhAddSharpFourthRootPosition.png) |
 ### G#
 
 | Root | Name | Illustration |

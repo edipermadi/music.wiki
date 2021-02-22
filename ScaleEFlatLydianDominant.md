@@ -37,6 +37,7 @@ Eb
 | Eb | [Eb7sus2b5](ChordEFlatDominantSeventhSuspendedSecondFlatFifth) | ![Eb7sus2b5](ChordEFlatDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | Eb | [Eb7sus2](ChordEFlatDominantSeventhSuspendedSecond) | ![Eb7sus2](ChordEFlatDominantSeventhSuspendedSecondRootPosition.png) |
 | Eb | [Eb7](ChordEFlatDominantSeventh) | ![Eb7](ChordEFlatDominantSeventhRootPosition.png) |
+| Eb | [Eb7add(#4)](ChordEFlatDominantSeventhAddSharpFourth) | ![Eb7add(#4)](ChordEFlatDominantSeventhAddSharpFourthRootPosition.png) |
 ### F
 
 | Root | Name | Illustration |

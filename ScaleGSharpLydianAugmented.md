@@ -50,6 +50,7 @@ G#
 | A# | [A#7sus2b5](ChordASharpDominantSeventhSuspendedSecondFlatFifth) | ![A#7sus2b5](ChordASharpDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | A# | [A#7sus2](ChordASharpDominantSeventhSuspendedSecond) | ![A#7sus2](ChordASharpDominantSeventhSuspendedSecondRootPosition.png) |
 | A# | [A#7](ChordASharpDominantSeventh) | ![A#7](ChordASharpDominantSeventhRootPosition.png) |
+| A# | [A#7add(#4)](ChordASharpDominantSeventhAddSharpFourth) | ![A#7add(#4)](ChordASharpDominantSeventhAddSharpFourthRootPosition.png) |
 ### B#
 
 | Root | Name | Illustration |

@@ -128,3 +128,4 @@ D
 | C | [C7sus2b5](ChordCNaturalDominantSeventhSuspendedSecondFlatFifth) | ![C7sus2b5](ChordCNaturalDominantSeventhSuspendedSecondFlatFifthRootPosition.png) |
 | C | [C7sus2](ChordCNaturalDominantSeventhSuspendedSecond) | ![C7sus2](ChordCNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | C | [C7](ChordCNaturalDominantSeventh) | ![C7](ChordCNaturalDominantSeventhRootPosition.png) |
+| C | [C7add(#4)](ChordCNaturalDominantSeventhAddSharpFourth) | ![C7add(#4)](ChordCNaturalDominantSeventhAddSharpFourthRootPosition.png) |
