@@ -96,6 +96,7 @@ B
 | F# | [F#Q](ChordFSharpQuartal) | ![F#Q](ChordFSharpQuartalRootPosition.png) |
 | F# | [F#7sus4](ChordFSharpDominantSeventhSuspendedFourth) | ![F#7sus4](ChordFSharpDominantSeventhSuspendedFourthRootPosition.png) |
 | F# | [F#7](ChordFSharpDominantSeventh) | ![F#7](ChordFSharpDominantSeventhRootPosition.png) |
+| F# | [F#7add4](ChordFSharpDominantSeventhAddFourth) | ![F#7add4](ChordFSharpDominantSeventhAddFourthRootPosition.png) |
 | F# | [F#+7](ChordFSharpAugmentedAugmentedSeventh) | ![F#+7](ChordFSharpAugmentedAugmentedSeventhRootPosition.png) |
 ### G
 

@@ -38,6 +38,7 @@ C#
 | C# | [C#7sus2](ChordCSharpDominantSeventhSuspendedSecond) | ![C#7sus2](ChordCSharpDominantSeventhSuspendedSecondRootPosition.png) |
 | C# | [C#7sus4](ChordCSharpDominantSeventhSuspendedFourth) | ![C#7sus4](ChordCSharpDominantSeventhSuspendedFourthRootPosition.png) |
 | C# | [C#7](ChordCSharpDominantSeventh) | ![C#7](ChordCSharpDominantSeventhRootPosition.png) |
+| C# | [C#7add4](ChordCSharpDominantSeventhAddFourth) | ![C#7add4](ChordCSharpDominantSeventhAddFourthRootPosition.png) |
 ### D#
 
 | Root | Name | Illustration |

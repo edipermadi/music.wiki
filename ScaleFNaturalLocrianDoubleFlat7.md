@@ -108,6 +108,7 @@ F
 | Db | [DbQ](ChordDFlatQuartal) | ![DbQ](ChordDFlatQuartalRootPosition.png) |
 | Db | [Db7sus4](ChordDFlatDominantSeventhSuspendedFourth) | ![Db7sus4](ChordDFlatDominantSeventhSuspendedFourthRootPosition.png) |
 | Db | [Db7](ChordDFlatDominantSeventh) | ![Db7](ChordDFlatDominantSeventhRootPosition.png) |
+| Db | [Db7add4](ChordDFlatDominantSeventhAddFourth) | ![Db7add4](ChordDFlatDominantSeventhAddFourthRootPosition.png) |
 ### Ebb
 
 | Root | Name | Illustration |

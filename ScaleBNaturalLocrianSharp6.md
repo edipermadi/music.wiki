@@ -78,6 +78,7 @@ B
 | E | [EQ](ChordENaturalQuartal) | ![EQ](ChordENaturalQuartalRootPosition.png) |
 | E | [E7sus4](ChordENaturalDominantSeventhSuspendedFourth) | ![E7sus4](ChordENaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | E | [E7](ChordENaturalDominantSeventh) | ![E7](ChordENaturalDominantSeventhRootPosition.png) |
+| E | [E7add4](ChordENaturalDominantSeventhAddFourth) | ![E7add4](ChordENaturalDominantSeventhAddFourthRootPosition.png) |
 | E | [E+7](ChordENaturalAugmentedAugmentedSeventh) | ![E+7](ChordENaturalAugmentedAugmentedSeventhRootPosition.png) |
 ### F
 

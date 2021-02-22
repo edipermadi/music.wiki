@@ -119,6 +119,7 @@ Db
 | Bbb | [A7sus2](ChordANaturalDominantSeventhSuspendedSecond) | ![A7sus2](ChordANaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | Bbb | [A7sus4](ChordANaturalDominantSeventhSuspendedFourth) | ![A7sus4](ChordANaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | Bbb | [A7](ChordANaturalDominantSeventh) | ![A7](ChordANaturalDominantSeventhRootPosition.png) |
+| Bbb | [A7add4](ChordANaturalDominantSeventhAddFourth) | ![A7add4](ChordANaturalDominantSeventhAddFourthRootPosition.png) |
 ### Cb
 
 | Root | Name | Illustration |

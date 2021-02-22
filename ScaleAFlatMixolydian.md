@@ -38,6 +38,7 @@ Ab
 | Ab | [Ab7sus2](ChordAFlatDominantSeventhSuspendedSecond) | ![Ab7sus2](ChordAFlatDominantSeventhSuspendedSecondRootPosition.png) |
 | Ab | [Ab7sus4](ChordAFlatDominantSeventhSuspendedFourth) | ![Ab7sus4](ChordAFlatDominantSeventhSuspendedFourthRootPosition.png) |
 | Ab | [Ab7](ChordAFlatDominantSeventh) | ![Ab7](ChordAFlatDominantSeventhRootPosition.png) |
+| Ab | [Ab7add4](ChordAFlatDominantSeventhAddFourth) | ![Ab7add4](ChordAFlatDominantSeventhAddFourthRootPosition.png) |
 ### Bb
 
 | Root | Name | Illustration |

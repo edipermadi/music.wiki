@@ -63,6 +63,7 @@ Db
 | Fb | [EQ](ChordENaturalQuartal) | ![EQ](ChordENaturalQuartalRootPosition.png) |
 | Fb | [E7sus4](ChordENaturalDominantSeventhSuspendedFourth) | ![E7sus4](ChordENaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | Fb | [E7](ChordENaturalDominantSeventh) | ![E7](ChordENaturalDominantSeventhRootPosition.png) |
+| Fb | [E7add4](ChordENaturalDominantSeventhAddFourth) | ![E7add4](ChordENaturalDominantSeventhAddFourthRootPosition.png) |
 ### Gbb
 
 | Root | Name | Illustration |

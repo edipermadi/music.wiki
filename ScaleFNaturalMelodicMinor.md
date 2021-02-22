@@ -96,6 +96,7 @@ F
 | C | [C7sus2](ChordCNaturalDominantSeventhSuspendedSecond) | ![C7sus2](ChordCNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | C | [C7sus4](ChordCNaturalDominantSeventhSuspendedFourth) | ![C7sus4](ChordCNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | C | [C7](ChordCNaturalDominantSeventh) | ![C7](ChordCNaturalDominantSeventhRootPosition.png) |
+| C | [C7add4](ChordCNaturalDominantSeventhAddFourth) | ![C7add4](ChordCNaturalDominantSeventhAddFourthRootPosition.png) |
 | C | [C+7](ChordCNaturalAugmentedAugmentedSeventh) | ![C+7](ChordCNaturalAugmentedAugmentedSeventhRootPosition.png) |
 ### D
 

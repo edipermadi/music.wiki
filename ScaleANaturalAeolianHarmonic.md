@@ -125,4 +125,5 @@ A
 | G# | [G#Q](ChordGSharpQuartal) | ![G#Q](ChordGSharpQuartalRootPosition.png) |
 | G# | [G#7sus4](ChordGSharpDominantSeventhSuspendedFourth) | ![G#7sus4](ChordGSharpDominantSeventhSuspendedFourthRootPosition.png) |
 | G# | [G#7](ChordGSharpDominantSeventh) | ![G#7](ChordGSharpDominantSeventhRootPosition.png) |
+| G# | [G#7add4](ChordGSharpDominantSeventhAddFourth) | ![G#7add4](ChordGSharpDominantSeventhAddFourthRootPosition.png) |
 | G# | [G#+7](ChordGSharpAugmentedAugmentedSeventh) | ![G#+7](ChordGSharpAugmentedAugmentedSeventhRootPosition.png) |

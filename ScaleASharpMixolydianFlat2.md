@@ -35,6 +35,7 @@ A#
 | A# | [A#Q](ChordASharpQuartal) | ![A#Q](ChordASharpQuartalRootPosition.png) |
 | A# | [A#7sus4](ChordASharpDominantSeventhSuspendedFourth) | ![A#7sus4](ChordASharpDominantSeventhSuspendedFourthRootPosition.png) |
 | A# | [A#7](ChordASharpDominantSeventh) | ![A#7](ChordASharpDominantSeventhRootPosition.png) |
+| A# | [A#7add4](ChordASharpDominantSeventhAddFourth) | ![A#7add4](ChordASharpDominantSeventhAddFourthRootPosition.png) |
 ### B
 
 | Root | Name | Illustration |

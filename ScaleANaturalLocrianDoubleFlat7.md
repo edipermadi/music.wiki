@@ -108,6 +108,7 @@ A
 | F | [FQ](ChordFNaturalQuartal) | ![FQ](ChordFNaturalQuartalRootPosition.png) |
 | F | [F7sus4](ChordFNaturalDominantSeventhSuspendedFourth) | ![F7sus4](ChordFNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | F | [F7](ChordFNaturalDominantSeventh) | ![F7](ChordFNaturalDominantSeventhRootPosition.png) |
+| F | [F7add4](ChordFNaturalDominantSeventhAddFourth) | ![F7add4](ChordFNaturalDominantSeventhAddFourthRootPosition.png) |
 ### Gb
 
 | Root | Name | Illustration |

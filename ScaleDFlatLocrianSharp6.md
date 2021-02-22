@@ -78,6 +78,7 @@ Db
 | Gb | [GbQ](ChordGFlatQuartal) | ![GbQ](ChordGFlatQuartalRootPosition.png) |
 | Gb | [Gb7sus4](ChordGFlatDominantSeventhSuspendedFourth) | ![Gb7sus4](ChordGFlatDominantSeventhSuspendedFourthRootPosition.png) |
 | Gb | [Gb7](ChordGFlatDominantSeventh) | ![Gb7](ChordGFlatDominantSeventhRootPosition.png) |
+| Gb | [Gb7add4](ChordGFlatDominantSeventhAddFourth) | ![Gb7add4](ChordGFlatDominantSeventhAddFourthRootPosition.png) |
 | Gb | [Gb+7](ChordGFlatAugmentedAugmentedSeventh) | ![Gb+7](ChordGFlatAugmentedAugmentedSeventhRootPosition.png) |
 ### Abb
 

@@ -123,3 +123,4 @@ A#
 | G## | [AQ](ChordANaturalQuartal) | ![AQ](ChordANaturalQuartalRootPosition.png) |
 | G## | [A7sus4](ChordANaturalDominantSeventhSuspendedFourth) | ![A7sus4](ChordANaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | G## | [A7](ChordANaturalDominantSeventh) | ![A7](ChordANaturalDominantSeventhRootPosition.png) |
+| G## | [A7add4](ChordANaturalDominantSeventhAddFourth) | ![A7add4](ChordANaturalDominantSeventhAddFourthRootPosition.png) |

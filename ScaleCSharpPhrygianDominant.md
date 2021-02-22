@@ -35,6 +35,7 @@ C#
 | C# | [C#Q](ChordCSharpQuartal) | ![C#Q](ChordCSharpQuartalRootPosition.png) |
 | C# | [C#7sus4](ChordCSharpDominantSeventhSuspendedFourth) | ![C#7sus4](ChordCSharpDominantSeventhSuspendedFourthRootPosition.png) |
 | C# | [C#7](ChordCSharpDominantSeventh) | ![C#7](ChordCSharpDominantSeventhRootPosition.png) |
+| C# | [C#7add4](ChordCSharpDominantSeventhAddFourth) | ![C#7add4](ChordCSharpDominantSeventhAddFourthRootPosition.png) |
 | C# | [C#+7](ChordCSharpAugmentedAugmentedSeventh) | ![C#+7](ChordCSharpAugmentedAugmentedSeventhRootPosition.png) |
 ### D
 

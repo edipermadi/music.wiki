@@ -70,6 +70,7 @@ Ab
 | Cb | [B7sus2](ChordBNaturalDominantSeventhSuspendedSecond) | ![B7sus2](ChordBNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | Cb | [B7sus4](ChordBNaturalDominantSeventhSuspendedFourth) | ![B7sus4](ChordBNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | Cb | [B7](ChordBNaturalDominantSeventh) | ![B7](ChordBNaturalDominantSeventhRootPosition.png) |
+| Cb | [B7add4](ChordBNaturalDominantSeventhAddFourth) | ![B7add4](ChordBNaturalDominantSeventhAddFourthRootPosition.png) |
 ### Db
 
 | Root | Name | Illustration |

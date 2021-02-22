@@ -105,6 +105,7 @@ G
 | D | [D7sus2](ChordDNaturalDominantSeventhSuspendedSecond) | ![D7sus2](ChordDNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | D | [D7sus4](ChordDNaturalDominantSeventhSuspendedFourth) | ![D7sus4](ChordDNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | D | [D7](ChordDNaturalDominantSeventh) | ![D7](ChordDNaturalDominantSeventhRootPosition.png) |
+| D | [D7add4](ChordDNaturalDominantSeventhAddFourth) | ![D7add4](ChordDNaturalDominantSeventhAddFourthRootPosition.png) |
 ### E
 
 | Root | Name | Illustration |

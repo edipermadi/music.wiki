@@ -125,4 +125,5 @@ G#
 | F## | [GQ](ChordGNaturalQuartal) | ![GQ](ChordGNaturalQuartalRootPosition.png) |
 | F## | [G7sus4](ChordGNaturalDominantSeventhSuspendedFourth) | ![G7sus4](ChordGNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | F## | [G7](ChordGNaturalDominantSeventh) | ![G7](ChordGNaturalDominantSeventhRootPosition.png) |
+| F## | [G7add4](ChordGNaturalDominantSeventhAddFourth) | ![G7add4](ChordGNaturalDominantSeventhAddFourthRootPosition.png) |
 | F## | [G+7](ChordGNaturalAugmentedAugmentedSeventh) | ![G+7](ChordGNaturalAugmentedAugmentedSeventhRootPosition.png) |

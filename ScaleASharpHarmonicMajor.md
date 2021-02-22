@@ -96,6 +96,7 @@ A#
 | E# | [FQ](ChordFNaturalQuartal) | ![FQ](ChordFNaturalQuartalRootPosition.png) |
 | E# | [F7sus4](ChordFNaturalDominantSeventhSuspendedFourth) | ![F7sus4](ChordFNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | E# | [F7](ChordFNaturalDominantSeventh) | ![F7](ChordFNaturalDominantSeventhRootPosition.png) |
+| E# | [F7add4](ChordFNaturalDominantSeventhAddFourth) | ![F7add4](ChordFNaturalDominantSeventhAddFourthRootPosition.png) |
 ### F#
 
 | Root | Name | Illustration |

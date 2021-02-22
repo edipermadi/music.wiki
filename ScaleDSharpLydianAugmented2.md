@@ -123,3 +123,4 @@ D#
 | C## | [DQ](ChordDNaturalQuartal) | ![DQ](ChordDNaturalQuartalRootPosition.png) |
 | C## | [D7sus4](ChordDNaturalDominantSeventhSuspendedFourth) | ![D7sus4](ChordDNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | C## | [D7](ChordDNaturalDominantSeventh) | ![D7](ChordDNaturalDominantSeventhRootPosition.png) |
+| C## | [D7add4](ChordDNaturalDominantSeventhAddFourth) | ![D7add4](ChordDNaturalDominantSeventhAddFourthRootPosition.png) |

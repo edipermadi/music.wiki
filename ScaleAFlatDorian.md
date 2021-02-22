@@ -87,6 +87,7 @@ Ab
 | Db | [Db7sus2](ChordDFlatDominantSeventhSuspendedSecond) | ![Db7sus2](ChordDFlatDominantSeventhSuspendedSecondRootPosition.png) |
 | Db | [Db7sus4](ChordDFlatDominantSeventhSuspendedFourth) | ![Db7sus4](ChordDFlatDominantSeventhSuspendedFourthRootPosition.png) |
 | Db | [Db7](ChordDFlatDominantSeventh) | ![Db7](ChordDFlatDominantSeventhRootPosition.png) |
+| Db | [Db7add4](ChordDFlatDominantSeventhAddFourth) | ![Db7add4](ChordDFlatDominantSeventhAddFourthRootPosition.png) |
 ### Eb
 
 | Root | Name | Illustration |

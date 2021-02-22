@@ -108,6 +108,7 @@ E
 | C | [CQ](ChordCNaturalQuartal) | ![CQ](ChordCNaturalQuartalRootPosition.png) |
 | C | [C7sus4](ChordCNaturalDominantSeventhSuspendedFourth) | ![C7sus4](ChordCNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | C | [C7](ChordCNaturalDominantSeventh) | ![C7](ChordCNaturalDominantSeventhRootPosition.png) |
+| C | [C7add4](ChordCNaturalDominantSeventhAddFourth) | ![C7add4](ChordCNaturalDominantSeventhAddFourthRootPosition.png) |
 ### Db
 
 | Root | Name | Illustration |

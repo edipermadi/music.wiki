@@ -70,6 +70,7 @@ Db
 | Fb | [E7sus2](ChordENaturalDominantSeventhSuspendedSecond) | ![E7sus2](ChordENaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | Fb | [E7sus4](ChordENaturalDominantSeventhSuspendedFourth) | ![E7sus4](ChordENaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | Fb | [E7](ChordENaturalDominantSeventh) | ![E7](ChordENaturalDominantSeventhRootPosition.png) |
+| Fb | [E7add4](ChordENaturalDominantSeventhAddFourth) | ![E7add4](ChordENaturalDominantSeventhAddFourthRootPosition.png) |
 ### Gb
 
 | Root | Name | Illustration |

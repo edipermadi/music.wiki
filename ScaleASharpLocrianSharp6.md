@@ -78,6 +78,7 @@ A#
 | D# | [D#Q](ChordDSharpQuartal) | ![D#Q](ChordDSharpQuartalRootPosition.png) |
 | D# | [D#7sus4](ChordDSharpDominantSeventhSuspendedFourth) | ![D#7sus4](ChordDSharpDominantSeventhSuspendedFourthRootPosition.png) |
 | D# | [D#7](ChordDSharpDominantSeventh) | ![D#7](ChordDSharpDominantSeventhRootPosition.png) |
+| D# | [D#7add4](ChordDSharpDominantSeventhAddFourth) | ![D#7add4](ChordDSharpDominantSeventhAddFourthRootPosition.png) |
 | D# | [D#+7](ChordDSharpAugmentedAugmentedSeventh) | ![D#+7](ChordDSharpAugmentedAugmentedSeventhRootPosition.png) |
 ### E
 

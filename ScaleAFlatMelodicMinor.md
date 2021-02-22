@@ -96,6 +96,7 @@ Ab
 | Eb | [Eb7sus2](ChordEFlatDominantSeventhSuspendedSecond) | ![Eb7sus2](ChordEFlatDominantSeventhSuspendedSecondRootPosition.png) |
 | Eb | [Eb7sus4](ChordEFlatDominantSeventhSuspendedFourth) | ![Eb7sus4](ChordEFlatDominantSeventhSuspendedFourthRootPosition.png) |
 | Eb | [Eb7](ChordEFlatDominantSeventh) | ![Eb7](ChordEFlatDominantSeventhRootPosition.png) |
+| Eb | [Eb7add4](ChordEFlatDominantSeventhAddFourth) | ![Eb7add4](ChordEFlatDominantSeventhAddFourthRootPosition.png) |
 | Eb | [Eb+7](ChordEFlatAugmentedAugmentedSeventh) | ![Eb+7](ChordEFlatAugmentedAugmentedSeventhRootPosition.png) |
 ### F
 

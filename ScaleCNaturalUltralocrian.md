@@ -108,6 +108,7 @@ C
 | Ab | [AbQ](ChordAFlatQuartal) | ![AbQ](ChordAFlatQuartalRootPosition.png) |
 | Ab | [Ab7sus4](ChordAFlatDominantSeventhSuspendedFourth) | ![Ab7sus4](ChordAFlatDominantSeventhSuspendedFourthRootPosition.png) |
 | Ab | [Ab7](ChordAFlatDominantSeventh) | ![Ab7](ChordAFlatDominantSeventhRootPosition.png) |
+| Ab | [Ab7add4](ChordAFlatDominantSeventhAddFourth) | ![Ab7add4](ChordAFlatDominantSeventhAddFourthRootPosition.png) |
 | Ab | [Ab+7](ChordAFlatAugmentedAugmentedSeventh) | ![Ab+7](ChordAFlatAugmentedAugmentedSeventhRootPosition.png) |
 ### Bbb
 

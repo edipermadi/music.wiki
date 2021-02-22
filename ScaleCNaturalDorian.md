@@ -87,6 +87,7 @@ C
 | F | [F7sus2](ChordFNaturalDominantSeventhSuspendedSecond) | ![F7sus2](ChordFNaturalDominantSeventhSuspendedSecondRootPosition.png) |
 | F | [F7sus4](ChordFNaturalDominantSeventhSuspendedFourth) | ![F7sus4](ChordFNaturalDominantSeventhSuspendedFourthRootPosition.png) |
 | F | [F7](ChordFNaturalDominantSeventh) | ![F7](ChordFNaturalDominantSeventhRootPosition.png) |
+| F | [F7add4](ChordFNaturalDominantSeventhAddFourth) | ![F7add4](ChordFNaturalDominantSeventhAddFourthRootPosition.png) |
 ### G
 
 | Root | Name | Illustration |
