@@ -105,6 +105,7 @@ A#
 | E# | [FM7(sus4)](ChordFNaturalMajorSeventhSuspendedFourth) | ![FM7(sus4)](ChordFNaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | E# | [FM7(sus4)##5](ChordFNaturalMajorSeventhSuspendedFourthDoubleSharpFifth) | ![FM7(sus4)##5](ChordFNaturalMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | E# | [FM7](ChordFNaturalMajorSeventh) | ![FM7](ChordFNaturalMajorSeventhRootPosition.png) |
+| E# | [FM7add4](ChordFNaturalMajorSeventhAddFourth) | ![FM7add4](ChordFNaturalMajorSeventhAddFourthRootPosition.png) |
 | E# | [FM7##5](ChordFNaturalMajorSeventhDoubleSharpFifth) | ![FM7##5](ChordFNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### F##
 

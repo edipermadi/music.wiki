@@ -53,6 +53,7 @@ Gb
 | Abb | [GM7(sus4)](ChordGNaturalMajorSeventhSuspendedFourth) | ![GM7(sus4)](ChordGNaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | Abb | [GM7(sus4)##5](ChordGNaturalMajorSeventhSuspendedFourthDoubleSharpFifth) | ![GM7(sus4)##5](ChordGNaturalMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | Abb | [GM7](ChordGNaturalMajorSeventh) | ![GM7](ChordGNaturalMajorSeventhRootPosition.png) |
+| Abb | [GM7add4](ChordGNaturalMajorSeventhAddFourth) | ![GM7add4](ChordGNaturalMajorSeventhAddFourthRootPosition.png) |
 | Abb | [GM7##5](ChordGNaturalMajorSeventhDoubleSharpFifth) | ![GM7##5](ChordGNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### Bbb
 

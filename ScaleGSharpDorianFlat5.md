@@ -122,5 +122,6 @@ G#
 | F# | [F#M7(sus4)](ChordFSharpMajorSeventhSuspendedFourth) | ![F#M7(sus4)](ChordFSharpMajorSeventhSuspendedFourthRootPosition.png) |
 | F# | [F#M7(sus4)#5](ChordFSharpMajorSeventhSuspendedFourthSharpFifth) | ![F#M7(sus4)#5](ChordFSharpMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
 | F# | [F#M7](ChordFSharpMajorSeventh) | ![F#M7](ChordFSharpMajorSeventhRootPosition.png) |
+| F# | [F#M7add4](ChordFSharpMajorSeventhAddFourth) | ![F#M7add4](ChordFSharpMajorSeventhAddFourthRootPosition.png) |
 | F# | [F#+(M7)](ChordFSharpAugmentedMajorSeventh) | ![F#+(M7)](ChordFSharpAugmentedMajorSeventhRootPosition.png) |
 | F# | [F#+7](ChordFSharpAugmentedAugmentedSeventh) | ![F#+7](ChordFSharpAugmentedAugmentedSeventhRootPosition.png) |

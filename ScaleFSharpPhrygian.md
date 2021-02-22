@@ -121,6 +121,7 @@ F#
 | D | [DM7(sus4)](ChordDNaturalMajorSeventhSuspendedFourth) | ![DM7(sus4)](ChordDNaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | D | [DM7(sus4)##5](ChordDNaturalMajorSeventhSuspendedFourthDoubleSharpFifth) | ![DM7(sus4)##5](ChordDNaturalMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | D | [DM7](ChordDNaturalMajorSeventh) | ![DM7](ChordDNaturalMajorSeventhRootPosition.png) |
+| D | [DM7add4](ChordDNaturalMajorSeventhAddFourth) | ![DM7add4](ChordDNaturalMajorSeventhAddFourthRootPosition.png) |
 | D | [DM7##5](ChordDNaturalMajorSeventhDoubleSharpFifth) | ![DM7##5](ChordDNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### E
 

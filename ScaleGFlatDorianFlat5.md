@@ -122,5 +122,6 @@ Gb
 | Fb | [EM7(sus4)](ChordENaturalMajorSeventhSuspendedFourth) | ![EM7(sus4)](ChordENaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | Fb | [EM7(sus4)#5](ChordENaturalMajorSeventhSuspendedFourthSharpFifth) | ![EM7(sus4)#5](ChordENaturalMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
 | Fb | [EM7](ChordENaturalMajorSeventh) | ![EM7](ChordENaturalMajorSeventhRootPosition.png) |
+| Fb | [EM7add4](ChordENaturalMajorSeventhAddFourth) | ![EM7add4](ChordENaturalMajorSeventhAddFourthRootPosition.png) |
 | Fb | [E+(M7)](ChordENaturalAugmentedMajorSeventh) | ![E+(M7)](ChordENaturalAugmentedMajorSeventhRootPosition.png) |
 | Fb | [E+7](ChordENaturalAugmentedAugmentedSeventh) | ![E+7](ChordENaturalAugmentedAugmentedSeventhRootPosition.png) |

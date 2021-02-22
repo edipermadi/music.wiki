@@ -39,6 +39,7 @@ A#
 | A# | [A#M7(sus4)](ChordASharpMajorSeventhSuspendedFourth) | ![A#M7(sus4)](ChordASharpMajorSeventhSuspendedFourthRootPosition.png) |
 | A# | [A#M7(sus4)##5](ChordASharpMajorSeventhSuspendedFourthDoubleSharpFifth) | ![A#M7(sus4)##5](ChordASharpMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | A# | [A#M7](ChordASharpMajorSeventh) | ![A#M7](ChordASharpMajorSeventhRootPosition.png) |
+| A# | [A#M7add4](ChordASharpMajorSeventhAddFourth) | ![A#M7add4](ChordASharpMajorSeventhAddFourthRootPosition.png) |
 | A# | [A#M7##5](ChordASharpMajorSeventhDoubleSharpFifth) | ![A#M7##5](ChordASharpMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### B#
 

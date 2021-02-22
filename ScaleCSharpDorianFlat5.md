@@ -122,5 +122,6 @@ C#
 | B | [BM7(sus4)](ChordBNaturalMajorSeventhSuspendedFourth) | ![BM7(sus4)](ChordBNaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | B | [BM7(sus4)#5](ChordBNaturalMajorSeventhSuspendedFourthSharpFifth) | ![BM7(sus4)#5](ChordBNaturalMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
 | B | [BM7](ChordBNaturalMajorSeventh) | ![BM7](ChordBNaturalMajorSeventhRootPosition.png) |
+| B | [BM7add4](ChordBNaturalMajorSeventhAddFourth) | ![BM7add4](ChordBNaturalMajorSeventhAddFourthRootPosition.png) |
 | B | [B+(M7)](ChordBNaturalAugmentedMajorSeventh) | ![B+(M7)](ChordBNaturalAugmentedMajorSeventhRootPosition.png) |
 | B | [B+7](ChordBNaturalAugmentedAugmentedSeventh) | ![B+7](ChordBNaturalAugmentedAugmentedSeventhRootPosition.png) |

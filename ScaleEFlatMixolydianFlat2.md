@@ -80,6 +80,7 @@ Eb
 | Ab | [AbM7(sus4)](ChordAFlatMajorSeventhSuspendedFourth) | ![AbM7(sus4)](ChordAFlatMajorSeventhSuspendedFourthRootPosition.png) |
 | Ab | [AbM7(sus4)#5](ChordAFlatMajorSeventhSuspendedFourthSharpFifth) | ![AbM7(sus4)#5](ChordAFlatMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
 | Ab | [AbM7](ChordAFlatMajorSeventh) | ![AbM7](ChordAFlatMajorSeventhRootPosition.png) |
+| Ab | [AbM7add4](ChordAFlatMajorSeventhAddFourth) | ![AbM7add4](ChordAFlatMajorSeventhAddFourthRootPosition.png) |
 | Ab | [Ab+(M7)](ChordAFlatAugmentedMajorSeventh) | ![Ab+(M7)](ChordAFlatAugmentedMajorSeventhRootPosition.png) |
 | Ab | [Ab+7](ChordAFlatAugmentedAugmentedSeventh) | ![Ab+7](ChordAFlatAugmentedAugmentedSeventhRootPosition.png) |
 ### Bb

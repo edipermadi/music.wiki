@@ -72,6 +72,7 @@ Bb
 | Db | [DbM7(sus4)](ChordDFlatMajorSeventhSuspendedFourth) | ![DbM7(sus4)](ChordDFlatMajorSeventhSuspendedFourthRootPosition.png) |
 | Db | [DbM7(sus4)##5](ChordDFlatMajorSeventhSuspendedFourthDoubleSharpFifth) | ![DbM7(sus4)##5](ChordDFlatMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | Db | [DbM7](ChordDFlatMajorSeventh) | ![DbM7](ChordDFlatMajorSeventhRootPosition.png) |
+| Db | [DbM7add4](ChordDFlatMajorSeventhAddFourth) | ![DbM7add4](ChordDFlatMajorSeventhAddFourthRootPosition.png) |
 | Db | [DbM7##5](ChordDFlatMajorSeventhDoubleSharpFifth) | ![DbM7##5](ChordDFlatMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### Eb
 

@@ -66,6 +66,7 @@ G#
 | B# | [CM7(sus4)](ChordCNaturalMajorSeventhSuspendedFourth) | ![CM7(sus4)](ChordCNaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | B# | [CM7(sus4)#5](ChordCNaturalMajorSeventhSuspendedFourthSharpFifth) | ![CM7(sus4)#5](ChordCNaturalMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
 | B# | [CM7](ChordCNaturalMajorSeventh) | ![CM7](ChordCNaturalMajorSeventhRootPosition.png) |
+| B# | [CM7add4](ChordCNaturalMajorSeventhAddFourth) | ![CM7add4](ChordCNaturalMajorSeventhAddFourthRootPosition.png) |
 | B# | [C+(M7)](ChordCNaturalAugmentedMajorSeventh) | ![C+(M7)](ChordCNaturalAugmentedMajorSeventhRootPosition.png) |
 | B# | [C+7](ChordCNaturalAugmentedAugmentedSeventh) | ![C+7](ChordCNaturalAugmentedAugmentedSeventhRootPosition.png) |
 ### C##

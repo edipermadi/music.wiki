@@ -105,6 +105,7 @@ F#
 | C# | [C#M7(sus4)](ChordCSharpMajorSeventhSuspendedFourth) | ![C#M7(sus4)](ChordCSharpMajorSeventhSuspendedFourthRootPosition.png) |
 | C# | [C#M7(sus4)##5](ChordCSharpMajorSeventhSuspendedFourthDoubleSharpFifth) | ![C#M7(sus4)##5](ChordCSharpMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | C# | [C#M7](ChordCSharpMajorSeventh) | ![C#M7](ChordCSharpMajorSeventhRootPosition.png) |
+| C# | [C#M7add4](ChordCSharpMajorSeventhAddFourth) | ![C#M7add4](ChordCSharpMajorSeventhAddFourthRootPosition.png) |
 | C# | [C#M7##5](ChordCSharpMajorSeventhDoubleSharpFifth) | ![C#M7##5](ChordCSharpMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### D#
 

@@ -108,6 +108,7 @@ Db
 | Bbb | [AM7(sus4)](ChordANaturalMajorSeventhSuspendedFourth) | ![AM7(sus4)](ChordANaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | Bbb | [AM7(sus4)#5](ChordANaturalMajorSeventhSuspendedFourthSharpFifth) | ![AM7(sus4)#5](ChordANaturalMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
 | Bbb | [AM7](ChordANaturalMajorSeventh) | ![AM7](ChordANaturalMajorSeventhRootPosition.png) |
+| Bbb | [AM7add4](ChordANaturalMajorSeventhAddFourth) | ![AM7add4](ChordANaturalMajorSeventhAddFourthRootPosition.png) |
 | Bbb | [A+(M7)](ChordANaturalAugmentedMajorSeventh) | ![A+(M7)](ChordANaturalAugmentedMajorSeventhRootPosition.png) |
 | Bbb | [A+7](ChordANaturalAugmentedAugmentedSeventh) | ![A+7](ChordANaturalAugmentedAugmentedSeventhRootPosition.png) |
 ### Cb

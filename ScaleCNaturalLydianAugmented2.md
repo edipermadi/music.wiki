@@ -66,6 +66,7 @@ C
 | E | [EM7(sus4)](ChordENaturalMajorSeventhSuspendedFourth) | ![EM7(sus4)](ChordENaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | E | [EM7(sus4)#5](ChordENaturalMajorSeventhSuspendedFourthSharpFifth) | ![EM7(sus4)#5](ChordENaturalMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
 | E | [EM7](ChordENaturalMajorSeventh) | ![EM7](ChordENaturalMajorSeventhRootPosition.png) |
+| E | [EM7add4](ChordENaturalMajorSeventhAddFourth) | ![EM7add4](ChordENaturalMajorSeventhAddFourthRootPosition.png) |
 | E | [E+(M7)](ChordENaturalAugmentedMajorSeventh) | ![E+(M7)](ChordENaturalAugmentedMajorSeventhRootPosition.png) |
 | E | [E+7](ChordENaturalAugmentedAugmentedSeventh) | ![E+7](ChordENaturalAugmentedAugmentedSeventhRootPosition.png) |
 ### F#

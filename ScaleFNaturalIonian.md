@@ -39,6 +39,7 @@ F
 | F | [FM7(sus4)](ChordFNaturalMajorSeventhSuspendedFourth) | ![FM7(sus4)](ChordFNaturalMajorSeventhSuspendedFourthRootPosition.png) |
 | F | [FM7(sus4)##5](ChordFNaturalMajorSeventhSuspendedFourthDoubleSharpFifth) | ![FM7(sus4)##5](ChordFNaturalMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | F | [FM7](ChordFNaturalMajorSeventh) | ![FM7](ChordFNaturalMajorSeventhRootPosition.png) |
+| F | [FM7add4](ChordFNaturalMajorSeventhAddFourth) | ![FM7add4](ChordFNaturalMajorSeventhAddFourthRootPosition.png) |
 | F | [FM7##5](ChordFNaturalMajorSeventhDoubleSharpFifth) | ![FM7##5](ChordFNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### G
 

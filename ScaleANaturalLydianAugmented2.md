@@ -66,6 +66,7 @@ A
 | C# | [C#M7(sus4)](ChordCSharpMajorSeventhSuspendedFourth) | ![C#M7(sus4)](ChordCSharpMajorSeventhSuspendedFourthRootPosition.png) |
 | C# | [C#M7(sus4)#5](ChordCSharpMajorSeventhSuspendedFourthSharpFifth) | ![C#M7(sus4)#5](ChordCSharpMajorSeventhSuspendedFourthSharpFifthRootPosition.png) |
 | C# | [C#M7](ChordCSharpMajorSeventh) | ![C#M7](ChordCSharpMajorSeventhRootPosition.png) |
+| C# | [C#M7add4](ChordCSharpMajorSeventhAddFourth) | ![C#M7add4](ChordCSharpMajorSeventhAddFourthRootPosition.png) |
 | C# | [C#+(M7)](ChordCSharpAugmentedMajorSeventh) | ![C#+(M7)](ChordCSharpAugmentedMajorSeventhRootPosition.png) |
 | C# | [C#+7](ChordCSharpAugmentedAugmentedSeventh) | ![C#+7](ChordCSharpAugmentedAugmentedSeventhRootPosition.png) |
 ### D#

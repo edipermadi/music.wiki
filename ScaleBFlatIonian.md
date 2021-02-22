@@ -39,6 +39,7 @@ Bb
 | Bb | [BbM7(sus4)](ChordBFlatMajorSeventhSuspendedFourth) | ![BbM7(sus4)](ChordBFlatMajorSeventhSuspendedFourthRootPosition.png) |
 | Bb | [BbM7(sus4)##5](ChordBFlatMajorSeventhSuspendedFourthDoubleSharpFifth) | ![BbM7(sus4)##5](ChordBFlatMajorSeventhSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | Bb | [BbM7](ChordBFlatMajorSeventh) | ![BbM7](ChordBFlatMajorSeventhRootPosition.png) |
+| Bb | [BbM7add4](ChordBFlatMajorSeventhAddFourth) | ![BbM7add4](ChordBFlatMajorSeventhAddFourthRootPosition.png) |
 | Bb | [BbM7##5](ChordBFlatMajorSeventhDoubleSharpFifth) | ![BbM7##5](ChordBFlatMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### C
 
