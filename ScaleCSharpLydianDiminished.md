@@ -70,6 +70,7 @@ C#
 | E | [EoM7](ChordENaturalDiminishedMajorSeventh) | ![EoM7](ChordENaturalDiminishedMajorSeventhRootPosition.png) |
 | E | [EM7b5](ChordENaturalMajorSeventhFlatFifth) | ![EM7b5](ChordENaturalMajorSeventhFlatFifthRootPosition.png) |
 | E | [EM7](ChordENaturalMajorSeventh) | ![EM7](ChordENaturalMajorSeventhRootPosition.png) |
+| E | [EM7add(#4)](ChordENaturalMajorSeventhAddSharpFourth) | ![EM7add(#4)](ChordENaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | E | [EM7##5](ChordENaturalMajorSeventhDoubleSharpFifth) | ![EM7##5](ChordENaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### F##
 

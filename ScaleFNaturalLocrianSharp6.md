@@ -99,6 +99,7 @@ F
 | Cb | [BoM7](ChordBNaturalDiminishedMajorSeventh) | ![BoM7](ChordBNaturalDiminishedMajorSeventhRootPosition.png) |
 | Cb | [BM7b5](ChordBNaturalMajorSeventhFlatFifth) | ![BM7b5](ChordBNaturalMajorSeventhFlatFifthRootPosition.png) |
 | Cb | [BM7](ChordBNaturalMajorSeventh) | ![BM7](ChordBNaturalMajorSeventhRootPosition.png) |
+| Cb | [BM7add(#4)](ChordBNaturalMajorSeventhAddSharpFourth) | ![BM7add(#4)](ChordBNaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | Cb | [BM7##5](ChordBNaturalMajorSeventhDoubleSharpFifth) | ![BM7##5](ChordBNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### D
 

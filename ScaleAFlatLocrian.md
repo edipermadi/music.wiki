@@ -104,6 +104,7 @@ Ab
 | Ebb | [DM7b5](ChordDNaturalMajorSeventhFlatFifth) | ![DM7b5](ChordDNaturalMajorSeventhFlatFifthRootPosition.png) |
 | Ebb | [DM7(sus2)](ChordDNaturalMajorSeventhSuspendedSecond) | ![DM7(sus2)](ChordDNaturalMajorSeventhSuspendedSecondRootPosition.png) |
 | Ebb | [DM7](ChordDNaturalMajorSeventh) | ![DM7](ChordDNaturalMajorSeventhRootPosition.png) |
+| Ebb | [DM7add(#4)](ChordDNaturalMajorSeventhAddSharpFourth) | ![DM7add(#4)](ChordDNaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | Ebb | [DM7##5](ChordDNaturalMajorSeventhDoubleSharpFifth) | ![DM7##5](ChordDNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### Fb
 

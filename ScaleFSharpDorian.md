@@ -71,6 +71,7 @@ F#
 | A | [AM7b5](ChordANaturalMajorSeventhFlatFifth) | ![AM7b5](ChordANaturalMajorSeventhFlatFifthRootPosition.png) |
 | A | [AM7(sus2)](ChordANaturalMajorSeventhSuspendedSecond) | ![AM7(sus2)](ChordANaturalMajorSeventhSuspendedSecondRootPosition.png) |
 | A | [AM7](ChordANaturalMajorSeventh) | ![AM7](ChordANaturalMajorSeventhRootPosition.png) |
+| A | [AM7add(#4)](ChordANaturalMajorSeventhAddSharpFourth) | ![AM7add(#4)](ChordANaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | A | [AM7##5](ChordANaturalMajorSeventhDoubleSharpFifth) | ![AM7##5](ChordANaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### B
 

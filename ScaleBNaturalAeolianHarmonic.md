@@ -40,6 +40,7 @@ B
 | B | [BoM7](ChordBNaturalDiminishedMajorSeventh) | ![BoM7](ChordBNaturalDiminishedMajorSeventhRootPosition.png) |
 | B | [BM7b5](ChordBNaturalMajorSeventhFlatFifth) | ![BM7b5](ChordBNaturalMajorSeventhFlatFifthRootPosition.png) |
 | B | [BM7](ChordBNaturalMajorSeventh) | ![BM7](ChordBNaturalMajorSeventhRootPosition.png) |
+| B | [BM7add(#4)](ChordBNaturalMajorSeventhAddSharpFourth) | ![BM7add(#4)](ChordBNaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | B | [BM7##5](ChordBNaturalMajorSeventhDoubleSharpFifth) | ![BM7##5](ChordBNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### C##
 

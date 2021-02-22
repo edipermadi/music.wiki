@@ -70,6 +70,7 @@ C
 | Eb | [EboM7](ChordEFlatDiminishedMajorSeventh) | ![EboM7](ChordEFlatDiminishedMajorSeventhRootPosition.png) |
 | Eb | [EbM7b5](ChordEFlatMajorSeventhFlatFifth) | ![EbM7b5](ChordEFlatMajorSeventhFlatFifthRootPosition.png) |
 | Eb | [EbM7](ChordEFlatMajorSeventh) | ![EbM7](ChordEFlatMajorSeventhRootPosition.png) |
+| Eb | [EbM7add(#4)](ChordEFlatMajorSeventhAddSharpFourth) | ![EbM7add(#4)](ChordEFlatMajorSeventhAddSharpFourthRootPosition.png) |
 | Eb | [EbM7##5](ChordEFlatMajorSeventhDoubleSharpFifth) | ![EbM7##5](ChordEFlatMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### F#
 

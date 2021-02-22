@@ -90,6 +90,7 @@ A
 | D | [DM7b5](ChordDNaturalMajorSeventhFlatFifth) | ![DM7b5](ChordDNaturalMajorSeventhFlatFifthRootPosition.png) |
 | D | [DM7(sus2)](ChordDNaturalMajorSeventhSuspendedSecond) | ![DM7(sus2)](ChordDNaturalMajorSeventhSuspendedSecondRootPosition.png) |
 | D | [DM7](ChordDNaturalMajorSeventh) | ![DM7](ChordDNaturalMajorSeventhRootPosition.png) |
+| D | [DM7add(#4)](ChordDNaturalMajorSeventhAddSharpFourth) | ![DM7add(#4)](ChordDNaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | D | [DM7##5](ChordDNaturalMajorSeventhDoubleSharpFifth) | ![DM7##5](ChordDNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### E
 

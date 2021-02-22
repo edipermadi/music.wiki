@@ -129,4 +129,5 @@ Ab
 | Gbb | [FoM7](ChordFNaturalDiminishedMajorSeventh) | ![FoM7](ChordFNaturalDiminishedMajorSeventhRootPosition.png) |
 | Gbb | [FM7b5](ChordFNaturalMajorSeventhFlatFifth) | ![FM7b5](ChordFNaturalMajorSeventhFlatFifthRootPosition.png) |
 | Gbb | [FM7](ChordFNaturalMajorSeventh) | ![FM7](ChordFNaturalMajorSeventhRootPosition.png) |
+| Gbb | [FM7add(#4)](ChordFNaturalMajorSeventhAddSharpFourth) | ![FM7add(#4)](ChordFNaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | Gbb | [FM7##5](ChordFNaturalMajorSeventhDoubleSharpFifth) | ![FM7##5](ChordFNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |

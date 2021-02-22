@@ -55,6 +55,7 @@ F#
 | G | [GoM7](ChordGNaturalDiminishedMajorSeventh) | ![GoM7](ChordGNaturalDiminishedMajorSeventhRootPosition.png) |
 | G | [GM7b5](ChordGNaturalMajorSeventhFlatFifth) | ![GM7b5](ChordGNaturalMajorSeventhFlatFifthRootPosition.png) |
 | G | [GM7](ChordGNaturalMajorSeventh) | ![GM7](ChordGNaturalMajorSeventhRootPosition.png) |
+| G | [GM7add(#4)](ChordGNaturalMajorSeventhAddSharpFourth) | ![GM7add(#4)](ChordGNaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | G | [GM7##5](ChordGNaturalMajorSeventhDoubleSharpFifth) | ![GM7##5](ChordGNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### A#
 

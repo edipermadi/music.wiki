@@ -129,4 +129,5 @@ C
 | Bbb | [AoM7](ChordANaturalDiminishedMajorSeventh) | ![AoM7](ChordANaturalDiminishedMajorSeventhRootPosition.png) |
 | Bbb | [AM7b5](ChordANaturalMajorSeventhFlatFifth) | ![AM7b5](ChordANaturalMajorSeventhFlatFifthRootPosition.png) |
 | Bbb | [AM7](ChordANaturalMajorSeventh) | ![AM7](ChordANaturalMajorSeventhRootPosition.png) |
+| Bbb | [AM7add(#4)](ChordANaturalMajorSeventhAddSharpFourth) | ![AM7add(#4)](ChordANaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | Bbb | [AM7##5](ChordANaturalMajorSeventhDoubleSharpFifth) | ![AM7##5](ChordANaturalMajorSeventhDoubleSharpFifthRootPosition.png) |

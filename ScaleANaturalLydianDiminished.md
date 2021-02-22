@@ -70,6 +70,7 @@ A
 | C | [CoM7](ChordCNaturalDiminishedMajorSeventh) | ![CoM7](ChordCNaturalDiminishedMajorSeventhRootPosition.png) |
 | C | [CM7b5](ChordCNaturalMajorSeventhFlatFifth) | ![CM7b5](ChordCNaturalMajorSeventhFlatFifthRootPosition.png) |
 | C | [CM7](ChordCNaturalMajorSeventh) | ![CM7](ChordCNaturalMajorSeventhRootPosition.png) |
+| C | [CM7add(#4)](ChordCNaturalMajorSeventhAddSharpFourth) | ![CM7add(#4)](ChordCNaturalMajorSeventhAddSharpFourthRootPosition.png) |
 | C | [CM7##5](ChordCNaturalMajorSeventhDoubleSharpFifth) | ![CM7##5](ChordCNaturalMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### D#
 

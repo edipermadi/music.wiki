@@ -71,6 +71,7 @@ Eb
 | Gb | [GbM7b5](ChordGFlatMajorSeventhFlatFifth) | ![GbM7b5](ChordGFlatMajorSeventhFlatFifthRootPosition.png) |
 | Gb | [GbM7(sus2)](ChordGFlatMajorSeventhSuspendedSecond) | ![GbM7(sus2)](ChordGFlatMajorSeventhSuspendedSecondRootPosition.png) |
 | Gb | [GbM7](ChordGFlatMajorSeventh) | ![GbM7](ChordGFlatMajorSeventhRootPosition.png) |
+| Gb | [GbM7add(#4)](ChordGFlatMajorSeventhAddSharpFourth) | ![GbM7add(#4)](ChordGFlatMajorSeventhAddSharpFourthRootPosition.png) |
 | Gb | [GbM7##5](ChordGFlatMajorSeventhDoubleSharpFifth) | ![GbM7##5](ChordGFlatMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### Ab
 

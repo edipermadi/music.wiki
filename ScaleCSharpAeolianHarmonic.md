@@ -40,6 +40,7 @@ C#
 | C# | [C#oM7](ChordCSharpDiminishedMajorSeventh) | ![C#oM7](ChordCSharpDiminishedMajorSeventhRootPosition.png) |
 | C# | [C#M7b5](ChordCSharpMajorSeventhFlatFifth) | ![C#M7b5](ChordCSharpMajorSeventhFlatFifthRootPosition.png) |
 | C# | [C#M7](ChordCSharpMajorSeventh) | ![C#M7](ChordCSharpMajorSeventhRootPosition.png) |
+| C# | [C#M7add(#4)](ChordCSharpMajorSeventhAddSharpFourth) | ![C#M7add(#4)](ChordCSharpMajorSeventhAddSharpFourthRootPosition.png) |
 | C# | [C#M7##5](ChordCSharpMajorSeventhDoubleSharpFifth) | ![C#M7##5](ChordCSharpMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### D##
 

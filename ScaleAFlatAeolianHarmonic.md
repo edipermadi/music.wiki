@@ -40,6 +40,7 @@ Ab
 | Ab | [AboM7](ChordAFlatDiminishedMajorSeventh) | ![AboM7](ChordAFlatDiminishedMajorSeventhRootPosition.png) |
 | Ab | [AbM7b5](ChordAFlatMajorSeventhFlatFifth) | ![AbM7b5](ChordAFlatMajorSeventhFlatFifthRootPosition.png) |
 | Ab | [AbM7](ChordAFlatMajorSeventh) | ![AbM7](ChordAFlatMajorSeventhRootPosition.png) |
+| Ab | [AbM7add(#4)](ChordAFlatMajorSeventhAddSharpFourth) | ![AbM7add(#4)](ChordAFlatMajorSeventhAddSharpFourthRootPosition.png) |
 | Ab | [AbM7##5](ChordAFlatMajorSeventhDoubleSharpFifth) | ![AbM7##5](ChordAFlatMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### B
 

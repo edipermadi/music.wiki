@@ -104,6 +104,7 @@ E
 | Bb | [BbM7b5](ChordBFlatMajorSeventhFlatFifth) | ![BbM7b5](ChordBFlatMajorSeventhFlatFifthRootPosition.png) |
 | Bb | [BbM7(sus2)](ChordBFlatMajorSeventhSuspendedSecond) | ![BbM7(sus2)](ChordBFlatMajorSeventhSuspendedSecondRootPosition.png) |
 | Bb | [BbM7](ChordBFlatMajorSeventh) | ![BbM7](ChordBFlatMajorSeventhRootPosition.png) |
+| Bb | [BbM7add(#4)](ChordBFlatMajorSeventhAddSharpFourth) | ![BbM7add(#4)](ChordBFlatMajorSeventhAddSharpFourthRootPosition.png) |
 | Bb | [BbM7##5](ChordBFlatMajorSeventhDoubleSharpFifth) | ![BbM7##5](ChordBFlatMajorSeventhDoubleSharpFifthRootPosition.png) |
 ### C
 

@@ -140,4 +140,5 @@ D#
 | C# | [C#M7b5](ChordCSharpMajorSeventhFlatFifth) | ![C#M7b5](ChordCSharpMajorSeventhFlatFifthRootPosition.png) |
 | C# | [C#M7(sus2)](ChordCSharpMajorSeventhSuspendedSecond) | ![C#M7(sus2)](ChordCSharpMajorSeventhSuspendedSecondRootPosition.png) |
 | C# | [C#M7](ChordCSharpMajorSeventh) | ![C#M7](ChordCSharpMajorSeventhRootPosition.png) |
+| C# | [C#M7add(#4)](ChordCSharpMajorSeventhAddSharpFourth) | ![C#M7add(#4)](ChordCSharpMajorSeventhAddSharpFourthRootPosition.png) |
 | C# | [C#M7##5](ChordCSharpMajorSeventhDoubleSharpFifth) | ![C#M7##5](ChordCSharpMajorSeventhDoubleSharpFifthRootPosition.png) |
