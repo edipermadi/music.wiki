@@ -57,6 +57,7 @@ Gb
 |------|------|--------------|
 | Bbb | [Ambb5](ChordANaturalMinorDoubleFlatFifth) | ![Ambb5](ChordANaturalMinorDoubleFlatFifthRootPosition.png) |
 | Bbb | [Am](ChordANaturalMinor) | ![Am](ChordANaturalMinorRootPosition.png) |
+| Bbb | [Am(add4)](ChordANaturalMinorAddFourth) | ![Am(add4)](ChordANaturalMinorAddFourthRootPosition.png) |
 | Bbb | [Asus2bb5](ChordANaturalSuspendedSecondDoubleFlatFifth) | ![Asus2bb5](ChordANaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Bbb | [Asus2](ChordANaturalSuspendedSecond) | ![Asus2](ChordANaturalSuspendedSecondRootPosition.png) |
 | Bbb | [Asus4](ChordANaturalSuspendedFourth) | ![Asus4](ChordANaturalSuspendedFourthRootPosition.png) |
@@ -73,6 +74,7 @@ Gb
 |------|------|--------------|
 | Cb | [Bmbb5](ChordBNaturalMinorDoubleFlatFifth) | ![Bmbb5](ChordBNaturalMinorDoubleFlatFifthRootPosition.png) |
 | Cb | [Bm](ChordBNaturalMinor) | ![Bm](ChordBNaturalMinorRootPosition.png) |
+| Cb | [Bm(add4)](ChordBNaturalMinorAddFourth) | ![Bm(add4)](ChordBNaturalMinorAddFourthRootPosition.png) |
 | Cb | [Bsus4](ChordBNaturalSuspendedFourth) | ![Bsus4](ChordBNaturalSuspendedFourthRootPosition.png) |
 | Cb | [Bsus4##5](ChordBNaturalSuspendedFourthDoubleSharpFifth) | ![Bsus4##5](ChordBNaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | Cb | [Bphryg](ChordBNaturalPhrygian) | ![Bphryg](ChordBNaturalPhrygianRootPosition.png) |
@@ -112,7 +114,7 @@ Gb
 | Root | Name | Illustration |
 |------|------|--------------|
 | Fb | [EM](ChordENaturalMajor) | ![EM](ChordENaturalMajorRootPosition.png) |
-| Fb | [EMadd4](ChordENaturalMajorAddFourth) | ![EMadd4](ChordENaturalMajorAddFourthRootPosition.png) |
+| Fb | [EM(add4)](ChordENaturalMajorAddFourth) | ![EM(add4)](ChordENaturalMajorAddFourthRootPosition.png) |
 | Fb | [E+](ChordENaturalAugmented) | ![E+](ChordENaturalAugmentedRootPosition.png) |
 | Fb | [Esus2bb5](ChordENaturalSuspendedSecondDoubleFlatFifth) | ![Esus2bb5](ChordENaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Fb | [Esus2](ChordENaturalSuspendedSecond) | ![Esus2](ChordENaturalSuspendedSecondRootPosition.png) |

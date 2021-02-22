@@ -54,7 +54,7 @@ F
 | Root | Name | Illustration |
 |------|------|--------------|
 | A | [AM](ChordANaturalMajor) | ![AM](ChordANaturalMajorRootPosition.png) |
-| A | [AMadd4](ChordANaturalMajorAddFourth) | ![AMadd4](ChordANaturalMajorAddFourthRootPosition.png) |
+| A | [AM(add4)](ChordANaturalMajorAddFourth) | ![AM(add4)](ChordANaturalMajorAddFourthRootPosition.png) |
 | A | [A+](ChordANaturalAugmented) | ![A+](ChordANaturalAugmentedRootPosition.png) |
 | A | [Asus2bb5](ChordANaturalSuspendedSecondDoubleFlatFifth) | ![Asus2bb5](ChordANaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | A | [Asus2](ChordANaturalSuspendedSecond) | ![Asus2](ChordANaturalSuspendedSecondRootPosition.png) |
@@ -101,6 +101,7 @@ F
 |------|------|--------------|
 | D | [Dmbb5](ChordDNaturalMinorDoubleFlatFifth) | ![Dmbb5](ChordDNaturalMinorDoubleFlatFifthRootPosition.png) |
 | D | [Dm](ChordDNaturalMinor) | ![Dm](ChordDNaturalMinorRootPosition.png) |
+| D | [Dm(add4)](ChordDNaturalMinorAddFourth) | ![Dm(add4)](ChordDNaturalMinorAddFourthRootPosition.png) |
 | D | [Dsus2bb5](ChordDNaturalSuspendedSecondDoubleFlatFifth) | ![Dsus2bb5](ChordDNaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | D | [Dsus2](ChordDNaturalSuspendedSecond) | ![Dsus2](ChordDNaturalSuspendedSecondRootPosition.png) |
 | D | [Dsus4](ChordDNaturalSuspendedFourth) | ![Dsus4](ChordDNaturalSuspendedFourthRootPosition.png) |
@@ -117,6 +118,7 @@ F
 |------|------|--------------|
 | E | [Embb5](ChordENaturalMinorDoubleFlatFifth) | ![Embb5](ChordENaturalMinorDoubleFlatFifthRootPosition.png) |
 | E | [Em](ChordENaturalMinor) | ![Em](ChordENaturalMinorRootPosition.png) |
+| E | [Em(add4)](ChordENaturalMinorAddFourth) | ![Em(add4)](ChordENaturalMinorAddFourthRootPosition.png) |
 | E | [Esus4](ChordENaturalSuspendedFourth) | ![Esus4](ChordENaturalSuspendedFourthRootPosition.png) |
 | E | [Esus4##5](ChordENaturalSuspendedFourthDoubleSharpFifth) | ![Esus4##5](ChordENaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | E | [Ephryg](ChordENaturalPhrygian) | ![Ephryg](ChordENaturalPhrygianRootPosition.png) |

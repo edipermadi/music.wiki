@@ -57,6 +57,7 @@ Db
 |------|------|--------------|
 | Fb | [Embb5](ChordENaturalMinorDoubleFlatFifth) | ![Embb5](ChordENaturalMinorDoubleFlatFifthRootPosition.png) |
 | Fb | [Em](ChordENaturalMinor) | ![Em](ChordENaturalMinorRootPosition.png) |
+| Fb | [Em(add4)](ChordENaturalMinorAddFourth) | ![Em(add4)](ChordENaturalMinorAddFourthRootPosition.png) |
 | Fb | [Esus2bb5](ChordENaturalSuspendedSecondDoubleFlatFifth) | ![Esus2bb5](ChordENaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Fb | [Esus2](ChordENaturalSuspendedSecond) | ![Esus2](ChordENaturalSuspendedSecondRootPosition.png) |
 | Fb | [Esus4](ChordENaturalSuspendedFourth) | ![Esus4](ChordENaturalSuspendedFourthRootPosition.png) |
@@ -73,6 +74,7 @@ Db
 |------|------|--------------|
 | Gb | [Gbmbb5](ChordGFlatMinorDoubleFlatFifth) | ![Gbmbb5](ChordGFlatMinorDoubleFlatFifthRootPosition.png) |
 | Gb | [Gbm](ChordGFlatMinor) | ![Gbm](ChordGFlatMinorRootPosition.png) |
+| Gb | [Gbm(add4)](ChordGFlatMinorAddFourth) | ![Gbm(add4)](ChordGFlatMinorAddFourthRootPosition.png) |
 | Gb | [Gbsus4](ChordGFlatSuspendedFourth) | ![Gbsus4](ChordGFlatSuspendedFourthRootPosition.png) |
 | Gb | [Gbsus4##5](ChordGFlatSuspendedFourthDoubleSharpFifth) | ![Gbsus4##5](ChordGFlatSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | Gb | [Gbphryg](ChordGFlatPhrygian) | ![Gbphryg](ChordGFlatPhrygianRootPosition.png) |
@@ -112,7 +114,7 @@ Db
 | Root | Name | Illustration |
 |------|------|--------------|
 | Cb | [BM](ChordBNaturalMajor) | ![BM](ChordBNaturalMajorRootPosition.png) |
-| Cb | [BMadd4](ChordBNaturalMajorAddFourth) | ![BMadd4](ChordBNaturalMajorAddFourthRootPosition.png) |
+| Cb | [BM(add4)](ChordBNaturalMajorAddFourth) | ![BM(add4)](ChordBNaturalMajorAddFourthRootPosition.png) |
 | Cb | [B+](ChordBNaturalAugmented) | ![B+](ChordBNaturalAugmentedRootPosition.png) |
 | Cb | [Bsus2bb5](ChordBNaturalSuspendedSecondDoubleFlatFifth) | ![Bsus2bb5](ChordBNaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Cb | [Bsus2](ChordBNaturalSuspendedSecond) | ![Bsus2](ChordBNaturalSuspendedSecondRootPosition.png) |

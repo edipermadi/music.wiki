@@ -28,6 +28,7 @@ D#
 |------|------|--------------|
 | D# | [D#mbb5](ChordDSharpMinorDoubleFlatFifth) | ![D#mbb5](ChordDSharpMinorDoubleFlatFifthRootPosition.png) |
 | D# | [D#m](ChordDSharpMinor) | ![D#m](ChordDSharpMinorRootPosition.png) |
+| D# | [D#m(add4)](ChordDSharpMinorAddFourth) | ![D#m(add4)](ChordDSharpMinorAddFourthRootPosition.png) |
 | D# | [D#sus2bb5](ChordDSharpSuspendedSecondDoubleFlatFifth) | ![D#sus2bb5](ChordDSharpSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | D# | [D#sus2](ChordDSharpSuspendedSecond) | ![D#sus2](ChordDSharpSuspendedSecondRootPosition.png) |
 | D# | [D#sus4](ChordDSharpSuspendedFourth) | ![D#sus4](ChordDSharpSuspendedFourthRootPosition.png) |
@@ -44,6 +45,7 @@ D#
 |------|------|--------------|
 | E# | [Fmbb5](ChordFNaturalMinorDoubleFlatFifth) | ![Fmbb5](ChordFNaturalMinorDoubleFlatFifthRootPosition.png) |
 | E# | [Fm](ChordFNaturalMinor) | ![Fm](ChordFNaturalMinorRootPosition.png) |
+| E# | [Fm(add4)](ChordFNaturalMinorAddFourth) | ![Fm(add4)](ChordFNaturalMinorAddFourthRootPosition.png) |
 | E# | [Fsus4](ChordFNaturalSuspendedFourth) | ![Fsus4](ChordFNaturalSuspendedFourthRootPosition.png) |
 | E# | [Fsus4##5](ChordFNaturalSuspendedFourthDoubleSharpFifth) | ![Fsus4##5](ChordFNaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | E# | [Fphryg](ChordFNaturalPhrygian) | ![Fphryg](ChordFNaturalPhrygianRootPosition.png) |
@@ -83,7 +85,7 @@ D#
 | Root | Name | Illustration |
 |------|------|--------------|
 | A# | [A#M](ChordASharpMajor) | ![A#M](ChordASharpMajorRootPosition.png) |
-| A# | [A#Madd4](ChordASharpMajorAddFourth) | ![A#Madd4](ChordASharpMajorAddFourthRootPosition.png) |
+| A# | [A#M(add4)](ChordASharpMajorAddFourth) | ![A#M(add4)](ChordASharpMajorAddFourthRootPosition.png) |
 | A# | [A#+](ChordASharpAugmented) | ![A#+](ChordASharpAugmentedRootPosition.png) |
 | A# | [A#sus2bb5](ChordASharpSuspendedSecondDoubleFlatFifth) | ![A#sus2bb5](ChordASharpSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | A# | [A#sus2](ChordASharpSuspendedSecond) | ![A#sus2](ChordASharpSuspendedSecondRootPosition.png) |

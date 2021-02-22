@@ -27,7 +27,7 @@ Gb
 | Root | Name | Illustration |
 |------|------|--------------|
 | Gb | [GbM](ChordGFlatMajor) | ![GbM](ChordGFlatMajorRootPosition.png) |
-| Gb | [GbMadd4](ChordGFlatMajorAddFourth) | ![GbMadd4](ChordGFlatMajorAddFourthRootPosition.png) |
+| Gb | [GbM(add4)](ChordGFlatMajorAddFourth) | ![GbM(add4)](ChordGFlatMajorAddFourthRootPosition.png) |
 | Gb | [Gb+](ChordGFlatAugmented) | ![Gb+](ChordGFlatAugmentedRootPosition.png) |
 | Gb | [Gbsus2bb5](ChordGFlatSuspendedSecondDoubleFlatFifth) | ![Gbsus2bb5](ChordGFlatSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Gb | [Gbsus2](ChordGFlatSuspendedSecond) | ![Gbsus2](ChordGFlatSuspendedSecondRootPosition.png) |
@@ -74,6 +74,7 @@ Gb
 |------|------|--------------|
 | Cb | [Bmbb5](ChordBNaturalMinorDoubleFlatFifth) | ![Bmbb5](ChordBNaturalMinorDoubleFlatFifthRootPosition.png) |
 | Cb | [Bm](ChordBNaturalMinor) | ![Bm](ChordBNaturalMinorRootPosition.png) |
+| Cb | [Bm(add4)](ChordBNaturalMinorAddFourth) | ![Bm(add4)](ChordBNaturalMinorAddFourthRootPosition.png) |
 | Cb | [Bsus2bb5](ChordBNaturalSuspendedSecondDoubleFlatFifth) | ![Bsus2bb5](ChordBNaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | Cb | [Bsus2](ChordBNaturalSuspendedSecond) | ![Bsus2](ChordBNaturalSuspendedSecondRootPosition.png) |
 | Cb | [Bsus4](ChordBNaturalSuspendedFourth) | ![Bsus4](ChordBNaturalSuspendedFourthRootPosition.png) |
@@ -90,6 +91,7 @@ Gb
 |------|------|--------------|
 | Db | [Dbmbb5](ChordDFlatMinorDoubleFlatFifth) | ![Dbmbb5](ChordDFlatMinorDoubleFlatFifthRootPosition.png) |
 | Db | [Dbm](ChordDFlatMinor) | ![Dbm](ChordDFlatMinorRootPosition.png) |
+| Db | [Dbm(add4)](ChordDFlatMinorAddFourth) | ![Dbm(add4)](ChordDFlatMinorAddFourthRootPosition.png) |
 | Db | [Dbsus4](ChordDFlatSuspendedFourth) | ![Dbsus4](ChordDFlatSuspendedFourthRootPosition.png) |
 | Db | [Dbsus4##5](ChordDFlatSuspendedFourthDoubleSharpFifth) | ![Dbsus4##5](ChordDFlatSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | Db | [Dbphryg](ChordDFlatPhrygian) | ![Dbphryg](ChordDFlatPhrygianRootPosition.png) |

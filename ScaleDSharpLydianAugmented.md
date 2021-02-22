@@ -54,7 +54,7 @@ D#
 | Root | Name | Illustration |
 |------|------|--------------|
 | F## | [GM](ChordGNaturalMajor) | ![GM](ChordGNaturalMajorRootPosition.png) |
-| F## | [GMadd4](ChordGNaturalMajorAddFourth) | ![GMadd4](ChordGNaturalMajorAddFourthRootPosition.png) |
+| F## | [GM(add4)](ChordGNaturalMajorAddFourth) | ![GM(add4)](ChordGNaturalMajorAddFourthRootPosition.png) |
 | F## | [G+](ChordGNaturalAugmented) | ![G+](ChordGNaturalAugmentedRootPosition.png) |
 | F## | [Gsus2bb5](ChordGNaturalSuspendedSecondDoubleFlatFifth) | ![Gsus2bb5](ChordGNaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | F## | [Gsus2](ChordGNaturalSuspendedSecond) | ![Gsus2](ChordGNaturalSuspendedSecondRootPosition.png) |
@@ -101,6 +101,7 @@ D#
 |------|------|--------------|
 | B# | [Cmbb5](ChordCNaturalMinorDoubleFlatFifth) | ![Cmbb5](ChordCNaturalMinorDoubleFlatFifthRootPosition.png) |
 | B# | [Cm](ChordCNaturalMinor) | ![Cm](ChordCNaturalMinorRootPosition.png) |
+| B# | [Cm(add4)](ChordCNaturalMinorAddFourth) | ![Cm(add4)](ChordCNaturalMinorAddFourthRootPosition.png) |
 | B# | [Csus2bb5](ChordCNaturalSuspendedSecondDoubleFlatFifth) | ![Csus2bb5](ChordCNaturalSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | B# | [Csus2](ChordCNaturalSuspendedSecond) | ![Csus2](ChordCNaturalSuspendedSecondRootPosition.png) |
 | B# | [Csus4](ChordCNaturalSuspendedFourth) | ![Csus4](ChordCNaturalSuspendedFourthRootPosition.png) |
@@ -117,6 +118,7 @@ D#
 |------|------|--------------|
 | C## | [Dmbb5](ChordDNaturalMinorDoubleFlatFifth) | ![Dmbb5](ChordDNaturalMinorDoubleFlatFifthRootPosition.png) |
 | C## | [Dm](ChordDNaturalMinor) | ![Dm](ChordDNaturalMinorRootPosition.png) |
+| C## | [Dm(add4)](ChordDNaturalMinorAddFourth) | ![Dm(add4)](ChordDNaturalMinorAddFourthRootPosition.png) |
 | C## | [Dsus4](ChordDNaturalSuspendedFourth) | ![Dsus4](ChordDNaturalSuspendedFourthRootPosition.png) |
 | C## | [Dsus4##5](ChordDNaturalSuspendedFourthDoubleSharpFifth) | ![Dsus4##5](ChordDNaturalSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | C## | [Dphryg](ChordDNaturalPhrygian) | ![Dphryg](ChordDNaturalPhrygianRootPosition.png) |

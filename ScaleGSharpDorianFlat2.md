@@ -28,6 +28,7 @@ G#
 |------|------|--------------|
 | G# | [G#mbb5](ChordGSharpMinorDoubleFlatFifth) | ![G#mbb5](ChordGSharpMinorDoubleFlatFifthRootPosition.png) |
 | G# | [G#m](ChordGSharpMinor) | ![G#m](ChordGSharpMinorRootPosition.png) |
+| G# | [G#m(add4)](ChordGSharpMinorAddFourth) | ![G#m(add4)](ChordGSharpMinorAddFourthRootPosition.png) |
 | G# | [G#sus4](ChordGSharpSuspendedFourth) | ![G#sus4](ChordGSharpSuspendedFourthRootPosition.png) |
 | G# | [G#sus4##5](ChordGSharpSuspendedFourthDoubleSharpFifth) | ![G#sus4##5](ChordGSharpSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | G# | [G#phryg](ChordGSharpPhrygian) | ![G#phryg](ChordGSharpPhrygianRootPosition.png) |
@@ -67,7 +68,7 @@ G#
 | Root | Name | Illustration |
 |------|------|--------------|
 | C# | [C#M](ChordCSharpMajor) | ![C#M](ChordCSharpMajorRootPosition.png) |
-| C# | [C#Madd4](ChordCSharpMajorAddFourth) | ![C#Madd4](ChordCSharpMajorAddFourthRootPosition.png) |
+| C# | [C#M(add4)](ChordCSharpMajorAddFourth) | ![C#M(add4)](ChordCSharpMajorAddFourthRootPosition.png) |
 | C# | [C#+](ChordCSharpAugmented) | ![C#+](ChordCSharpAugmentedRootPosition.png) |
 | C# | [C#sus2bb5](ChordCSharpSuspendedSecondDoubleFlatFifth) | ![C#sus2bb5](ChordCSharpSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | C# | [C#sus2](ChordCSharpSuspendedSecond) | ![C#sus2](ChordCSharpSuspendedSecondRootPosition.png) |
@@ -114,6 +115,7 @@ G#
 |------|------|--------------|
 | F# | [F#mbb5](ChordFSharpMinorDoubleFlatFifth) | ![F#mbb5](ChordFSharpMinorDoubleFlatFifthRootPosition.png) |
 | F# | [F#m](ChordFSharpMinor) | ![F#m](ChordFSharpMinorRootPosition.png) |
+| F# | [F#m(add4)](ChordFSharpMinorAddFourth) | ![F#m(add4)](ChordFSharpMinorAddFourthRootPosition.png) |
 | F# | [F#sus2bb5](ChordFSharpSuspendedSecondDoubleFlatFifth) | ![F#sus2bb5](ChordFSharpSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | F# | [F#sus2](ChordFSharpSuspendedSecond) | ![F#sus2](ChordFSharpSuspendedSecondRootPosition.png) |
 | F# | [F#sus4](ChordFSharpSuspendedFourth) | ![F#sus4](ChordFSharpSuspendedFourthRootPosition.png) |

@@ -28,6 +28,7 @@ G#
 |------|------|--------------|
 | G# | [G#mbb5](ChordGSharpMinorDoubleFlatFifth) | ![G#mbb5](ChordGSharpMinorDoubleFlatFifthRootPosition.png) |
 | G# | [G#m](ChordGSharpMinor) | ![G#m](ChordGSharpMinorRootPosition.png) |
+| G# | [G#m(add4)](ChordGSharpMinorAddFourth) | ![G#m(add4)](ChordGSharpMinorAddFourthRootPosition.png) |
 | G# | [G#sus2bb5](ChordGSharpSuspendedSecondDoubleFlatFifth) | ![G#sus2bb5](ChordGSharpSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | G# | [G#sus2](ChordGSharpSuspendedSecond) | ![G#sus2](ChordGSharpSuspendedSecondRootPosition.png) |
 | G# | [G#sus4](ChordGSharpSuspendedFourth) | ![G#sus4](ChordGSharpSuspendedFourthRootPosition.png) |
@@ -44,6 +45,7 @@ G#
 |------|------|--------------|
 | A# | [A#mbb5](ChordASharpMinorDoubleFlatFifth) | ![A#mbb5](ChordASharpMinorDoubleFlatFifthRootPosition.png) |
 | A# | [A#m](ChordASharpMinor) | ![A#m](ChordASharpMinorRootPosition.png) |
+| A# | [A#m(add4)](ChordASharpMinorAddFourth) | ![A#m(add4)](ChordASharpMinorAddFourthRootPosition.png) |
 | A# | [A#sus4](ChordASharpSuspendedFourth) | ![A#sus4](ChordASharpSuspendedFourthRootPosition.png) |
 | A# | [A#sus4##5](ChordASharpSuspendedFourthDoubleSharpFifth) | ![A#sus4##5](ChordASharpSuspendedFourthDoubleSharpFifthRootPosition.png) |
 | A# | [A#phryg](ChordASharpPhrygian) | ![A#phryg](ChordASharpPhrygianRootPosition.png) |
@@ -83,7 +85,7 @@ G#
 | Root | Name | Illustration |
 |------|------|--------------|
 | D# | [D#M](ChordDSharpMajor) | ![D#M](ChordDSharpMajorRootPosition.png) |
-| D# | [D#Madd4](ChordDSharpMajorAddFourth) | ![D#Madd4](ChordDSharpMajorAddFourthRootPosition.png) |
+| D# | [D#M(add4)](ChordDSharpMajorAddFourth) | ![D#M(add4)](ChordDSharpMajorAddFourthRootPosition.png) |
 | D# | [D#+](ChordDSharpAugmented) | ![D#+](ChordDSharpAugmentedRootPosition.png) |
 | D# | [D#sus2bb5](ChordDSharpSuspendedSecondDoubleFlatFifth) | ![D#sus2bb5](ChordDSharpSuspendedSecondDoubleFlatFifthRootPosition.png) |
 | D# | [D#sus2](ChordDSharpSuspendedSecond) | ![D#sus2](ChordDSharpSuspendedSecondRootPosition.png) |
