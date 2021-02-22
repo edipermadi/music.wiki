@@ -102,6 +102,7 @@ F
 |------|------|--------------|
 | D | [Do](ChordDNaturalDiminished) | ![Do](ChordDNaturalDiminishedRootPosition.png) |
 | D | [Dm](ChordDNaturalMinor) | ![Dm](ChordDNaturalMinorRootPosition.png) |
+| D | [Dm(add(#4))](ChordDNaturalMinorAddSharpFourth) | ![Dm(add(#4))](ChordDNaturalMinorAddSharpFourthRootPosition.png) |
 | D | [Dsus2b5](ChordDNaturalSuspendedSecondFlatFifth) | ![Dsus2b5](ChordDNaturalSuspendedSecondFlatFifthRootPosition.png) |
 | D | [Dsus2](ChordDNaturalSuspendedSecond) | ![Dsus2](ChordDNaturalSuspendedSecondRootPosition.png) |
 | D | [Dlyd](ChordDNaturalLydian) | ![Dlyd](ChordDNaturalLydianRootPosition.png) |

@@ -55,6 +55,7 @@ G
 |------|------|--------------|
 | Bb | [Bbo](ChordBFlatDiminished) | ![Bbo](ChordBFlatDiminishedRootPosition.png) |
 | Bb | [Bbm](ChordBFlatMinor) | ![Bbm](ChordBFlatMinorRootPosition.png) |
+| Bb | [Bbm(add(#4))](ChordBFlatMinorAddSharpFourth) | ![Bbm(add(#4))](ChordBFlatMinorAddSharpFourthRootPosition.png) |
 | Bb | [Bbsus2b5](ChordBFlatSuspendedSecondFlatFifth) | ![Bbsus2b5](ChordBFlatSuspendedSecondFlatFifthRootPosition.png) |
 | Bb | [Bbsus2](ChordBFlatSuspendedSecond) | ![Bbsus2](ChordBFlatSuspendedSecondRootPosition.png) |
 | Bb | [Bblyd](ChordBFlatLydian) | ![Bblyd](ChordBFlatLydianRootPosition.png) |

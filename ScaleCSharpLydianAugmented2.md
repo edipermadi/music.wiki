@@ -102,6 +102,7 @@ C#
 |------|------|--------------|
 | A# | [A#o](ChordASharpDiminished) | ![A#o](ChordASharpDiminishedRootPosition.png) |
 | A# | [A#m](ChordASharpMinor) | ![A#m](ChordASharpMinorRootPosition.png) |
+| A# | [A#m(add(#4))](ChordASharpMinorAddSharpFourth) | ![A#m(add(#4))](ChordASharpMinorAddSharpFourthRootPosition.png) |
 | A# | [A#sus2b5](ChordASharpSuspendedSecondFlatFifth) | ![A#sus2b5](ChordASharpSuspendedSecondFlatFifthRootPosition.png) |
 | A# | [A#sus2](ChordASharpSuspendedSecond) | ![A#sus2](ChordASharpSuspendedSecondRootPosition.png) |
 | A# | [A#lyd](ChordASharpLydian) | ![A#lyd](ChordASharpLydianRootPosition.png) |

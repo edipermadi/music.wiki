@@ -87,6 +87,7 @@ Ab
 |------|------|--------------|
 | Ebb | [Do](ChordDNaturalDiminished) | ![Do](ChordDNaturalDiminishedRootPosition.png) |
 | Ebb | [Dm](ChordDNaturalMinor) | ![Dm](ChordDNaturalMinorRootPosition.png) |
+| Ebb | [Dm(add(#4))](ChordDNaturalMinorAddSharpFourth) | ![Dm(add(#4))](ChordDNaturalMinorAddSharpFourthRootPosition.png) |
 | Ebb | [Dsus2b5](ChordDNaturalSuspendedSecondFlatFifth) | ![Dsus2b5](ChordDNaturalSuspendedSecondFlatFifthRootPosition.png) |
 | Ebb | [Dsus2](ChordDNaturalSuspendedSecond) | ![Dsus2](ChordDNaturalSuspendedSecondRootPosition.png) |
 | Ebb | [Dlyd](ChordDNaturalLydian) | ![Dlyd](ChordDNaturalLydianRootPosition.png) |

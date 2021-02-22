@@ -57,6 +57,7 @@ F#
 |------|------|--------------|
 | A | [Ao](ChordANaturalDiminished) | ![Ao](ChordANaturalDiminishedRootPosition.png) |
 | A | [Am](ChordANaturalMinor) | ![Am](ChordANaturalMinorRootPosition.png) |
+| A | [Am(add(#4))](ChordANaturalMinorAddSharpFourth) | ![Am(add(#4))](ChordANaturalMinorAddSharpFourthRootPosition.png) |
 | A | [Asus2b5](ChordANaturalSuspendedSecondFlatFifth) | ![Asus2b5](ChordANaturalSuspendedSecondFlatFifthRootPosition.png) |
 | A | [Asus2](ChordANaturalSuspendedSecond) | ![Asus2](ChordANaturalSuspendedSecondRootPosition.png) |
 | A | [Alyd](ChordANaturalLydian) | ![Alyd](ChordANaturalLydianRootPosition.png) |
@@ -86,6 +87,7 @@ F#
 |------|------|--------------|
 | C | [Co](ChordCNaturalDiminished) | ![Co](ChordCNaturalDiminishedRootPosition.png) |
 | C | [Cm](ChordCNaturalMinor) | ![Cm](ChordCNaturalMinorRootPosition.png) |
+| C | [Cm(add(#4))](ChordCNaturalMinorAddSharpFourth) | ![Cm(add(#4))](ChordCNaturalMinorAddSharpFourthRootPosition.png) |
 | C | [CMb5](ChordCNaturalMajorFlatFifth) | ![CMb5](ChordCNaturalMajorFlatFifthRootPosition.png) |
 | C | [CM](ChordCNaturalMajor) | ![CM](ChordCNaturalMajorRootPosition.png) |
 | C | [CM##5](ChordCNaturalMajorDoubleSharpFifth) | ![CM##5](ChordCNaturalMajorDoubleSharpFifthRootPosition.png) |
