@@ -1,6 +1,6 @@
 # Western Scales
 
-## Contents
+## Content
 
 - [Major Scale](#major-scale)
 - [Melodic Minor Scale](#melodic-minor-scale)
