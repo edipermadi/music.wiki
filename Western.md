@@ -1,5 +1,15 @@
 # Western Scales
 
+## Contents
+
+- [Major Scale](#major-scale)
+- [Melodic Minor Scale](#melodic-minor-scale)
+- [Harmonic Minor Scale](#harmonic-minor-scale)
+- [Harmonic Major Scale](#harmonic-major-scale)
+- [Neapolitan Scale](#neapolitan-scale)
+- [Neapolitan Minor Scale](#neapolitan-minor-scale)
+- [Double Harmonic Major Scale](#double-harmonic-major)
+
 ## Major Scale
 
 | Number                                              | Mode                                                                                    | Notes                               | Illustration                                                                                              |
@@ -12,7 +22,7 @@
 | [2741](https://ianring.com/musictheory/scales/2741) | [Ionian](https://github.com/edipermadi/music/blob/main/doc/music/ModeIonian.md)         | C, D, E, F, G, A, **B**, C          | ![CNaturalIonian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalIonian.png)         |
 | [2773](https://ianring.com/musictheory/scales/2773) | [Lydian](https://github.com/edipermadi/music/blob/main/doc/music/ModeLydian.md)         | C, D, E, **F#**, G, A, B, C         | ![CNaturalLydian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalLydian.png)         |
 
-## Melodic Minor
+## Melodic Minor Scale
 
 | Number                                              | Mode                                                                                              | Notes                                        | Illustration                                                                                                |
 |-----------------------------------------------------|---------------------------------------------------------------------------------------------------|----------------------------------------------|-------------------------------------------------------------------------------------------------------------|
@@ -25,7 +35,7 @@
 | [2901](https://ianring.com/musictheory/scales/2901) | [Lydian Augmented](https://github.com/edipermadi/music/blob/main/doc/music/ModeLarian.md)         | **C**, D, E, **F#**, **G#**, A, B, **C**     | ![CNaturalLarian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalLarian.png)           |
 
 
-## Harmonic Minor
+## Harmonic Minor Scale
 
 
 | Number                                              | Mode                                                                                          | Notes                                         | Illustration                                                                                           |
@@ -37,3 +47,27 @@
 | [2477](https://ianring.com/musictheory/scales/2477) | [Harmonic Minor](https://github.com/edipermadi/music/blob/main/doc/music/ModeMydian.md)       | C, **D**, **Eb**, F, G, Ab, **B**, C          | ![CNaturalMydian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalMydian.png)       |
 | [2777](https://ianring.com/musictheory/scales/2777) | [Aeolian Harmonic](https://github.com/edipermadi/music/blob/main/doc/music/ModeBycrian.md)    | C, **D#**, E, **F#**, **G**, A, B, C          | ![CNaturalBycrian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalBycrian.png)     |
 | [2869](https://ianring.com/musictheory/scales/2869) | [Major Augmented](https://github.com/edipermadi/music/blob/main/doc/music/ModePhrothian.md)   | **C**, D, E, F, **G#**, A, **B**, **C**       | ![CNaturalPhrothian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalPhrothian.png) |
+
+## Harmonic Major Scale
+
+| Number                                              | Mode                                                                                              | Notes                                        | Illustration                                                                                          |
+|-----------------------------------------------------|---------------------------------------------------------------------------------------------------|----------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| [875](https://ianring.com/musictheory/scales/875)   | [Locrian Double-flat 7](https://github.com/edipermadi/music/blob/main/doc/music/ModeStothian.md)  | **C**, Db, **Eb**, F, Gb, Ab, **Bbb**, **C** | ![CNaturalStothian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalStothian.png) |
+| [1435](https://ianring.com/musictheory/scales/1435) | [Makam Huzzam](https://github.com/edipermadi/music/blob/main/doc/music/ModePhronian.md)           | C, Db, Eb, **Fb**, **G**, Ab, **Bb**, C      | ![CNaturalPhronian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalPhronian.png) |
+| [1645](https://ianring.com/musictheory/scales/1645) | [Dorian Flat 5](https://github.com/edipermadi/music/blob/main/doc/music/ModeKatagian.md)          | **C**, D, Eb, F, **Gb**, **A**, Bb, **C**    | ![CNaturalKatagian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalKatagian.png) |
+| [1715](https://ianring.com/musictheory/scales/1715) | [Harmonic Minor Inverse](https://github.com/edipermadi/music/blob/main/doc/music/ModeAeronian.md) | C, **Db**, **E**, F, **G**, A, Bb, C         | ![CNaturalAeronian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalAeronian.png) |
+| [2485](https://ianring.com/musictheory/scales/2485) | [Harmonic Major](https://github.com/edipermadi/music/blob/main/doc/music/ModeAerorian.md)         | C, **D**, E, F, G, **Ab**, **B**, C          | ![CNaturalAerorian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalAerorian.png) |
+| [2765](https://ianring.com/musictheory/scales/2765) | [Lydian Flat 3](https://github.com/edipermadi/music/blob/main/doc/music/ModeBanian.md)            | C, D, **Eb**, **F#**, G, **A**, B, C         | ![CNaturalBanian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalBanian.png)     |
+| [2905](https://ianring.com/musictheory/scales/2905) | [Aeolian Flat 1](https://github.com/edipermadi/music/blob/main/doc/music/ModePalian.md)           | **C**, **D#**, E, **F#**, G#, A, B, **C**    | ![CNaturalPalian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalPalian.png)     |
+
+## Neapolitan Scale
+
+TBD
+
+## Neapolitan Minor Scale
+
+TBD
+
+## Double Harmonic Major Scale
+
+TBD
