@@ -14,6 +14,17 @@
 
 ## Melodic Minor
 
+| Number                                              | Mode                                                                                              | Notes                                        | Illustration                                                                                                |
+|-----------------------------------------------------|---------------------------------------------------------------------------------------------------|----------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| [1371](https://ianring.com/musictheory/scales/1371) | [Superlocrian](https://github.com/edipermadi/music/blob/main/doc/music/ModeIonadian.md)           | **C**, Db, Eb, **Fb**, Gb, Ab, **Bb**, **C** | ![CNaturalIonadian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalIonadian.png)       |
+| [1389](https://ianring.com/musictheory/scales/1389) | [Minor Locrian](https://github.com/edipermadi/music/blob/main/doc/music/ModeLorian.md)            | **C**, **D**, Eb, F, **Gb**, Ab, Bb, **C**   | ![CNaturalLorian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalLorian.png)           |
+| [1461](https://ianring.com/musictheory/scales/1461) | [Major-Minor](https://github.com/edipermadi/music/blob/main/doc/music/ModeStydian.md)             | C, **D**, **E**, F, G, **Ab**, Bb, C         | ![CNaturalStydian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalStydian.png)         |
+| [1707](https://ianring.com/musictheory/scales/1707) | [Dorian Flat 2](https://github.com/edipermadi/music/blob/main/doc/music/ModeMixolythian.md)       | C, **Db**, Eb, F, **G**, **A**, Bb, C        | ![CNaturalMixolythian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalMixolythian.png) |
+| [1749](https://ianring.com/musictheory/scales/1749) | [Acoustic](https://github.com/edipermadi/music/blob/main/doc/music/ModeLythian.md)                | C, D, **E**, **F#**, G, A, **Bb**, C         | ![CNaturalLythian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalLythian.png)         |
+| [2733](https://ianring.com/musictheory/scales/2733) | [Melodic Minor Ascending](https://github.com/edipermadi/music/blob/main/doc/music/ModeBocrian.md) | C, D, **Eb**, F, G, **A**, **B**, C          | ![CNaturalBocrian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalBocrian.png)         |
+| [2901](https://ianring.com/musictheory/scales/2901) | [Lydian Augmented](https://github.com/edipermadi/music/blob/main/doc/music/ModeLarian.md)         | **C**, D, E, **F#**, **G#**, A, B, **C**     | ![CNaturalLarian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalLarian.png)           |
+
+
 ## Harmonic Minor
 
 
