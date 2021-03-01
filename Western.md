@@ -8,7 +8,7 @@
 - [Harmonic Major Scale](#harmonic-major-scale)
 - [Neapolitan Major Scale](#neapolitan-major-scale)
 - [Neapolitan Minor Scale](#neapolitan-minor-scale)
-- [Double Harmonic Major Scale](#double-harmonic-major)
+- [Double Harmonic Major Scale](#double-harmonic-major-scale)
 
 ## Major Scale
 
