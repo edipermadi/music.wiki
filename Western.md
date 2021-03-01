@@ -74,7 +74,15 @@
 
 ## Neapolitan Minor Scale
 
-TBD
+| Number                                              | Mode                                                                                          | Notes                                          | Illustration                                                                                              |
+|-----------------------------------------------------|-----------------------------------------------------------------------------------------------|------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| [855](https://ianring.com/musictheory/scales/855)   | [Porian](https://github.com/edipermadi/music/blob/main/doc/music/ModePorian.md)               | **C**, Db, Ebb, **Fb**, Gb, **Ab**, Bbb, **C** | ![CNaturalPorian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalPorian.png)         |
+| [1395](https://ianring.com/musictheory/scales/1395) | [Locrian Dominant](https://github.com/edipermadi/music/blob/main/doc/music/ModeMixonorian.md) | **C**, Db, **E**, F, Gb, **Ab**, Bb, **C**     | ![CNaturalMixonorian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalMixonorian.png) |
+| [1485](https://ianring.com/musictheory/scales/1485) | [Minor Romani](https://github.com/edipermadi/music/blob/main/doc/music/ModeTyrian.md)         | C, **D**, Eb, **F#**, G, Ab, **Bb**, C         | ![CNaturalTyrian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalTyrian.png)         |
+| [1845](https://ianring.com/musictheory/scales/1845) | [Lagian](https://github.com/edipermadi/music/blob/main/doc/music/ModeLagian.md)               | **C**, D, **E**, F, **G#**, A, Bb, **C**       | ![CNaturalLagian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalLagian.png)         |
+| [2475](https://ianring.com/musictheory/scales/2475) | [Neapolitan Minor](https://github.com/edipermadi/music/blob/main/doc/music/ModeAerylian.md)   | C, Db, **Eb**, F, **G**, Ab, **B**, C          | ![CNaturalAerylian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalAerylian.png)     |
+| [2745](https://ianring.com/musictheory/scales/2745) | [Mela Sulini](https://github.com/edipermadi/music/blob/main/doc/music/ModeDolian.md)          | C, **D#**, E, F, **G**, A, **B**, C            | ![CNaturalDolian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalDolian.png)         |
+| [3285](https://ianring.com/musictheory/scales/3285) | [Mela Citrambari](https://github.com/edipermadi/music/blob/main/doc/music/ModeZagian.md)      | C, **D**, E, **F#**, G, **A#**, B, C           | ![CNaturalZagian](https://github.com/edipermadi/music/blob/main/doc/music/ModeCNaturalZagian.png)         |
 
 ## Double Harmonic Major Scale
 
