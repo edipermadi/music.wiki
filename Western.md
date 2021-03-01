@@ -15,3 +15,14 @@
 ## Melodic Minor
 
 ## Harmonic Minor
+
+
+| Number                                              | Mode                                                                                          | Notes                                         | Illustration                                                                                           |
+|-----------------------------------------------------|-----------------------------------------------------------------------------------------------|-----------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| [859](https://ianring.com/musictheory/scales/859)   | [Ultralocrian](https://github.com/edipermadi/music/blob/main/doc/music/ModePathian.md)        | **C**, Db, **Eb**, **Fb**, Gb, Ab, Bbb, **C** | ![CNaturalPathian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalPathian.png)     |
+| [1459](https://ianring.com/musictheory/scales/1459) | [Phrygian Dominant](https://github.com/edipermadi/music/blob/main/doc/music/ModeIonalian.md)  | C, Db, **E**, F, **G**, **Ab**, Bb, C         | ![CNaturalIonalian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalIonalian.png)   |
+| [1643](https://ianring.com/musictheory/scales/1643) | [Locrian Natural 6](https://github.com/edipermadi/music/blob/main/doc/music/ModeThyptian.md)  | **C**, **Db**, Eb, F, Gb, **A**, Bb, **C**    | ![CNaturalThyptian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalThyptian.png)   |
+| [1741](https://ianring.com/musictheory/scales/1741) | [Lydian Diminished](https://github.com/edipermadi/music/blob/main/doc/music/ModeKatycrian.md) | C, D, Eb, **F#**, G, **A**, **Bb**, C         | ![CNaturalKatycrian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalKatycrian.png) |
+| [2477](https://ianring.com/musictheory/scales/2477) | [Harmonic Minor](https://github.com/edipermadi/music/blob/main/doc/music/ModeMydian.md)       | C, **D**, **Eb**, F, G, Ab, **B**, C          | ![CNaturalMydian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalMydian.png)       |
+| [2777](https://ianring.com/musictheory/scales/2777) | [Aeolian Harmonic](https://github.com/edipermadi/music/blob/main/doc/music/ModeBycrian.md)    | C, **D#**, E, **F#**, **G**, A, B, C          | ![CNaturalBycrian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalBycrian.png)     |
+| [2869](https://ianring.com/musictheory/scales/2869) | [Major Augmented](https://github.com/edipermadi/music/blob/main/doc/music/ModePhrothian.md)   | **C**, D, E, F, **G#**, A, **B**, **C**       | ![CNaturalPhrothian](https://github.com/edipermadi/music/raw/main/doc/music/ModeCNaturalPhrothian.png) |
