@@ -1,3 +1,0 @@
-Traditions
-
-[Western](Western)
