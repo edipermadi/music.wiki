@@ -1,5 +1,6 @@
-Welcome to the music wiki!
+# Welcome to the music wiki!
 
-# Traditions
+## Contents
 
-[Western](Western)
+[Tradition](Traditions)
+[Modelling](Modelling)
