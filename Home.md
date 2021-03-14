@@ -2,5 +2,5 @@
 
 ## Contents
 
-[Tradition](Traditions)
-[Modelling](Modelling)
+1. [Tradition](Traditions)
+2. [Modelling](Modelling)
