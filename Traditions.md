@@ -1,4 +1,4 @@
 # Musical Traditions
 
-[Western](Western)
-[Greek Folk](Greek-Folk)
+1. [Western](Western)
+2. [Greek Folk](Greek-Folk)
