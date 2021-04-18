@@ -18,6 +18,7 @@
 | [2777](https://ianring.com/musictheory/scales/2777) | [Periaiotikos](https://github.com/edipermadi/music/blob/main/docs/ModeCNaturalBycrian.md) | C, D#, E, F#, G, A, B, C | ![ModeCNaturalBycrian.png](https://github.com/edipermadi/music/raw/main/docs/ModeCNaturalBycrian.png) | 
 | [1437](https://ianring.com/musictheory/scales/1437) | [Sabach](https://github.com/edipermadi/music/blob/main/docs/ModeCNaturalAeolycrian.md) | C, D, Eb, Fb, G, Ab, Bb, C | ![ModeCNaturalAeolycrian.png](https://github.com/edipermadi/music/raw/main/docs/ModeCNaturalAeolycrian.png) |
 | [1465](https://ianring.com/musictheory/scales/1465) | [Segiah](https://github.com/edipermadi/music/blob/main/docs/ModeCNaturalAerathian.md) | C, D#, E, F, G, Ab, Bb, C | ![ModeCNaturalAerathian.png](https://github.com/edipermadi/music/raw/main/docs/ModeCNaturalAerathian.png) |
+
 ## Reference
 
 [Musical Scales of The World](https://www.amazon.com/Musical-Scales-World-Michael-Hewitt-ebook/dp/B00B770AQE)
